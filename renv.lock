@@ -17,88 +17,6 @@
     ]
   },
   "Packages": {
-    "jaspSyntax": {
-      "Package": "jaspSyntax",
-      "Version": "1.4.7",
-      "Source": "GitHub",
-      "Type": "Package",
-      "Title": "Makes JASP analyses available in R",
-      "Date": "2026-11-18",
-      "Author": "JASP Team",
-      "Website": "jasp-stats.org",
-      "Maintainer": "JASP Team <info@jasp-stats.org>",
-      "Description": "Exposes the native JASP SyntaxInterface bridge to R so package code can parse module descriptions, replay QML option binding, load datasets, and read saved .jasp files using the same runtime preparation path as JASP Desktop.",
-      "License": "GPL-3 + file LICENSE",
-      "Encoding": "UTF-8",
-      "URL": "https://github.com/jasp-stats/jaspSyntax",
-      "BugReports": "https://github.com/jasp-stats/jaspSyntax/issues",
-      "SystemRequirements": "libcurl or wget (for downloading the SyntaxInterface library during installation), OpenGL (libglvnd; provides libOpenGL.so.0)",
-      "Imports": [
-        "callr",
-        "jsonlite",
-        "Rcpp (>= 1.0.5)"
-      ],
-      "Suggests": [
-        "pkgload",
-        "testthat"
-      ],
-      "LinkingTo": [
-        "Rcpp"
-      ],
-      "RoxygenNote": "7.3.3",
-      "Config/pak/sysreqs": "libgl1-mesa-dev wget",
-      "RemoteRef": "b566c058ea52fb377af1d33ca1d873575b5aead6",
-      "RemoteSha": "b566c058ea52fb377af1d33ca1d873575b5aead6",
-      "RemoteType": "github",
-      "RemoteHost": "api.github.com",
-      "RemoteUsername": "jasp-stats",
-      "RemoteRepo": "jaspSyntax"
-    },
-    "jaspTools": {
-      "Package": "jaspTools",
-      "Version": "0.21.0.9000",
-      "Source": "GitHub",
-      "Type": "Package",
-      "Title": "Helps Preview and Debug JASP Analyses",
-      "Authors@R": "c( person(\"Tim\", \"de Jong\", role = \"aut\"), person(\"Don\", \"van den Bergh\", role = c(\"ctb\", \"cre\"), email = \"d.vandenbergh@uva.nl\"), person(\"František\", \"Bartoš\", role = \"ctb\"))",
-      "Maintainer": "Don van den Bergh <d.vandenbergh@uva.nl>",
-      "Description": "This package assists JASP developers when writing R code. It removes the necessity of building JASP every time a change is made. Rather, analyses can be called directly in R and be debugged interactively.",
-      "License": "GNU General Public License",
-      "Encoding": "UTF-8",
-      "LazyData": "true",
-      "Imports": [
-        "cli",
-        "data.table",
-        "digest",
-        "httr",
-        "jaspSyntax (>= 1.4.2)",
-        "jsonlite",
-        "lifecycle",
-        "pkgload",
-        "R6",
-        "remotes",
-        "rjson",
-        "stringi",
-        "stringr",
-        "testthat (>= 3.2.2)",
-        "vdiffr (>= 1.0.7)",
-        "withr"
-      ],
-      "Suggests": [
-        "ggplot2",
-        "jaspBase"
-      ],
-      "Remotes": "jasp-stats/jaspBase, jasp-stats/jaspSyntax@development",
-      "Roxygen": "list(markdown = TRUE)",
-      "Config/roxygen2/version": "8.1.0",
-      "Author": "Tim de Jong [aut], Don van den Bergh [ctb, cre], František Bartoš [ctb]",
-      "RemoteType": "github",
-      "RemoteHost": "api.github.com",
-      "RemoteUsername": "jasp-stats",
-      "RemoteRepo": "jaspTools",
-      "RemoteRef": "54ad87495e11c5de824c4f911401ab53df2f9ef2",
-      "RemoteSha": "54ad87495e11c5de824c4f911401ab53df2f9ef2"
-    },
     "MASS": {
       "Package": "MASS",
       "Version": "7.3-65",
@@ -221,14 +139,6 @@
         "utils"
       ]
     },
-    "brio": {
-      "Package": "brio",
-      "Version": "1.1.5",
-      "Source": "Repository",
-      "Requirements": [
-        "R"
-      ]
-    },
     "bslib": {
       "Package": "bslib",
       "Version": "0.9.0",
@@ -306,16 +216,6 @@
         "R"
       ]
     },
-    "crayon": {
-      "Package": "crayon",
-      "Version": "1.5.3",
-      "Source": "Repository",
-      "Requirements": [
-        "grDevices",
-        "methods",
-        "utils"
-      ]
-    },
     "crosstalk": {
       "Package": "crosstalk",
       "Version": "1.2.2",
@@ -364,19 +264,6 @@
         "cli",
         "R",
         "R6",
-        "utils"
-      ]
-    },
-    "diffobj": {
-      "Package": "diffobj",
-      "Version": "0.3.6",
-      "Source": "Repository",
-      "Requirements": [
-        "crayon",
-        "methods",
-        "R",
-        "stats",
-        "tools",
         "utils"
       ]
     },
@@ -773,8 +660,7 @@
         "rvg",
         "svglite",
         "systemfonts",
-        "withr",
-        "testthat"
+        "withr"
       ],
       "RemoteType": "github",
       "RemoteHost": "api.github.com",
@@ -797,9 +683,7 @@
         "plotly",
         "R6",
         "rlang",
-        "scales",
-        "testthat",
-        "vdiffr"
+        "scales"
       ],
       "RemoteType": "github",
       "RemoteHost": "api.github.com",
@@ -1155,25 +1039,6 @@
         "utils"
       ]
     },
-    "pkgload": {
-      "Package": "pkgload",
-      "Version": "1.4.1",
-      "Source": "Repository",
-      "Requirements": [
-        "cli",
-        "desc",
-        "fs",
-        "glue",
-        "lifecycle",
-        "methods",
-        "pkgbuild",
-        "processx",
-        "R",
-        "rlang",
-        "rprojroot",
-        "utils"
-      ]
-    },
     "plotly": {
       "Package": "plotly",
       "Version": "4.11.0",
@@ -1229,12 +1094,6 @@
         "graphics",
         "stats"
       ]
-    },
-    "praise": {
-      "Package": "praise",
-      "Version": "1.0.0",
-      "Source": "Repository",
-      "Requirements": []
     },
     "processx": {
       "Package": "processx",
@@ -1347,14 +1206,6 @@
         "utils",
         "xfun",
         "yaml"
-      ]
-    },
-    "rprojroot": {
-      "Package": "rprojroot",
-      "Version": "2.1.1",
-      "Source": "Repository",
-      "Requirements": [
-        "R"
       ]
     },
     "rvg": {
@@ -1511,32 +1362,6 @@
         "utils"
       ]
     },
-    "testthat": {
-      "Package": "testthat",
-      "Version": "3.3.2",
-      "Source": "Repository",
-      "Requirements": [
-        "brio",
-        "callr",
-        "cli",
-        "desc",
-        "evaluate",
-        "jsonlite",
-        "lifecycle",
-        "magrittr",
-        "methods",
-        "pkgload",
-        "praise",
-        "processx",
-        "ps",
-        "R",
-        "R6",
-        "rlang",
-        "utils",
-        "waldo",
-        "withr"
-      ]
-    },
     "textshaping": {
       "Package": "textshaping",
       "Version": "1.0.4",
@@ -1639,23 +1464,6 @@
         "rlang"
       ]
     },
-    "vdiffr": {
-      "Package": "vdiffr",
-      "Version": "1.0.8",
-      "Source": "Repository",
-      "Requirements": [
-        "cpp11",
-        "diffobj",
-        "glue",
-        "grDevices",
-        "htmltools",
-        "lifecycle",
-        "R",
-        "rlang",
-        "testthat",
-        "xml2"
-      ]
-    },
     "vipor": {
       "Package": "vipor",
       "Version": "0.4.7",
@@ -1672,19 +1480,6 @@
       "Source": "Repository",
       "Requirements": [
         "R"
-      ]
-    },
-    "waldo": {
-      "Package": "waldo",
-      "Version": "0.6.2",
-      "Source": "Repository",
-      "Requirements": [
-        "cli",
-        "diffobj",
-        "glue",
-        "methods",
-        "R",
-        "rlang"
       ]
     },
     "withr": {

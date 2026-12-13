@@ -14,9 +14,9 @@ Imports:
   jaspGraphs,
   esci,
   glue,
-  vdiffr,
   legendry (>= 0.2)
 Suggests:
+  vdiffr,
   testthat
 Remotes:
   jasp-stats/jaspBase,
