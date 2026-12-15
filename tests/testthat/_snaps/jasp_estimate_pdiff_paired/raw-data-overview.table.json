@@ -1,0 +1,120 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "P": 0.2857142857142857,
+      "P_LL": 0.1968557248426866,
+      "P_SE": 0.05073591771990927,
+      "P_UL": 0.39573686774990596,
+      "P_adjusted": 0.2962962962962963,
+      "cases": 22,
+      "n": 77,
+      "outcome_variable_level": "ADHD",
+      "outcome_variable_name": "Before"
+    },
+    {
+      "P": 0.7142857142857143,
+      "P_LL": 0.604263132250094,
+      "P_SE": 0.05073591771990927,
+      "P_UL": 0.8031442751573135,
+      "P_adjusted": 0.7037037037037037,
+      "cases": 55,
+      "n": 77,
+      "outcome_variable_level": "No",
+      "outcome_variable_name": "Before"
+    },
+    {
+      "P": 0.14285714285714285,
+      "P_LL": 0.0805570388575014,
+      "P_SE": 0.040784825095524016,
+      "P_UL": 0.24043061546348624,
+      "P_adjusted": 0.16049382716049382,
+      "cases": 11,
+      "n": 77,
+      "outcome_variable_level": "ADHD",
+      "outcome_variable_name": "After"
+    },
+    {
+      "P": 0.8571428571428571,
+      "P_LL": 0.7595693845365137,
+      "P_SE": 0.04078482509552403,
+      "P_UL": 0.9194429611424986,
+      "P_adjusted": 0.8395061728395061,
+      "cases": 66,
+      "n": 77,
+      "outcome_variable_level": "No",
+      "outcome_variable_name": "After"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "<i>N<\/i><sub>pairs<\/sub> = 77."
+    }
+  ],
+  "name": "overviewTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "outcome_variable_name",
+        "title": "Outcome variable",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "outcome_variable_level",
+        "title": "Level",
+        "type": "string"
+      },
+      {
+        "name": "cases",
+        "title": "Cases",
+        "type": "integer"
+      },
+      {
+        "name": "n",
+        "title": "<i>N<\/i>",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P",
+        "title": "<i>P<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P_LL",
+        "overTitle": "95% CI",
+        "title": "LL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P_UL",
+        "overTitle": "95% CI",
+        "title": "UL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P_SE",
+        "title": "<i>SE<\/i><sub>Proportion<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P_adjusted",
+        "title": "<i>P<\/i><sub>adjusted<\/sub>",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Overview"
+}

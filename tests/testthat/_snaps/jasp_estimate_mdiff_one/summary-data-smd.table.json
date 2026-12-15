@@ -1,0 +1,106 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Bonett, D.G. (2008). Confidence intervals for standardized linear contrasts of means. Psychological Methods. 13, 99-109, https://psycnet.apa.org/doiLanding?doi=10.1037%2F1082-989X.13.2.99."
+  ],
+  "data": [
+    {
+      "LL": 2.115263012666267,
+      "SE": 0.5666840364820434,
+      "UL": 4.3338441356543145,
+      "d_biased": 3.3666666666666667,
+      "denominator": 3,
+      "df": 19,
+      "effect": "Outcome variable ‒ Reference value",
+      "effect_size": 3.2316981881783193,
+      "mean": 10.1,
+      "numerator": 10.1,
+      "reference_value": 0
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "This standardized mean difference is called <i>d<\/i><sub>1<\/sub>\nbecause the standardizer used was <i>s<\/i>.<br>\n<i>d<\/i><sub>1<\/sub> has\nbeen corrected for bias.\nCorrection for bias can be important when <i>df<\/i> < 50.  See the rightmost column for the biased value.<br>"
+    }
+  ],
+  "name": "smdTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "effect",
+        "title": "Effect",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "<i>M<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "reference_value",
+        "title": "Reference value",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "numerator",
+        "overTitle": "Numerator",
+        "title": "<i>M<\/i> - Reference",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "denominator",
+        "overTitle": "Standardizer",
+        "title": "<i>s<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "effect_size",
+        "title": "<i>d<\/i><sub>1<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "LL",
+        "overTitle": "95% CI",
+        "title": "LL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "UL",
+        "overTitle": "95% CI",
+        "title": "UL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "<i>SE<\/i>",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "<i>df<\/i>",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "d_biased",
+        "title": "<i>d<\/i><sub>1<\/sub><sub>.biased<\/sub>",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Standardized Mean Difference"
+}

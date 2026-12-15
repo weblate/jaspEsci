@@ -1,0 +1,74 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "CI": "95% CI [0.07274641, 0.3194105]",
+      "CI_compare": "The 95% CI does not contain <i>H<\/i><sub>0<\/sub>",
+      "conclusion": "At α = 0.05, 0.00 is not a plausible value of Π<sub>diff<\/sub>",
+      "effect_plus": "<i>P<\/i><sub>Sick<\/sub>: Treated ‒ Control",
+      "null_decision": "Reject <i>H<\/i><sub>0<\/sub>",
+      "null_words": "0.00",
+      "outcome_variable_name": "Outcome variable",
+      "p": 0.0018330171771013429,
+      "t": 3.1160330655631707
+    }
+  ],
+  "footnotes": [],
+  "name": "heTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": false,
+        "name": "outcome_variable_name",
+        "title": "Outcome variable",
+        "type": "string"
+      },
+      {
+        "combine": false,
+        "name": "effect_plus",
+        "title": "Effect",
+        "type": "string"
+      },
+      {
+        "name": "null_words",
+        "title": "<i>H<\/i><sub>0<\/sub>",
+        "type": "string"
+      },
+      {
+        "name": "CI",
+        "title": "CI",
+        "type": "string"
+      },
+      {
+        "name": "CI_compare",
+        "title": "Compare CI with <i>H<\/i><sub>0<\/sub>",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t",
+        "title": "<i>z<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "<i>p<\/i>, two tailed",
+        "type": "pvalue"
+      },
+      {
+        "name": "null_decision",
+        "title": "<i>H<\/i><sub>0<\/sub> decision",
+        "type": "string"
+      },
+      {
+        "name": "conclusion",
+        "title": "Conclusion",
+        "type": "string"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Hypothesis Evaluation"
+}

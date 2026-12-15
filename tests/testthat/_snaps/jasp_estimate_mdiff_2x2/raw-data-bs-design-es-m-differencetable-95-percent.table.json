@@ -1,0 +1,179 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "LL": 42.84959796624463,
+      "UL": 68.9145196808142,
+      "effect_size": 55.88205882352941,
+      "effect_type": "<b> Main effect of Condition <\/b>",
+      "effects_complex": "Self-Explain",
+      "outcome_variable_name": "Posttest"
+    },
+    {
+      "LL": 39.45001481918116,
+      "UL": 54.47170786989447,
+      "effect_size": 46.96086134453782,
+      "effect_type": "<b> Main effect of Condition <\/b>",
+      "effects_complex": "More Practice",
+      "outcome_variable_name": "Posttest"
+    },
+    {
+      "LL": -6.120672468728406,
+      "UL": 23.963067426711596,
+      "effect_size": 8.921197478991594,
+      "effect_type": "<b> Main effect of Condition <\/b>",
+      "effects_complex": "<b> Self-Explain ‒ More Practice <\/b>",
+      "outcome_variable_name": "Posttest"
+    },
+    {
+      "LL": 45.09295972905548,
+      "UL": 71.57346884237309,
+      "effect_size": 58.333214285714284,
+      "effect_type": "<b> Main effect of VarB <\/b>",
+      "effects_complex": "Experimental",
+      "outcome_variable_name": "Posttest"
+    },
+    {
+      "LL": 37.37153309101495,
+      "UL": 51.64787867369094,
+      "effect_size": 44.50970588235295,
+      "effect_type": "<b> Main effect of VarB <\/b>",
+      "effects_complex": "Control",
+      "outcome_variable_name": "Posttest"
+    },
+    {
+      "LL": -1.2183615443586593,
+      "UL": 28.86537835108134,
+      "effect_size": 13.823508403361341,
+      "effect_type": "<b> Main effect of VarB <\/b>",
+      "effects_complex": "<b> Experimental ‒ Control <\/b>",
+      "outcome_variable_name": "Posttest"
+    },
+    {
+      "LL": 35.96932954766671,
+      "UL": 84.03067045233328,
+      "effect_size": 60,
+      "effect_type": "<b> Simple effect of VarB at Condition: Self-Explain <\/b>",
+      "effects_complex": "Self-Explain: Experimental",
+      "outcome_variable_name": "Posttest"
+    },
+    {
+      "LL": 41.66921687498603,
+      "UL": 61.85901841913162,
+      "effect_size": 51.764117647058825,
+      "effect_type": "<b> Simple effect of VarB at Condition: Self-Explain <\/b>",
+      "effects_complex": "Self-Explain: Control",
+      "outcome_variable_name": "Posttest"
+    },
+    {
+      "LL": -17.829039361628393,
+      "UL": 34.30080406751074,
+      "effect_size": 8.235882352941175,
+      "effect_type": "<b> Simple effect of VarB at Condition: Self-Explain <\/b>",
+      "effects_complex": "<b> Self-Explain: Experimental ‒ Control <\/b>",
+      "outcome_variable_name": "Posttest"
+    },
+    {
+      "LL": 45.54238971353831,
+      "UL": 67.79046742931882,
+      "effect_size": 56.66642857142857,
+      "effect_type": "<b> Simple effect of VarB at Condition: More Practice <\/b>",
+      "effects_complex": "More Practice: Experimental",
+      "outcome_variable_name": "Posttest"
+    },
+    {
+      "LL": 27.160393345574263,
+      "UL": 47.35019488971986,
+      "effect_size": 37.25529411764706,
+      "effect_type": "<b> Simple effect of VarB at Condition: More Practice <\/b>",
+      "effects_complex": "More Practice: Control",
+      "outcome_variable_name": "Posttest"
+    },
+    {
+      "LL": 4.389441403068204,
+      "UL": 34.43282750449481,
+      "effect_size": 19.411134453781507,
+      "effect_type": "<b> Simple effect of VarB at Condition: More Practice <\/b>",
+      "effects_complex": "<b> More Practice: Experimental ‒ Control <\/b>",
+      "outcome_variable_name": "Posttest"
+    },
+    {
+      "LL": -17.829039361628393,
+      "UL": 34.30080406751074,
+      "effect_size": 8.235882352941175,
+      "effect_type": "<b> Interaction of Condition and VarB <\/b>",
+      "effects_complex": "Self-Explain: Experimental ‒ Control",
+      "outcome_variable_name": "Posttest"
+    },
+    {
+      "LL": 4.389441403068204,
+      "UL": 34.43282750449481,
+      "effect_size": 19.411134453781507,
+      "effect_type": "<b> Interaction of Condition and VarB <\/b>",
+      "effects_complex": "More Practice: Experimental ‒ Control",
+      "outcome_variable_name": "Posttest"
+    },
+    {
+      "LL": -41.25899199628034,
+      "UL": 18.90848779459966,
+      "effect_size": -11.17525210084034,
+      "effect_type": "<b> Interaction of Condition and VarB <\/b>",
+      "effects_complex": "<b> Difference of differences <\/b>",
+      "outcome_variable_name": "Posttest"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Variances are assumed equal, so <i>s<\/i><sub>p<\/sub> was used to calculate each CI."
+    }
+  ],
+  "name": "es_m_differenceTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "outcome_variable_name",
+        "title": "Outcome variable",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "effect_type",
+        "title": "Effect type",
+        "type": "string"
+      },
+      {
+        "name": "effects_complex",
+        "title": "Effect",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "effect_size",
+        "title": "<i>M<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "LL",
+        "overTitle": "95% CI",
+        "title": "LL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "UL",
+        "overTitle": "95% CI",
+        "title": "UL",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Mean Difference"
+}

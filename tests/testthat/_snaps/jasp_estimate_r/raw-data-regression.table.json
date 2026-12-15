@@ -1,0 +1,60 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "LL": 1.9423830078591378,
+      "UL": 3.8704138838456243,
+      "component": "Intercept (<i>a<\/i>)",
+      "values": 2.906398445852381
+    },
+    {
+      "LL": -0.07266515342101218,
+      "UL": 0.49671426046777256,
+      "component": "Slope (<i>b<\/i>)",
+      "values": 0.2120245535233802
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "<i>&#374;<\/i> = 2.906 + 0.212 * <i>X<\/i>"
+    }
+  ],
+  "name": "regression",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "component",
+        "title": "Component",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "values",
+        "title": "Value",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "LL",
+        "overTitle": "95% CI",
+        "title": "LL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "UL",
+        "overTitle": "95% CI",
+        "title": "UL",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Regression"
+}

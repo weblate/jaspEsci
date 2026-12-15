@@ -1,0 +1,52 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "LL": 0.5136437406839796,
+      "UL": 1.633417006465818,
+      "effect_plus": "<i>P<\/i><sub>Female<\/sub>: Resident, Commuter Odds Ratio",
+      "effect_size": 0.9159663865546218,
+      "outcome_variable_name": "Gender"
+    }
+  ],
+  "footnotes": [],
+  "name": "es_odds_ratio",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "outcome_variable_name",
+        "title": "Outcome variable",
+        "type": "string"
+      },
+      {
+        "name": "effect_plus",
+        "title": "CommuterStatus Effect <\/BR>",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "effect_size",
+        "title": "<i>OR<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "LL",
+        "overTitle": "95% CI",
+        "title": "LL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "UL",
+        "overTitle": "95% CI",
+        "title": "UL",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Odds Ratio"
+}

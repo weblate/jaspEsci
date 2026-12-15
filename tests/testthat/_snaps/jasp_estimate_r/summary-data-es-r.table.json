@@ -1,0 +1,78 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "LL": 0.0607,
+      "SE": 0.17206,
+      "UL": 0.7664,
+      "df": 18,
+      "effect": "X variable and Y variable",
+      "effect_size": 0.5,
+      "n": 20,
+      "x_variable_name": "X variable",
+      "y_variable_name": "Y variable"
+    }
+  ],
+  "footnotes": [],
+  "name": "es_r",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "x_variable_name",
+        "title": "<i>X<\/i> variable",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "y_variable_name",
+        "title": "<i>Y<\/i> variable",
+        "type": "string"
+      },
+      {
+        "name": "effect",
+        "title": "Grouping variable",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "effect_size",
+        "title": "<i>r<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "LL",
+        "overTitle": "95% CI",
+        "title": "LL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "UL",
+        "overTitle": "95% CI",
+        "title": "UL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "<i>SE<sub>r<\/sub><\/i>",
+        "type": "number"
+      },
+      {
+        "name": "n",
+        "title": "<i>n<\/i><sub>pairs<\/sub>",
+        "type": "integer"
+      },
+      {
+        "name": "df",
+        "title": "<i>df<\/i>",
+        "type": "integer"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Linear Correlation"
+}

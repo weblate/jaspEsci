@@ -1,0 +1,132 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "P": 0.7037037037037037,
+      "P_LL": 0.5705933984921528,
+      "P_SE": 0.06074691926014174,
+      "P_UL": 0.8087169463354335,
+      "P_adjusted": 0.6896551724137931,
+      "cases": 38,
+      "grouping_variable_level": "Commuter",
+      "grouping_variable_name": "CommuterStatus",
+      "n": 54,
+      "outcome_variable_level": "Female",
+      "outcome_variable_name": "Gender"
+    },
+    {
+      "P": 0.2962962962962963,
+      "P_LL": 0.19128305366456658,
+      "P_SE": 0.06074691926014174,
+      "P_UL": 0.42940660150784726,
+      "P_adjusted": 0.3103448275862069,
+      "cases": 16,
+      "grouping_variable_level": "Commuter",
+      "grouping_variable_name": "CommuterStatus",
+      "n": 54,
+      "outcome_variable_level": "Male",
+      "outcome_variable_name": "Gender"
+    },
+    {
+      "P": 0.6440677966101694,
+      "P_LL": 0.516034507534666,
+      "P_SE": 0.06065730203397999,
+      "P_UL": 0.7538067623066038,
+      "P_adjusted": 0.6349206349206349,
+      "cases": 38,
+      "grouping_variable_level": "Resident",
+      "grouping_variable_name": "CommuterStatus",
+      "n": 59,
+      "outcome_variable_level": "Female",
+      "outcome_variable_name": "Gender"
+    },
+    {
+      "P": 0.3559322033898305,
+      "P_LL": 0.24619323769339616,
+      "P_SE": 0.06065730203397998,
+      "P_UL": 0.48396549246533394,
+      "P_adjusted": 0.36507936507936506,
+      "cases": 21,
+      "grouping_variable_level": "Resident",
+      "grouping_variable_name": "CommuterStatus",
+      "n": 59,
+      "outcome_variable_level": "Male",
+      "outcome_variable_name": "Gender"
+    }
+  ],
+  "footnotes": [],
+  "name": "overviewTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "grouping_variable_name",
+        "title": "Grouping variable",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "grouping_variable_level",
+        "title": "CommuterStatus",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "outcome_variable_name",
+        "title": "Outcome variable",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "outcome_variable_level",
+        "title": "Level",
+        "type": "string"
+      },
+      {
+        "name": "cases",
+        "title": "Cases",
+        "type": "integer"
+      },
+      {
+        "name": "n",
+        "title": "<i>n<\/i>",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P",
+        "title": "<i>P<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P_LL",
+        "overTitle": "95% CI",
+        "title": "LL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P_UL",
+        "overTitle": "95% CI",
+        "title": "UL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P_SE",
+        "title": "<i>SE<\/i><sub>Proportion<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P_adjusted",
+        "title": "<i>P<\/i><sub>adjusted<\/sub>",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Overview"
+}

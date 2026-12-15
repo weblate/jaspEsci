@@ -1,0 +1,136 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "FE_CI_width": 0.12489929052797849,
+      "LL": 0.29490847093072536,
+      "RE_CI_width": 0.25397305040964957,
+      "SE": 0.06479023400760338,
+      "UL": 0.5064227771030012,
+      "effect_label": "Skill-Practice Correlation",
+      "effect_size": 0.40609018013113585,
+      "k": 16,
+      "moderator_variable_level": "Overall",
+      "moderator_variable_name": "Instrument_Type",
+      "p": 2.910925960893724e-11,
+      "z": 0.4309203601875554
+    },
+    {
+      "FE_CI_width": 0.18624139826078434,
+      "LL": 0.17830990756436904,
+      "RE_CI_width": 0.32278070198566,
+      "SE": 0.08234352889433506,
+      "UL": 0.46448675768017755,
+      "effect_label": "Skill-Practice Correlation",
+      "effect_size": 0.32892905060710464,
+      "k": 10,
+      "moderator_variable_level": "Non-Strings",
+      "moderator_variable_name": "Instrument_Type",
+      "p": 3.342214188088798e-05,
+      "z": 0.34162690177920113
+    },
+    {
+      "FE_CI_width": 0.16837532360538643,
+      "LL": 0.3504621452679436,
+      "RE_CI_width": 0.37030012897134873,
+      "SE": 0.09446605445105852,
+      "UL": 0.6268866826314365,
+      "effect_label": "Skill-Practice Correlation",
+      "effect_size": 0.5013595896988088,
+      "k": 6,
+      "moderator_variable_level": "Strings",
+      "moderator_variable_name": "Instrument_Type",
+      "p": 5.409483464172633e-09,
+      "z": 0.5511205771779334
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "   Estimate is based on a random effects (RE) model.  "
+    }
+  ],
+  "name": "es_metaTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "effect_label",
+        "title": "Effect",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "moderator_variable_name",
+        "title": "Moderator",
+        "type": "string"
+      },
+      {
+        "name": "moderator_variable_level",
+        "title": "Level",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "effect_size",
+        "title": "<i>r<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "LL",
+        "overTitle": "95% CI",
+        "title": "LL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "UL",
+        "overTitle": "95% CI",
+        "title": "UL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "<i>SE<\/i>",
+        "type": "number"
+      },
+      {
+        "name": "k",
+        "title": "<i>k<\/i>",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "<i>p<\/i>, two tailed",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "FE_CI_width",
+        "title": "FE CI length",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "RE_CI_width",
+        "title": "RE CI length",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "z",
+        "title": "<i>Z<\/i><sub><i>r<\/i><\/sub>",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Meta-Analytic Effect Sizes"
+}

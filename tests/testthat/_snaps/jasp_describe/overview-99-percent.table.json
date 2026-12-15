@@ -1,0 +1,138 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "df": 50,
+      "max": 93.33,
+      "mean": 48.758039215686274,
+      "mean_LL": 42.62479257370504,
+      "mean_SE": 3.0535554592498135,
+      "mean_UL": 54.89128585766751,
+      "median": 46.67,
+      "median_LL": 40,
+      "median_UL": 60,
+      "min": 0,
+      "missing": 0,
+      "moe": 6.133246641981238,
+      "n": 51,
+      "outcome_variable_name": "Posttest",
+      "q1": 33.33,
+      "q3": 66.67,
+      "sd": 21.806747764818837
+    }
+  ],
+  "footnotes": [],
+  "name": "overviewTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "outcome_variable_name",
+        "title": "Outcome variable",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "<i>M<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean_LL",
+        "overTitle": "99% CI",
+        "title": "LL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean_UL",
+        "overTitle": "99% CI",
+        "title": "UL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "moe",
+        "title": "<i>MoE<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean_SE",
+        "title": "<i>SE<\/i><sub>Mean<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "median",
+        "title": "<i>Mdn<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "median_LL",
+        "overTitle": "99% CI",
+        "title": "LL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "median_UL",
+        "overTitle": "99% CI",
+        "title": "UL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "sd",
+        "title": "<i>s<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "min",
+        "title": "Minimum",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "max",
+        "title": "Maximum",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "q1",
+        "overTitle": "Percentile",
+        "title": "25th",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "q3",
+        "overTitle": "Percentile",
+        "title": "75th",
+        "type": "number"
+      },
+      {
+        "name": "n",
+        "title": "<i>N<\/i>",
+        "type": "integer"
+      },
+      {
+        "name": "missing",
+        "title": "Missing",
+        "type": "integer"
+      },
+      {
+        "name": "df",
+        "title": "<i>df<\/i>",
+        "type": "integer"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Overview"
+}

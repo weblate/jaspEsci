@@ -1,0 +1,137 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Bonett, D.G. (2008). Confidence intervals for standardized linear contrasts of means. Psychological Methods. 13, 99-109, https://psycnet.apa.org/doiLanding?doi=10.1037%2F1082-989X.13.2.99."
+  ],
+  "data": [
+    {
+      "LL": -0.29140941600405956,
+      "UL": 1.135502848012537,
+      "d_biased": 0.43118992028418524,
+      "denominator": 20.689717127691402,
+      "effect_size": 0.4242662413864893,
+      "effect_type": "Main effect of Condition",
+      "effects_complex": "Self-Explain ‒ More Practice",
+      "numerator": 8.921197478991598,
+      "outcome_variable_name": "Posttest"
+    },
+    {
+      "LL": -0.0665720583891516,
+      "UL": 1.3746357741838957,
+      "d_biased": 0.6681342387644231,
+      "denominator": 20.689717127691402,
+      "effect_size": 0.6574059106840436,
+      "effect_type": "Main effect of VarB",
+      "effects_complex": "Experimental ‒ Control",
+      "numerator": 13.823508403361341,
+      "outcome_variable_name": "Posttest"
+    },
+    {
+      "LL": -0.8403094734559876,
+      "UL": 1.6195198259438104,
+      "d_biased": 0.3980664550467999,
+      "denominator": 20.689717127691402,
+      "effect_size": 0.39167464441989164,
+      "effect_type": "Simple effect of VarB at Condition: Self-Explain",
+      "effects_complex": "Self-Explain: Experimental ‒ Control",
+      "numerator": 8.235882352941175,
+      "outcome_variable_name": "Posttest"
+    },
+    {
+      "LL": 0.18711009305757154,
+      "UL": 1.6499791782368987,
+      "d_biased": 0.9382020224820463,
+      "denominator": 20.689717127691402,
+      "effect_size": 0.9231371769481956,
+      "effect_type": "Simple effect of VarB at Condition: More Practice",
+      "effects_complex": "More Practice: Experimental ‒ Control",
+      "numerator": 19.411134453781507,
+      "outcome_variable_name": "Posttest"
+    },
+    {
+      "LL": -1.9493252277510549,
+      "UL": 0.8920078011987228,
+      "d_biased": -0.5401355674352464,
+      "denominator": 20.689717127691402,
+      "effect_size": -0.531462532528304,
+      "effect_type": "Interaction of Condition and VarB",
+      "effects_complex": "Difference of differences",
+      "numerator": -11.175252100840332,
+      "outcome_variable_name": "Posttest"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "This standardized mean difference is called <i>d<\/i><sub>s<\/sub>\nbecause the standardizer used was <i>s<\/i><sub>p<\/sub>.<br>\n<i>d<\/i><sub>s<\/sub> has\nbeen corrected for bias.\nCorrection for bias can be important when <i>df<\/i> < 50.  See the rightmost column for the biased value.<br>"
+    }
+  ],
+  "name": "smdTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "outcome_variable_name",
+        "title": "Outcome variable",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "effect_type",
+        "title": "Effect type",
+        "type": "string"
+      },
+      {
+        "name": "effects_complex",
+        "title": "Effect",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "numerator",
+        "overTitle": "Numerator",
+        "title": "<i>M<\/i><sub>diff<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "denominator",
+        "overTitle": "Standardizer",
+        "title": "<i>s<\/i><sub>p<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "effect_size",
+        "title": "<i>d<\/i><sub>s<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "LL",
+        "overTitle": "95% CI",
+        "title": "LL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "UL",
+        "overTitle": "95% CI",
+        "title": "UL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "d_biased",
+        "title": "<i>d<\/i><sub>s<\/sub><sub>.biased<\/sub>",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Standardized Mean Difference"
+}

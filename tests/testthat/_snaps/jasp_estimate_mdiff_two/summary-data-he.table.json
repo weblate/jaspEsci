@@ -1,0 +1,81 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "CI": "95% CI [0.07949107, 3.920509]",
+      "CI_compare": "The 95% CI does not contain <i>H<\/i><sub>0<\/sub>",
+      "conclusion": "At α = 0.05, 0.00 is not a plausible value of μ<sub>diff<\/sub>",
+      "df": 38,
+      "effect": "Comparison group ‒ Reference group",
+      "null_decision": "Reject <i>H<\/i><sub>0<\/sub>",
+      "null_words": "0.00",
+      "outcome_variable_name": "Outcome variable",
+      "p": 0.04166531496755005,
+      "t": 2.1081851067789197
+    }
+  ],
+  "footnotes": [],
+  "name": "heTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": false,
+        "name": "outcome_variable_name",
+        "title": "Outcome variable",
+        "type": "string"
+      },
+      {
+        "combine": false,
+        "name": "effect",
+        "title": "Effect",
+        "type": "string"
+      },
+      {
+        "name": "null_words",
+        "title": "<i>H<\/i><sub>0<\/sub>",
+        "type": "string"
+      },
+      {
+        "name": "CI",
+        "title": "CI",
+        "type": "string"
+      },
+      {
+        "name": "CI_compare",
+        "title": "Compare CI with <i>H<\/i><sub>0<\/sub>",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t",
+        "title": "<i>t<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "df",
+        "title": "<i>df<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "<i>p<\/i>, two tailed",
+        "type": "pvalue"
+      },
+      {
+        "name": "null_decision",
+        "title": "<i>H<\/i><sub>0<\/sub> decision",
+        "type": "string"
+      },
+      {
+        "name": "conclusion",
+        "title": "Conclusion",
+        "type": "string"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Hypothesis Evaluation"
+}

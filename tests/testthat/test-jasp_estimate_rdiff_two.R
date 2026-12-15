@@ -30,9 +30,9 @@ test_that("jasp_estimate_rdiff_two raw data check tables and figures", {
   results$options <- options
 
   # tests for graphs and tables
-  testthat::expect_snapshot(results$results$overviewTable$data)
-  testthat::expect_snapshot(results$results$es_r$data)
-  testthat::expect_snapshot(results$results$es_r_difference$data)
+  jaspTools::expect_snapshot_table(results$results$overviewTable, "raw-data-overview")
+  jaspTools::expect_snapshot_table(results$results$es_r, "raw-data-es-r")
+  jaspTools::expect_snapshot_table(results$results$es_r_difference, "raw-data-es-r-difference")
   testthat::expect_snapshot(results$results$heTable$data)
 
   vdiffr::expect_doppelganger(
@@ -80,9 +80,9 @@ test_that("jasp_estimate_rdiff_two summary data check tables and figures", {
 
   # tests for graphs and tables
   testthat::expect_snapshot(results$results$overviewTable$data)
-  testthat::expect_snapshot(results$results$es_r$data)
-  testthat::expect_snapshot(results$results$es_r_difference$data)
-  testthat::expect_snapshot(results$results$heTable$data)
+  jaspTools::expect_snapshot_table(results$results$es_r, "summary-data-es-r")
+  jaspTools::expect_snapshot_table(results$results$es_r_difference, "summary-data-es-r-difference")
+  jaspTools::expect_snapshot_table(results$results$heTable, "summary-data-he")
 
   vdiffr::expect_doppelganger(
     "jasp_estimate_rdiff_two_summary_mdiffplot",

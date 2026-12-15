@@ -1,0 +1,262 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "LL": 9.290575833794678,
+      "SE": 0.3561951712193752,
+      "UL": 10.709424166205322,
+      "df": 76,
+      "effect_size": 10,
+      "effect_type": "<b> Main effect of Variable A <\/b>",
+      "effects_complex": "A2 level",
+      "moe": 0.7094241662053218,
+      "outcome_variable_name": "My outcome variable",
+      "s_component": 2.252776065213762
+    },
+    {
+      "LL": 11.790575833794678,
+      "SE": 0.3561951712193752,
+      "UL": 13.209424166205322,
+      "df": 76,
+      "effect_size": 12.5,
+      "effect_type": "<b> Main effect of Variable A <\/b>",
+      "effects_complex": "A1 level",
+      "moe": 0.7094241662053218,
+      "outcome_variable_name": "My outcome variable",
+      "s_component": 2.252776065213762
+    },
+    {
+      "LL": -3.5032772773227894,
+      "SE": 0.5037360419902471,
+      "UL": -1.4967227226772104,
+      "df": 76,
+      "effect_size": -2.5,
+      "effect_type": "<b> Main effect of Variable A <\/b>",
+      "effects_complex": "<b> A2 level ‒ A1 level <\/b>",
+      "moe": 1.0032772773227894,
+      "outcome_variable_name": "My outcome variable",
+      "s_component": 2.252776065213762
+    },
+    {
+      "LL": 11.790575833794678,
+      "SE": 0.3561951712193752,
+      "UL": 13.209424166205322,
+      "df": 76,
+      "effect_size": 12.5,
+      "effect_type": "<b> Main effect of Variable B <\/b>",
+      "effects_complex": "B2 level",
+      "moe": 0.7094241662053218,
+      "outcome_variable_name": "My outcome variable",
+      "s_component": 2.252776065213762
+    },
+    {
+      "LL": 9.290575833794678,
+      "SE": 0.3561951712193752,
+      "UL": 10.709424166205322,
+      "df": 76,
+      "effect_size": 10,
+      "effect_type": "<b> Main effect of Variable B <\/b>",
+      "effects_complex": "B1 level",
+      "moe": 0.7094241662053218,
+      "outcome_variable_name": "My outcome variable",
+      "s_component": 2.252776065213762
+    },
+    {
+      "LL": 1.4967227226772104,
+      "SE": 0.5037360419902471,
+      "UL": 3.5032772773227894,
+      "df": 76,
+      "effect_size": 2.5,
+      "effect_type": "<b> Main effect of Variable B <\/b>",
+      "effects_complex": "<b> B2 level ‒ B1 level <\/b>",
+      "moe": 1.0032772773227894,
+      "outcome_variable_name": "My outcome variable",
+      "s_component": 2.252776065213762
+    },
+    {
+      "LL": 8.99672272267721,
+      "SE": 0.5037360419902471,
+      "UL": 11.00327727732279,
+      "df": 76,
+      "effect_size": 10,
+      "effect_type": "<b> Simple effect of Variable B at Variable A: A2 level <\/b>",
+      "effects_complex": "A2 level: B2 level",
+      "moe": 1.0032772773227894,
+      "outcome_variable_name": "My outcome variable",
+      "s_component": 2.252776065213762
+    },
+    {
+      "LL": 8.99672272267721,
+      "SE": 0.5037360419902471,
+      "UL": 11.00327727732279,
+      "df": 76,
+      "effect_size": 10,
+      "effect_type": "<b> Simple effect of Variable B at Variable A: A2 level <\/b>",
+      "effects_complex": "A2 level: B1 level",
+      "moe": 1.0032772773227894,
+      "outcome_variable_name": "My outcome variable",
+      "s_component": 2.252776065213762
+    },
+    {
+      "LL": -1.418848332410642,
+      "SE": 0.7123903424387504,
+      "UL": 1.418848332410642,
+      "df": 76,
+      "effect_size": 0,
+      "effect_type": "<b> Simple effect of Variable B at Variable A: A2 level <\/b>",
+      "effects_complex": "<b> A2 level: B2 level ‒ B1 level <\/b>",
+      "moe": 1.418848332410642,
+      "outcome_variable_name": "My outcome variable",
+      "s_component": 2.252776065213762
+    },
+    {
+      "LL": 13.99672272267721,
+      "SE": 0.5037360419902471,
+      "UL": 16.00327727732279,
+      "df": 76,
+      "effect_size": 15,
+      "effect_type": "<b> Simple effect of Variable B at Variable A: A1 level <\/b>",
+      "effects_complex": "A1 level: B2 level",
+      "moe": 1.0032772773227903,
+      "outcome_variable_name": "My outcome variable",
+      "s_component": 2.252776065213762
+    },
+    {
+      "LL": 8.99672272267721,
+      "SE": 0.5037360419902471,
+      "UL": 11.00327727732279,
+      "df": 76,
+      "effect_size": 10,
+      "effect_type": "<b> Simple effect of Variable B at Variable A: A1 level <\/b>",
+      "effects_complex": "A1 level: B1 level",
+      "moe": 1.0032772773227894,
+      "outcome_variable_name": "My outcome variable",
+      "s_component": 2.252776065213762
+    },
+    {
+      "LL": 3.581151667589358,
+      "SE": 0.7123903424387504,
+      "UL": 6.418848332410642,
+      "df": 76,
+      "effect_size": 5,
+      "effect_type": "<b> Simple effect of Variable B at Variable A: A1 level <\/b>",
+      "effects_complex": "<b> A1 level: B2 level ‒ B1 level <\/b>",
+      "moe": 1.4188483324106418,
+      "outcome_variable_name": "My outcome variable",
+      "s_component": 2.252776065213762
+    },
+    {
+      "LL": -1.418848332410642,
+      "SE": 0.7123903424387504,
+      "UL": 1.418848332410642,
+      "df": 76,
+      "effect_size": 0,
+      "effect_type": "<b> Interaction of Variable A and Variable B <\/b>",
+      "effects_complex": "A2 level: B2 level ‒ B1 level",
+      "moe": 1.418848332410642,
+      "outcome_variable_name": "My outcome variable",
+      "s_component": 2.252776065213762
+    },
+    {
+      "LL": 3.581151667589358,
+      "SE": 0.7123903424387504,
+      "UL": 6.418848332410642,
+      "df": 76,
+      "effect_size": 5,
+      "effect_type": "<b> Interaction of Variable A and Variable B <\/b>",
+      "effects_complex": "A1 level: B2 level ‒ B1 level",
+      "moe": 1.4188483324106418,
+      "outcome_variable_name": "My outcome variable",
+      "s_component": 2.252776065213762
+    },
+    {
+      "LL": -7.006554554645579,
+      "SE": 1.0074720839804943,
+      "UL": -2.993445445354421,
+      "df": 76,
+      "effect_size": -5,
+      "effect_type": "<b> Interaction of Variable A and Variable B <\/b>",
+      "effects_complex": "<b> Difference of differences <\/b>",
+      "moe": 2.0065545546455787,
+      "outcome_variable_name": "My outcome variable",
+      "s_component": 2.252776065213762
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Variances are assumed equal, so <i>s<\/i><sub>p<\/sub> was used to calculate each CI."
+    }
+  ],
+  "name": "es_m_differenceTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "outcome_variable_name",
+        "title": "Outcome variable",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "effect_type",
+        "title": "Effect type",
+        "type": "string"
+      },
+      {
+        "name": "effects_complex",
+        "title": "Effect",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "effect_size",
+        "title": "<i>M<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "LL",
+        "overTitle": "95% CI",
+        "title": "LL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "UL",
+        "overTitle": "95% CI",
+        "title": "UL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "moe",
+        "title": "<i>MoE<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "<i>SE<\/i>",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "<i>df<\/i>",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "s_component",
+        "title": "<i>s<\/i><sub>p<\/sub>",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Mean Difference"
+}

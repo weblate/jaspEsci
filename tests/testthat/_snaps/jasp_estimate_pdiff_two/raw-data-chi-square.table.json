@@ -1,0 +1,62 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Commuter": "38 (<i>36<\/i>)",
+      "Resident": "38 (<i>40<\/i>)",
+      "esci_Totals": "<b>76<\/b>",
+      "outcome_variable_level": "Female"
+    },
+    {
+      "Commuter": "16 (<i>18<\/i>)",
+      "Resident": "21 (<i>19<\/i>)",
+      "esci_Totals": "<b>37<\/b>",
+      "outcome_variable_level": "Male"
+    },
+    {
+      "Commuter": "<b>54<\/b>",
+      "Resident": "<b>59<\/b>",
+      "esci_Totals": "<b> 113 <\/b>",
+      "outcome_variable_level": "Total"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "&#120536;<sup>2<\/sup>(1) = 0.46, <i>p<\/i> = 0.50.  Continuity correction has *not* been applied."
+    }
+  ],
+  "name": "chi_square",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "outcome_variable_level",
+        "title": "Gender",
+        "type": "string"
+      },
+      {
+        "name": "Commuter",
+        "overTitle": "CommuterStatus",
+        "title": "Commuter",
+        "type": "string"
+      },
+      {
+        "name": "Resident",
+        "overTitle": "CommuterStatus",
+        "title": "Resident",
+        "type": "string"
+      },
+      {
+        "name": "esci_Totals",
+        "title": "Total",
+        "type": "string"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Chi-Square Analysis"
+}

@@ -1,0 +1,216 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "df": 73,
+      "grouping_variable_level": "Female",
+      "max": 4,
+      "mean": 3.4231081081081083,
+      "mean_LL": 3.319441834896069,
+      "mean_SE": 0.052015264781555104,
+      "mean_UL": 3.5267743813201475,
+      "median": 3.535,
+      "median_LL": 3.420152717792434,
+      "median_SE": 0.058596628873523654,
+      "median_UL": 3.6498472822075665,
+      "min": 2,
+      "missing": 2,
+      "moe": 0.10366627321203925,
+      "n": 74,
+      "outcome_variable_name": "GPA",
+      "q1": 3,
+      "q3": 3.8,
+      "sd": 0.4474522265022839
+    },
+    {
+      "df": 34,
+      "grouping_variable_level": "Male",
+      "max": 3.9,
+      "mean": 3.1997142857142857,
+      "mean_LL": 3.01556514404118,
+      "mean_SE": 0.09061367410702463,
+      "mean_UL": 3.3838634273873915,
+      "median": 3.1,
+      "median_LL": 2.8458874742918794,
+      "median_SE": 0.12965163018939532,
+      "median_UL": 3.354112525708121,
+      "min": 1.75,
+      "missing": 2,
+      "moe": 0.1841491416731058,
+      "n": 35,
+      "outcome_variable_name": "GPA",
+      "q1": 2.94,
+      "q3": 3.74,
+      "sd": 0.5360777254569457
+    },
+    {
+      "df": 75,
+      "grouping_variable_level": "Female",
+      "max": 4.8,
+      "mean": 3.629605263157895,
+      "mean_LL": 3.478245309579147,
+      "mean_SE": 0.0759800160220987,
+      "mean_UL": 3.7809652167366425,
+      "median": 3.8,
+      "median_LL": 3.6208925370488054,
+      "median_SE": 0.09138303783333324,
+      "median_UL": 3.979107462951194,
+      "min": 2,
+      "missing": 0,
+      "moe": 0.15135995357874776,
+      "n": 76,
+      "outcome_variable_name": "SWB",
+      "q1": 3.2,
+      "q3": 4,
+      "sd": 0.6623784231378589
+    },
+    {
+      "df": 36,
+      "grouping_variable_level": "Male",
+      "max": 5,
+      "mean": 3.597297297297297,
+      "mean_LL": 3.3084980298775526,
+      "mean_SE": 0.14239934997102152,
+      "mean_UL": 3.886096564717042,
+      "median": 3.8,
+      "median_LL": 3.547097573258614,
+      "median_SE": 0.12903422141235663,
+      "median_UL": 4.052902426741386,
+      "min": 1,
+      "missing": 0,
+      "moe": 0.2887992674197446,
+      "n": 37,
+      "outcome_variable_name": "SWB",
+      "q1": 3.2,
+      "q3": 4.2,
+      "sd": 0.8661814303425526
+    }
+  ],
+  "footnotes": [],
+  "name": "overviewTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "outcome_variable_name",
+        "title": "Outcome variable",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "grouping_variable_level",
+        "title": "Gender",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "<i>M<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean_LL",
+        "overTitle": "95% CI",
+        "title": "LL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean_UL",
+        "overTitle": "95% CI",
+        "title": "UL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "moe",
+        "title": "<i>MoE<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean_SE",
+        "title": "<i>SE<\/i><sub>Mean<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "median",
+        "title": "<i>Mdn<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "median_LL",
+        "overTitle": "95% CI",
+        "title": "LL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "median_UL",
+        "overTitle": "95% CI",
+        "title": "UL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "median_SE",
+        "title": "<i>SE<\/i><sub>Median<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "sd",
+        "title": "<i>s<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "min",
+        "title": "Minimum",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "max",
+        "title": "Maximum",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "q1",
+        "overTitle": "Percentile",
+        "title": "25th",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "q3",
+        "overTitle": "Percentile",
+        "title": "75th",
+        "type": "number"
+      },
+      {
+        "name": "n",
+        "title": "<i>n<\/i>",
+        "type": "integer"
+      },
+      {
+        "name": "missing",
+        "title": "Missing",
+        "type": "integer"
+      },
+      {
+        "format": "dp:0",
+        "name": "df",
+        "title": "<i>df<\/i>",
+        "type": "integer"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Overview"
+}

@@ -1,0 +1,86 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Bonett, D.G. & Price, R. M. (2020). Confidence intervals for ratios of means and medians. Journal of Educational and Behavioral Statistics. 45, 750-770, https://journals.sagepub.com/doi/10.3102/1076998620934125."
+  ],
+  "data": [
+    {
+      "LL": 0.6303625999553657,
+      "UL": 1.154012713130906,
+      "comparison_mean": 34.667,
+      "effect": "Self-Explain / More Practice",
+      "effect_size": 0.852904715798162,
+      "outcome_variable_name": "Pretest",
+      "reference_mean": 40.645806451612906
+    },
+    {
+      "LL": 0.8908471070588663,
+      "UL": 1.4887326069133866,
+      "comparison_mean": 52.9995,
+      "effect": "Self-Explain / More Practice",
+      "effect_size": 1.151621958827199,
+      "outcome_variable_name": "Posttest",
+      "reference_mean": 46.02161290322581
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "This effect-size measure is appropriate only for true ratio scales."
+    }
+  ],
+  "name": "es_m_ratioTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "outcome_variable_name",
+        "title": "Outcome variable",
+        "type": "string"
+      },
+      {
+        "name": "effect",
+        "title": "Condition<\/BR>Effect",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "comparison_mean",
+        "title": "<i>M<\/i><sub>Self-Explain<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "reference_mean",
+        "title": "<i>M<\/i><sub>More Practice<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "effect_size",
+        "title": "<i>M<\/i><sub>Self-Explain<\/sub>/<i>M<\/i><sub>More Practice<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "LL",
+        "overTitle": "95% CI",
+        "title": "LL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "UL",
+        "overTitle": "95% CI",
+        "title": "UL",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Ratio of Means"
+}

@@ -1,0 +1,52 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "LL": 1.0854265886833963,
+      "UL": 3.5958524962265543,
+      "effect_plus": "<i>P<\/i><sub>Sick<\/sub>: Treated, Control Odds Ratio",
+      "effect_size": 1.975609756097561,
+      "outcome_variable_name": "Outcome variable"
+    }
+  ],
+  "footnotes": [],
+  "name": "es_odds_ratio",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "outcome_variable_name",
+        "title": "Outcome variable",
+        "type": "string"
+      },
+      {
+        "name": "effect_plus",
+        "title": " Effect <\/BR>",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "effect_size",
+        "title": "<i>OR<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "LL",
+        "overTitle": "95% CI",
+        "title": "LL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "UL",
+        "overTitle": "95% CI",
+        "title": "UL",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Odds Ratio"
+}

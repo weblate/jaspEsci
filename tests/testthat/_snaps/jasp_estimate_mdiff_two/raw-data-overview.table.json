@@ -1,0 +1,201 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "df": 49,
+      "grouping_variable_level": "More Practice",
+      "max": 80,
+      "mean": 40.645806451612906,
+      "mean_LL": 33.568704761955274,
+      "mean_SE": 3.521690334803071,
+      "mean_UL": 47.72290814127054,
+      "median": 40,
+      "min": 6.67,
+      "missing": 0,
+      "moe": 7.077101689657631,
+      "n": 31,
+      "outcome_variable_name": "Pretest",
+      "q1": 26.67,
+      "q3": 50,
+      "s_pooled": 19.607941943039467,
+      "sd": 20.246667836822525
+    },
+    {
+      "df": 49,
+      "grouping_variable_level": "Self-Explain",
+      "max": 60,
+      "mean": 34.667,
+      "mean_LL": 25.856079451900605,
+      "mean_SE": 4.384469108350556,
+      "mean_UL": 43.4779205480994,
+      "median": 40,
+      "min": 6.67,
+      "missing": 0,
+      "moe": 8.810920548099396,
+      "n": 20,
+      "outcome_variable_name": "Pretest",
+      "q1": 20,
+      "q3": 48.334999999999994,
+      "s_pooled": 19.607941943039467,
+      "sd": 18.554714566157546
+    },
+    {
+      "df": 49,
+      "grouping_variable_level": "More Practice",
+      "max": 86.67,
+      "mean": 46.02161290322581,
+      "mean_LL": 38.17057800184062,
+      "mean_SE": 3.9068131196723503,
+      "mean_UL": 53.872647804611,
+      "median": 46.67,
+      "min": 6.67,
+      "missing": 0,
+      "moe": 7.851034901385191,
+      "n": 31,
+      "outcome_variable_name": "Posttest",
+      "q1": 33.33,
+      "q3": 63.335,
+      "s_pooled": 21.75221485994849,
+      "sd": 20.752966068616825
+    },
+    {
+      "df": 49,
+      "grouping_variable_level": "Self-Explain",
+      "max": 93.33,
+      "mean": 52.9995,
+      "mean_LL": 43.2250403737449,
+      "mean_SE": 4.86394310880259,
+      "mean_UL": 62.77395962625509,
+      "median": 56.665,
+      "min": 0,
+      "missing": 0,
+      "moe": 9.774459626255094,
+      "n": 20,
+      "outcome_variable_name": "Posttest",
+      "q1": 38.332499999999996,
+      "q3": 68.335,
+      "s_pooled": 21.75221485994849,
+      "sd": 23.242673656105282
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Variances are assumed equal, so <i>s<\/i><sub>p<\/sub> was used to calculate each CI."
+    }
+  ],
+  "name": "overviewTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "outcome_variable_name",
+        "title": "Outcome variable",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "grouping_variable_level",
+        "title": "Condition",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "<i>M<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean_LL",
+        "overTitle": "95% CI",
+        "title": "LL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean_UL",
+        "overTitle": "95% CI",
+        "title": "UL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "moe",
+        "title": "<i>MoE<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean_SE",
+        "title": "<i>SE<\/i><sub>Mean<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "median",
+        "title": "<i>Mdn<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "sd",
+        "title": "<i>s<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "min",
+        "title": "Minimum",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "max",
+        "title": "Maximum",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "q1",
+        "overTitle": "Percentile",
+        "title": "25th",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "q3",
+        "overTitle": "Percentile",
+        "title": "75th",
+        "type": "number"
+      },
+      {
+        "name": "n",
+        "title": "<i>n<\/i>",
+        "type": "integer"
+      },
+      {
+        "name": "missing",
+        "title": "Missing",
+        "type": "integer"
+      },
+      {
+        "name": "df",
+        "title": "<i>df<\/i>",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "s_pooled",
+        "title": "<i>s<\/i><sub>p<\/sub>",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Overview"
+}

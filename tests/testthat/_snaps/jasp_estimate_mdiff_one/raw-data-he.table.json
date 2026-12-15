@@ -1,0 +1,85 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "CI": "95% CI [32.77917, 43.82318]",
+      "CI_compare": "The 95% CI does not contain <i>H<\/i><sub>0<\/sub>",
+      "conclusion": "At α = 0.05, 0.00 is not a plausible value of μ",
+      "df": 50,
+      "effect": "Pretest ‒ Reference value",
+      "null_decision": "Reject <i>H<\/i><sub>0<\/sub>",
+      "null_words": "0.00",
+      "p": 7.646966725894826e-19,
+      "t": 13.931571939485098
+    },
+    {
+      "CI": "95% CI [42.62479, 54.89129]",
+      "CI_compare": "The 95% CI does not contain <i>H<\/i><sub>0<\/sub>",
+      "conclusion": "At α = 0.05, 0.00 is not a plausible value of μ",
+      "df": 50,
+      "effect": "Posttest ‒ Reference value",
+      "null_decision": "Reject <i>H<\/i><sub>0<\/sub>",
+      "null_words": "0.00",
+      "p": 2.8545622243624483e-21,
+      "t": 15.96762851252257
+    }
+  ],
+  "footnotes": [],
+  "name": "heTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": false,
+        "name": "effect",
+        "title": "Effect",
+        "type": "string"
+      },
+      {
+        "name": "null_words",
+        "title": "<i>H<\/i><sub>0<\/sub>",
+        "type": "string"
+      },
+      {
+        "name": "CI",
+        "title": "CI",
+        "type": "string"
+      },
+      {
+        "name": "CI_compare",
+        "title": "Compare CI with <i>H<\/i><sub>0<\/sub>",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t",
+        "title": "<i>t<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "df",
+        "title": "<i>df<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "<i>p<\/i>, two tailed",
+        "type": "pvalue"
+      },
+      {
+        "name": "null_decision",
+        "title": "<i>H<\/i><sub>0<\/sub> decision",
+        "type": "string"
+      },
+      {
+        "name": "conclusion",
+        "title": "Conclusion",
+        "type": "string"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Hypothesis Evaluation"
+}

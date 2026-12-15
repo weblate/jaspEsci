@@ -30,9 +30,9 @@ test_that("jasp_estimate_pdiff_paired raw data check tables and figures", {
   results$options <- options
 
   # tests - start testing graphs when they are working from jaspTools
-  testthat::expect_snapshot(results$results$overviewTable$data)
-  testthat::expect_snapshot(results$results$es_proportion_difference$data)
-  testthat::expect_snapshot(results$results$heTable$data)
+  jaspTools::expect_snapshot_table(results$results$overviewTable, "raw-data-overview")
+  jaspTools::expect_snapshot_table(results$results$es_proportion_difference, "raw-data-es-proportion-difference")
+  jaspTools::expect_snapshot_table(results$results$heTable, "raw-data-he")
   vdiffr::expect_doppelganger(
     "jasp_estimate_pdiff_paired_raw_mdiffplot",
     results$state$figures[[results$results$mdiffPlot$data]]$obj
@@ -73,9 +73,9 @@ test_that("jasp_estimate_pdiff_paired summary data check tables and figures", {
   results$options <- options
 
   # tests - tables and graphs
-  testthat::expect_snapshot(results$results$overviewTable$data)
-  testthat::expect_snapshot(results$results$es_proportion_difference$data)
-  testthat::expect_snapshot(results$results$heTable$data)
+  jaspTools::expect_snapshot_table(results$results$overviewTable, "summary-data-overview")
+  jaspTools::expect_snapshot_table(results$results$es_proportion_difference, "summary-data-es-proportion-difference")
+  jaspTools::expect_snapshot_table(results$results$heTable, "summary-data-he")
   vdiffr::expect_doppelganger(
     "jasp_estimate_pdiff_paired_summary_mdiffplot",
     results$state$figures[[results$results$mdiffPlot$data]]$obj

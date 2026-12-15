@@ -1,0 +1,131 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "grouping_variable_A_level": "More Practice",
+      "grouping_variable_B_level": "Control",
+      "mean": 37.25529411764706,
+      "mean_LL": 27.160393345574263,
+      "mean_UL": 47.35019488971986,
+      "median": 33.33,
+      "n": 17,
+      "outcome_variable_name": "Posttest",
+      "s_pooled": 20.689717127691402,
+      "sd": 18.41666470810033
+    },
+    {
+      "grouping_variable_A_level": "More Practice",
+      "grouping_variable_B_level": "Experimental",
+      "mean": 56.66642857142857,
+      "mean_LL": 45.54238971353831,
+      "mean_UL": 67.79046742931882,
+      "median": 56.665,
+      "n": 14,
+      "outcome_variable_name": "Posttest",
+      "s_pooled": 20.689717127691402,
+      "sd": 18.812843651711358
+    },
+    {
+      "grouping_variable_A_level": "Self-Explain",
+      "grouping_variable_B_level": "Control",
+      "mean": 51.764117647058825,
+      "mean_LL": 41.66921687498603,
+      "mean_UL": 61.85901841913162,
+      "median": 53.33,
+      "n": 17,
+      "outcome_variable_name": "Posttest",
+      "s_pooled": 20.689717127691402,
+      "sd": 23.276425858264712
+    },
+    {
+      "grouping_variable_A_level": "Self-Explain",
+      "grouping_variable_B_level": "Experimental",
+      "mean": 60,
+      "mean_LL": 35.96932954766671,
+      "mean_UL": 84.03067045233328,
+      "median": 60,
+      "n": 3,
+      "outcome_variable_name": "Posttest",
+      "s_pooled": 20.689717127691402,
+      "sd": 26.67
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "  Variances are assumed equal, so <i>s<\/i><sub>p<\/sub> was used to calculate each CI."
+    }
+  ],
+  "name": "overviewTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "outcome_variable_name",
+        "title": "Outcome variable",
+        "type": "string"
+      },
+      {
+        "combine": false,
+        "name": "grouping_variable_A_level",
+        "title": "Condition",
+        "type": "string"
+      },
+      {
+        "combine": false,
+        "name": "grouping_variable_B_level",
+        "title": "VarB",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "<i>M<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean_LL",
+        "overTitle": "95% CI",
+        "title": "LL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean_UL",
+        "overTitle": "95% CI",
+        "title": "UL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "median",
+        "title": "<i>Mdn<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "sd",
+        "title": "<i>s<\/i>",
+        "type": "number"
+      },
+      {
+        "name": "n",
+        "title": "<i>n<\/i>",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "s_pooled",
+        "title": "<i>s<\/i><sub>p<\/sub>",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Overview"
+}

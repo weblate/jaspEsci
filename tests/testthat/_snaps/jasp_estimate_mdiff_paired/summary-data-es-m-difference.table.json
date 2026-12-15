@@ -1,0 +1,122 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "LL": 10.970368305876177,
+      "SE": 0.49193495504995377,
+      "UL": 13.029631694123823,
+      "df": 19,
+      "effect": "Comparison measure",
+      "effect_size": 12,
+      "moe": 1.0296316941238235,
+      "n_component": 0.22360679774997896,
+      "s_component": 2.2,
+      "t_multiplier": 2.093024054408309
+    },
+    {
+      "LL": 9.06397118716016,
+      "SE": 0.4472135954999579,
+      "UL": 10.93602881283984,
+      "df": 19,
+      "effect": "Reference measure",
+      "effect_size": 10,
+      "moe": 0.9360288128398402,
+      "n_component": 0.22360679774997896,
+      "s_component": 2.0000000000000013,
+      "t_multiplier": 2.093024054408309
+    },
+    {
+      "LL": 1.2338273962268942,
+      "SE": 0.3660601043544625,
+      "UL": 2.766172603773106,
+      "df": 19,
+      "effect": "Comparison measure ‒ Reference measure",
+      "effect_size": 2,
+      "moe": 0.7661726037731058,
+      "n_component": 0.22360679774997896,
+      "s_component": 1.6370705543744897,
+      "t_multiplier": 2.093024054408309
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "<i>s<\/i><sub>diff<\/sub> = 1.637071"
+    }
+  ],
+  "name": "es_m_differenceTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "effect",
+        "title": "Effect",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "effect_size",
+        "title": "<i>M<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "LL",
+        "overTitle": "95% CI",
+        "title": "LL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "UL",
+        "overTitle": "95% CI",
+        "title": "UL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "moe",
+        "title": "<i>MoE<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "<i>SE<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "dp:2",
+        "name": "df",
+        "title": "<i>df<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t_multiplier",
+        "overTitle": "Calculation component",
+        "title": "<i>t<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "s_component",
+        "overTitle": "Calculation component",
+        "title": "Variability",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "n_component",
+        "overTitle": "Calculation component",
+        "title": "Sample size",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Mean Difference"
+}

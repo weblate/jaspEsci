@@ -1,0 +1,92 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Bonett, D.G. (2008). Confidence intervals for standardized linear contrasts of means. Psychological Methods. 13, 99-109, https://psycnet.apa.org/doiLanding?doi=10.1037%2F1082-989X.13.2.99."
+  ],
+  "data": [
+    {
+      "LL": 0.2735,
+      "SE": 0.11758,
+      "UL": 0.7344,
+      "d_biased": 0.4989,
+      "denominator": 20.748583357264017,
+      "df": 50,
+      "effect": "Posttest - Pretest",
+      "effect_size": 0.4989,
+      "numerator": 10.456862745098036
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "This standardized mean difference is called <i>d<\/i><sub>avg<\/sub>\nbecause the standardizer used was <i>s<\/i><sub>avg<\/sub>.<br>\n<i>d<\/i><sub>avg<\/sub> has\nbeen corrected for bias.\nCorrection for bias can be important when <i>df<\/i> < 50.<br>"
+    }
+  ],
+  "name": "smdTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "effect",
+        "title": " Effect <\/BR>",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "numerator",
+        "overTitle": "Numerator",
+        "title": "<i>M<\/i><sub>diff<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "denominator",
+        "overTitle": "Standardizer",
+        "title": "<i>s<\/i><sub>avg<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "effect_size",
+        "title": "<i>d<\/i><sub>avg<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "LL",
+        "overTitle": "95% CI",
+        "title": "LL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "UL",
+        "overTitle": "95% CI",
+        "title": "UL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "<i>SE<\/i>",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "<i>df<\/i>",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "d_biased",
+        "title": "<i>d<\/i><sub>avg<\/sub><sub>.biased<\/sub>",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Standardized Mean Difference"
+}

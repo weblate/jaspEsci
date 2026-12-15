@@ -1,0 +1,75 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "LL": 0.5439707143673775,
+      "SE": 0.07677372199896759,
+      "UL": 0.8449181745215113,
+      "effect_plus": "<i>P<\/i><sub>Sick<\/sub>: Outcome variable",
+      "effect_size": 0.71875,
+      "effect_size_adjusted": 0.6944444444444444
+    },
+    {
+      "LL": 0.5126773528500358,
+      "SE": 0.07856742013183861,
+      "UL": 0.8206559804832975,
+      "effect_plus": "<i>P<\/i><sub>Sick<\/sub>: Grouping variable",
+      "effect_size": 0.6875,
+      "effect_size_adjusted": 0.6666666666666666
+    },
+    {
+      "LL": -0.1615226135588791,
+      "SE": 0.09741728918022348,
+      "UL": 0.2203461429706438,
+      "effect_plus": "<i>P<\/i><sub>Sick<\/sub>: Outcome variable ‒ Grouping variable",
+      "effect_size": 0.03125,
+      "effect_size_adjusted": 0.02941176470588236
+    }
+  ],
+  "footnotes": [],
+  "name": "es_proportion_difference",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "effect_plus",
+        "title": " Effect <\/BR>",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "effect_size",
+        "title": "<i>P<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "LL",
+        "overTitle": "95% CI",
+        "title": "LL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "UL",
+        "overTitle": "95% CI",
+        "title": "UL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "<i>SE<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "effect_size_adjusted",
+        "title": "<i>P<\/i><sub>adjusted<\/sub>",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Proportion Difference"
+}

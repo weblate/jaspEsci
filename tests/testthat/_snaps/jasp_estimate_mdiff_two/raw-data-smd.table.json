@@ -1,0 +1,111 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Bonett, D.G. (2008). Confidence intervals for standardized linear contrasts of means. Psychological Methods. 13, 99-109, https://psycnet.apa.org/doiLanding?doi=10.1037%2F1082-989X.13.2.99."
+  ],
+  "data": [
+    {
+      "LL": -0.8639594064706685,
+      "SE": 0.28839739080704213,
+      "UL": 0.2665375923339972,
+      "d_biased": -0.3049175925235383,
+      "denominator": 19.607941943039467,
+      "df": 49,
+      "effect": "Self-Explain ‒ More Practice",
+      "effect_size": -0.30022252547628747,
+      "numerator": -5.978806451612904,
+      "outcome_variable_name": "Pretest"
+    },
+    {
+      "LL": -0.25131876331447867,
+      "SE": 0.28856678923739215,
+      "UL": 0.8798422650663487,
+      "d_biased": 0.3207897283886388,
+      "denominator": 21.75221485994849,
+      "df": 49,
+      "effect": "Self-Explain ‒ More Practice",
+      "effect_size": 0.31585026500645375,
+      "numerator": 6.9778870967741895,
+      "outcome_variable_name": "Posttest"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "This standardized mean difference is called <i>d<\/i><sub>s<\/sub>\nbecause the standardizer used was <i>s<\/i><sub>p<\/sub>.<br>\n<i>d<\/i><sub>s<\/sub> has\nbeen corrected for bias.\nCorrection for bias can be important when <i>df<\/i> < 50.  See the rightmost column for the biased value.<br>"
+    }
+  ],
+  "name": "smdTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "outcome_variable_name",
+        "title": "Outcome variable",
+        "type": "string"
+      },
+      {
+        "name": "effect",
+        "title": "Condition Effect <\/BR>",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "numerator",
+        "overTitle": "Numerator",
+        "title": "<i>M<\/i><sub>diff<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "denominator",
+        "overTitle": "Standardizer",
+        "title": "<i>s<\/i><sub>p<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "effect_size",
+        "title": "<i>d<\/i><sub>s<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "LL",
+        "overTitle": "95% CI",
+        "title": "LL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "UL",
+        "overTitle": "95% CI",
+        "title": "UL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "<i>SE<\/i>",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "<i>df<\/i>",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "d_biased",
+        "title": "<i>d<\/i><sub>s<\/sub><sub>.biased<\/sub>",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Standardized Mean Difference"
+}

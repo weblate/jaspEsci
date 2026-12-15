@@ -1,0 +1,150 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "df": 76,
+      "grouping_variable_A_level": "A1 level",
+      "grouping_variable_B_level": "B1 level",
+      "mean": 10,
+      "mean_LL": 8.99672272267721,
+      "mean_SE": 0.5037360419902471,
+      "mean_UL": 11.00327727732279,
+      "moe": 1.0032772773227894,
+      "n": 20,
+      "outcome_variable_name": "My outcome variable",
+      "s_pooled": 2.252776065213762,
+      "sd": 2.1
+    },
+    {
+      "df": 76,
+      "grouping_variable_A_level": "A1 level",
+      "grouping_variable_B_level": "B2 level",
+      "mean": 15,
+      "mean_LL": 13.99672272267721,
+      "mean_SE": 0.5037360419902471,
+      "mean_UL": 16.00327727732279,
+      "moe": 1.0032772773227903,
+      "n": 20,
+      "outcome_variable_name": "My outcome variable",
+      "s_pooled": 2.252776065213762,
+      "sd": 2.3
+    },
+    {
+      "df": 76,
+      "grouping_variable_A_level": "A2 level",
+      "grouping_variable_B_level": "B1 level",
+      "mean": 10,
+      "mean_LL": 8.99672272267721,
+      "mean_SE": 0.5037360419902471,
+      "mean_UL": 11.00327727732279,
+      "moe": 1.0032772773227894,
+      "n": 20,
+      "outcome_variable_name": "My outcome variable",
+      "s_pooled": 2.252776065213762,
+      "sd": 2.2
+    },
+    {
+      "df": 76,
+      "grouping_variable_A_level": "A2 level",
+      "grouping_variable_B_level": "B2 level",
+      "mean": 10,
+      "mean_LL": 8.99672272267721,
+      "mean_SE": 0.5037360419902471,
+      "mean_UL": 11.00327727732279,
+      "moe": 1.0032772773227894,
+      "n": 20,
+      "outcome_variable_name": "My outcome variable",
+      "s_pooled": 2.252776065213762,
+      "sd": 2.4
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "  Variances are assumed equal, so <i>s<\/i><sub>p<\/sub> was used to calculate each CI."
+    }
+  ],
+  "name": "overviewTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "outcome_variable_name",
+        "title": "Outcome variable",
+        "type": "string"
+      },
+      {
+        "combine": false,
+        "name": "grouping_variable_A_level",
+        "title": "Variable A",
+        "type": "string"
+      },
+      {
+        "combine": false,
+        "name": "grouping_variable_B_level",
+        "title": "Variable B",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "<i>M<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean_LL",
+        "overTitle": "95% CI",
+        "title": "LL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean_UL",
+        "overTitle": "95% CI",
+        "title": "UL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "moe",
+        "title": "<i>MoE<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean_SE",
+        "title": "<i>SE<\/i><sub>Mean<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "sd",
+        "title": "<i>s<\/i>",
+        "type": "number"
+      },
+      {
+        "name": "n",
+        "title": "<i>n<\/i>",
+        "type": "integer"
+      },
+      {
+        "name": "df",
+        "title": "<i>df<\/i>",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "s_pooled",
+        "title": "<i>s<\/i><sub>p<\/sub>",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Overview"
+}

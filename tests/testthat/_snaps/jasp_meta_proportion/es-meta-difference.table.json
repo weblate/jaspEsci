@@ -1,0 +1,101 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "LL": 0.31718875974750455,
+      "SE": 0.05845654806513085,
+      "UL": 0.5463342174838866,
+      "effect_label": "Proportion ego-centric",
+      "effect_size": 0.4317614886156956,
+      "moderator_level": "Online",
+      "moderator_variable_name": "setting",
+      "p": 1.5121237595394632e-13
+    },
+    {
+      "LL": 0.12808427675272613,
+      "SE": 0.057347338707046405,
+      "UL": 0.35288171370278754,
+      "effect_label": "Proportion ego-centric",
+      "effect_size": 0.24048299522775685,
+      "moderator_level": "In-Person",
+      "moderator_variable_name": "setting",
+      "p": 2.7474793026671662e-05
+    },
+    {
+      "LL": 0.030778081814842706,
+      "SE": 0.08188946982653908,
+      "UL": 0.35177890496103476,
+      "effect_label": "Proportion ego-centric",
+      "effect_size": 0.19127849338793873,
+      "moderator_level": "Online ‒ In-Person",
+      "moderator_variable_name": "setting",
+      "p": 0.01950098647073295
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "   Estimate is based on a random effects (RE) model.  "
+    }
+  ],
+  "name": "es_meta_differenceTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "effect_label",
+        "title": "Effect",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "moderator_variable_name",
+        "title": "Moderator",
+        "type": "string"
+      },
+      {
+        "name": "moderator_level",
+        "title": "Level",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "effect_size",
+        "title": "<i>P<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "LL",
+        "overTitle": "95% CI",
+        "title": "LL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "UL",
+        "overTitle": "95% CI",
+        "title": "UL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "<i>SE<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "<i>p<\/i>, two tailed",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Moderator Analysis"
+}

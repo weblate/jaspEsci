@@ -26,11 +26,11 @@ test_that("jasp_estimate_mdiff_two raw data check tables and figures", {
   results$options <- options
 
   # tests - tables and graphs
-  testthat::expect_snapshot(results$results$overviewTable$data)
-  testthat::expect_snapshot(results$results$es_m_differenceTable$data)
-  testthat::expect_snapshot(results$results$smdTable$data)
-  testthat::expect_snapshot(results$results$es_m_ratioTable$data)
-  testthat::expect_snapshot(results$results$heTable$data)
+  jaspTools::expect_snapshot_table(results$results$overviewTable, "raw-data-overview")
+  jaspTools::expect_snapshot_table(results$results$es_m_differenceTable, "raw-data-es-m-difference")
+  jaspTools::expect_snapshot_table(results$results$smdTable, "raw-data-smd")
+  jaspTools::expect_snapshot_table(results$results$es_m_ratioTable, "raw-data-es-m-ratio")
+  jaspTools::expect_snapshot_table(results$results$heTable, "raw-data-he")
 
   vdiffr::expect_doppelganger(
     "jasp_estimate_mdiff_two_raw_pretest",
@@ -62,7 +62,6 @@ test_that("jasp_estimate_mdiff_two summary data check tables and figures", {
   options$comparison_sd <- 3
   options$comparison_n <- 20
   options$conf_level <- 0.95
-  options$effect_size <- "mean"
   options$show_details <- TRUE
   options$show_calculations <- TRUE
 
@@ -79,10 +78,10 @@ test_that("jasp_estimate_mdiff_two summary data check tables and figures", {
   results$options <- options
 
   # tests - start testing graphs when they are working from jaspTools
-  testthat::expect_snapshot(results$results$overviewTable$data)
-  testthat::expect_snapshot(results$results$es_m_differenceTable$data)
-  testthat::expect_snapshot(results$results$smdTable$data)
-  testthat::expect_snapshot(results$results$heTable$data)
+  jaspTools::expect_snapshot_table(results$results$overviewTable, "summary-data-overview")
+  jaspTools::expect_snapshot_table(results$results$es_m_differenceTable, "summary-data-es-m-difference")
+  jaspTools::expect_snapshot_table(results$results$smdTable, "summary-data-smd")
+  jaspTools::expect_snapshot_table(results$results$heTable, "summary-data-he")
 
   vdiffr::expect_doppelganger(
     "jasp_estimate_mdiff_two_summary_outcome_variable",

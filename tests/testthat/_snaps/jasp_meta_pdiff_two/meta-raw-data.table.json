@@ -1,0 +1,166 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "LL": -0.003146235900715638,
+      "SE": 0.0673903847854555,
+      "UL": 0.2588399116107237,
+      "comparison_N": 105,
+      "comparison_P": 0.45714285714285713,
+      "comparison_cases": 48,
+      "effect_size": 0.13041018387553038,
+      "label": "Online",
+      "moderator": "Online",
+      "reference_N": 101,
+      "reference_P": 0.32673267326732675,
+      "reference_cases": 33,
+      "sample_variance": 0.004541463961531753,
+      "weight": 41.26395048456371
+    },
+    {
+      "LL": -0.01322028492846733,
+      "SE": 0.11174582880682973,
+      "UL": 0.4198136915218739,
+      "comparison_N": 24,
+      "comparison_P": 0.3333333333333333,
+      "comparison_cases": 8,
+      "effect_size": 0.2121212121212121,
+      "label": "Original",
+      "moderator": "In-Person",
+      "reference_N": 33,
+      "reference_P": 0.12121212121212122,
+      "reference_cases": 4,
+      "sample_variance": 0.012487130255725298,
+      "weight": 15.97850478437873
+    },
+    {
+      "LL": -0.4347637466205119,
+      "SE": 0.20620019039399193,
+      "UL": 0.31571612757289286,
+      "comparison_N": 12,
+      "comparison_P": 0.3333333333333333,
+      "comparison_cases": 4,
+      "effect_size": -0.06666666666666671,
+      "label": "Online Pilot",
+      "moderator": "Online",
+      "reference_N": 10,
+      "reference_P": 0.4,
+      "reference_cases": 4,
+      "sample_variance": 0.042518518518518525,
+      "weight": 4.818559052571486
+    },
+    {
+      "LL": -0.07837775284879969,
+      "SE": 0.07057980627936235,
+      "UL": 0.20126176538798465,
+      "comparison_N": 56,
+      "comparison_P": 0.19642857142857142,
+      "comparison_cases": 11,
+      "effect_size": 0.06435309973045822,
+      "label": "Exact replication",
+      "moderator": "In-Person",
+      "reference_N": 53,
+      "reference_P": 0.1320754716981132,
+      "reference_cases": 7,
+      "sample_variance": 0.0049815090544323174,
+      "weight": 37.93898567848608
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "  <i>P<\/i><sub>diff<\/sub> is calculated as <i>P<\/i><sub>comparison<\/sub> - <i>P<\/i><sub>reference<\/sub>  "
+    }
+  ],
+  "name": "meta_raw_dataTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "label",
+        "title": "Study label",
+        "type": "string"
+      },
+      {
+        "name": "moderator",
+        "title": "Moderator level",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "effect_size",
+        "title": "<i>P<\/i><sub>diff<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "LL",
+        "overTitle": "95% CI",
+        "title": "LL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "UL",
+        "overTitle": "95% CI",
+        "title": "UL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "weight",
+        "title": "RE weight",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "<i>SE<\/i><sub>proportion<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "sample_variance",
+        "title": "<i>SE<\/i><sup>2<\/sup><sub>proportion<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "reference_P",
+        "title": "<i>P<\/i><sub>reference<\/sub>",
+        "type": "number"
+      },
+      {
+        "name": "reference_cases",
+        "title": "Cases<sub>reference<\/sub>",
+        "type": "integer"
+      },
+      {
+        "name": "reference_N",
+        "title": "<i>N<\/i><sub>reference<\/sub>",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "comparison_P",
+        "title": "<i>P<\/i><sub>comparison<\/sub>",
+        "type": "number"
+      },
+      {
+        "name": "comparison_cases",
+        "title": "Cases<sub>comparison<\/sub>",
+        "type": "integer"
+      },
+      {
+        "name": "comparison_N",
+        "title": "<i>N<\/i><sub>comparison<\/sub>",
+        "type": "integer"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Table of Studies"
+}

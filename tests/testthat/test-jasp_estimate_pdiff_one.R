@@ -29,8 +29,8 @@ test_that("jasp_estimate_pdiff_one raw data check tables and figures", {
   results$options <- options
 
   # tests - start testing graphs when they are working from jaspTools
-  testthat::expect_snapshot(results$results$overviewTable$data)
-  testthat::expect_snapshot(results$results$heTable$data)
+  jaspTools::expect_snapshot_table(results$results$overviewTable, "raw-data-overview")
+  jaspTools::expect_snapshot_table(results$results$heTable, "raw-data-he")
 
   vdiffr::expect_doppelganger(
     "jasp_estimate_pdiff_one_raw_gender",
@@ -79,8 +79,8 @@ test_that("jasp_estimate_pdiff_one summary data check tables and figures", {
   results$options <- options
 
   # tests - tables and graphs
-  testthat::expect_snapshot(results$results$overviewTable$data)
-  testthat::expect_snapshot(results$results$heTable$data)
+  jaspTools::expect_snapshot_table(results$results$overviewTable, "summary-data-overview")
+  jaspTools::expect_snapshot_table(results$results$heTable, "summary-data-he")
 
   vdiffr::expect_doppelganger(
     "jasp_estimate_pdiff_one_summary_oucome_variable",

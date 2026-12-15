@@ -1,0 +1,130 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "LL": 10.641995110871695,
+      "SE": 0.6708203932499369,
+      "UL": 13.358004889128305,
+      "df": 38,
+      "effect": "Comparison group",
+      "effect_size": 12,
+      "moe": 1.3580048891283045,
+      "n_component": 0.22360679774997896,
+      "outcome_variable_name": "Outcome variable",
+      "s_component": 3,
+      "t_multiplier": 2.0243941639119694
+    },
+    {
+      "LL": 8.641995110871695,
+      "SE": 0.6708203932499369,
+      "UL": 11.358004889128305,
+      "df": 38,
+      "effect": "Reference group",
+      "effect_size": 10,
+      "moe": 1.3580048891283045,
+      "n_component": 0.22360679774997896,
+      "outcome_variable_name": "Outcome variable",
+      "s_component": 3,
+      "t_multiplier": 2.0243941639119694
+    },
+    {
+      "LL": 0.07949106802578054,
+      "SE": 0.9486832980505138,
+      "UL": 3.9205089319742195,
+      "df": 38,
+      "effect": "Comparison group ‒ Reference group",
+      "effect_size": 2,
+      "moe": 1.9205089319742195,
+      "n_component": 0.31622776601683794,
+      "outcome_variable_name": "Outcome variable",
+      "s_component": 3,
+      "t_multiplier": 2.0243941639119694
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Variances are assumed equal, so <i>s<\/i><sub>p<\/sub> was used to calculate each CI."
+    }
+  ],
+  "name": "es_m_differenceTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "outcome_variable_name",
+        "title": "Outcome variable",
+        "type": "string"
+      },
+      {
+        "name": "effect",
+        "title": "Grouping variable Effect <BR>",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "effect_size",
+        "title": "<i>M<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "LL",
+        "overTitle": "95% CI",
+        "title": "LL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "UL",
+        "overTitle": "95% CI",
+        "title": "UL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "moe",
+        "title": "<i>MoE<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "<i>SE<\/i>",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "<i>df<\/i>",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t_multiplier",
+        "overTitle": "Calculation component",
+        "title": "<i>t<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "s_component",
+        "overTitle": "Calculation component",
+        "title": "Variability",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "n_component",
+        "overTitle": "Calculation component",
+        "title": "Sample size",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Mean Difference"
+}

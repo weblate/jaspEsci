@@ -1,0 +1,140 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "CI": "95% CI [-6.120672, 23.96307]",
+      "CI_compare": "The 95% CI contains <i>H<\/i><sub>0<\/sub>",
+      "conclusion": "At α = 0.05, 0.00 remains a plausible value of μ<sub>diff<\/sub>",
+      "df": 47,
+      "effect_type": "Main effect of Condition",
+      "effects_complex": "Self-Explain ‒ More Practice",
+      "null_decision": "Fail to reject <i>H<\/i><sub>0<\/sub>",
+      "null_words": "0.00",
+      "outcome_variable_name": "Posttest",
+      "p": 0.23880088089168622,
+      "t": 1.193145164919579
+    },
+    {
+      "CI": "95% CI [-1.218362, 28.86538]",
+      "CI_compare": "The 95% CI contains <i>H<\/i><sub>0<\/sub>",
+      "conclusion": "At α = 0.05, 0.00 remains a plausible value of μ<sub>diff<\/sub>",
+      "df": 47,
+      "effect_type": "Main effect of VarB",
+      "effects_complex": "Experimental ‒ Control",
+      "null_decision": "Fail to reject <i>H<\/i><sub>0<\/sub>",
+      "null_words": "0.00",
+      "outcome_variable_name": "Posttest",
+      "p": 0.07078342733402808,
+      "t": 1.8487935338877945
+    },
+    {
+      "CI": "95% CI [-17.82904, 34.3008]",
+      "CI_compare": "The 95% CI contains <i>H<\/i><sub>0<\/sub>",
+      "conclusion": "At α = 0.05, 0.00 remains a plausible value of μ<sub>diff<\/sub>",
+      "df": 47,
+      "effect_type": "Simple effect of VarB at Condition: Self-Explain",
+      "effects_complex": "Self-Explain: Experimental ‒ Control",
+      "null_decision": "Fail to reject <i>H<\/i><sub>0<\/sub>",
+      "null_words": "0.00",
+      "outcome_variable_name": "Posttest",
+      "p": 0.528080442865469,
+      "t": 0.635661153221975
+    },
+    {
+      "CI": "95% CI [4.389441, 34.43283]",
+      "CI_compare": "The 95% CI does not contain <i>H<\/i><sub>0<\/sub>",
+      "conclusion": "At α = 0.05, 0.00 is not a plausible value of μ<sub>diff<\/sub>",
+      "df": 47,
+      "effect_type": "Simple effect of VarB at Condition: More Practice",
+      "effects_complex": "More Practice: Experimental ‒ Control",
+      "null_decision": "Reject <i>H<\/i><sub>0<\/sub>",
+      "null_words": "0.00",
+      "outcome_variable_name": "Posttest",
+      "p": 0.012433271065393218,
+      "t": 2.5995848448170538
+    },
+    {
+      "CI": "95% CI [-41.25899, 18.90849]",
+      "CI_compare": "The 95% CI contains <i>H<\/i><sub>0<\/sub>",
+      "conclusion": "At α = 0.05, 0.00 remains a plausible value of μ<sub>diffdiff<\/sub>",
+      "df": 47,
+      "effect_type": "Interaction of Condition and VarB",
+      "effects_complex": "Difference of differences",
+      "null_decision": "Fail to reject <i>H<\/i><sub>0<\/sub>",
+      "null_words": "0.00",
+      "outcome_variable_name": "Posttest",
+      "p": 0.45860250017852366,
+      "t": -0.7473042740211928
+    }
+  ],
+  "footnotes": [],
+  "name": "heTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "outcome_variable_name",
+        "title": "Outcome variable",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "effect_type",
+        "title": "Effect type",
+        "type": "string"
+      },
+      {
+        "combine": false,
+        "name": "effects_complex",
+        "title": "Effect",
+        "type": "string"
+      },
+      {
+        "name": "null_words",
+        "title": "<i>H<\/i><sub>0<\/sub>",
+        "type": "string"
+      },
+      {
+        "name": "CI",
+        "title": "CI",
+        "type": "string"
+      },
+      {
+        "name": "CI_compare",
+        "title": "Compare CI with <i>H<\/i><sub>0<\/sub>",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t",
+        "title": "<i>t<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "df",
+        "title": "<i>df<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "<i>p<\/i>, two tailed",
+        "type": "pvalue"
+      },
+      {
+        "name": "null_decision",
+        "title": "<i>H<\/i><sub>0<\/sub> decision",
+        "type": "string"
+      },
+      {
+        "name": "conclusion",
+        "title": "Conclusion",
+        "type": "string"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Hypothesis Evaluation"
+}

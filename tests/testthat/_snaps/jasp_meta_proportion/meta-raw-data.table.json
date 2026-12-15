@@ -1,0 +1,130 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "LL": 0.36517086066871685,
+      "N": 105,
+      "P_adjusted": 0.45871559633027525,
+      "SE": 0.04772778295898668,
+      "UL": 0.5522603319918337,
+      "cases": 48,
+      "effect_size": 0.45714285714285713,
+      "label": "Online",
+      "moderator": "Online",
+      "sample_variance": 0.002277941266180139,
+      "weight": 38.98842674000657
+    },
+    {
+      "LL": 0.1796637249304983,
+      "N": 24,
+      "P_adjusted": 0.35714285714285715,
+      "SE": 0.09055224157805535,
+      "UL": 0.534621989355216,
+      "cases": 8,
+      "effect_size": 0.3333333333333333,
+      "label": "Original",
+      "moderator": "In-Person",
+      "sample_variance": 0.008199708454810495,
+      "weight": 16.39763384635114
+    },
+    {
+      "LL": 0.13778412902218878,
+      "N": 12,
+      "P_adjusted": 0.375,
+      "SE": 0.12103072956898178,
+      "UL": 0.6122158709778112,
+      "cases": 4,
+      "effect_size": 0.3333333333333333,
+      "label": "Online Pilot",
+      "moderator": "Online",
+      "sample_variance": 0.014648437500000002,
+      "weight": 10.053826819607886
+    },
+    {
+      "LL": 0.11242488620545847,
+      "N": 56,
+      "P_adjusted": 0.21666666666666667,
+      "SE": 0.0531855591650939,
+      "UL": 0.32090844712787486,
+      "cases": 11,
+      "effect_size": 0.19642857142857142,
+      "label": "Exact replication",
+      "moderator": "In-Person",
+      "sample_variance": 0.0028287037037037035,
+      "weight": 34.560112594034415
+    }
+  ],
+  "footnotes": [],
+  "name": "meta_raw_dataTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "label",
+        "title": "Study label",
+        "type": "string"
+      },
+      {
+        "name": "moderator",
+        "title": "Moderator level",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "effect_size",
+        "title": "<i>P<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "LL",
+        "overTitle": "95% CI",
+        "title": "LL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "UL",
+        "overTitle": "95% CI",
+        "title": "UL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "weight",
+        "title": "RE weight",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "<i>SE<\/i><sub>proportion<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "sample_variance",
+        "title": "<i>SE<\/i><sup>2<\/sup><sub>proportion<\/sub>",
+        "type": "number"
+      },
+      {
+        "name": "cases",
+        "title": "Cases",
+        "type": "integer"
+      },
+      {
+        "name": "N",
+        "title": "<i>N<\/i>",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P_adjusted",
+        "title": "<i>P<\/i><sub>adjusted<\/sub>",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Table of Studies"
+}

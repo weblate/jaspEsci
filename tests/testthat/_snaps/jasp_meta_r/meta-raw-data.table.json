@@ -1,0 +1,309 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "LL": 0.5492,
+      "N": 109,
+      "SE": 0.09712858623572641,
+      "UL": 0.7608,
+      "effect_size": 0.67,
+      "label": "Violin, viola",
+      "moderator": "Strings",
+      "p": 4.152240966189047e-09,
+      "sample_variance": 0.009433962264150943,
+      "t": 9.335798855209163,
+      "weight": 8.150272253466065,
+      "z": 0.8107431254751375
+    },
+    {
+      "LL": 0.2786,
+      "N": 55,
+      "SE": 0.1386750490563073,
+      "UL": 0.6804,
+      "effect_size": 0.51,
+      "label": "Strings",
+      "moderator": "Strings",
+      "p": 0.00027855952697321615,
+      "sample_variance": 0.019230769230769232,
+      "t": 4.316399139008511,
+      "weight": 6.75118569395238,
+      "z": 0.5627297693521489
+    },
+    {
+      "LL": -0.0773,
+      "N": 19,
+      "SE": 0.25,
+      "UL": 0.7175,
+      "effect_size": 0.4,
+      "label": "Piano",
+      "moderator": "Non-Strings",
+      "p": 0.08567629412594144,
+      "sample_variance": 0.0625,
+      "t": 1.7994708216848747,
+      "weight": 3.839891688088895,
+      "z": 0.42364893019360184
+    },
+    {
+      "LL": 0.1117,
+      "N": 30,
+      "SE": 0.19245008972987526,
+      "UL": 0.6996,
+      "effect_size": 0.46,
+      "label": "Piano",
+      "moderator": "Non-Strings",
+      "p": 0.011916980746725064,
+      "sample_variance": 0.037037037037037035,
+      "t": 2.741344017414877,
+      "weight": 5.145703265818429,
+      "z": 0.497311287572031
+    },
+    {
+      "LL": 0.007,
+      "N": 19,
+      "SE": 0.25,
+      "UL": 0.7561,
+      "effect_size": 0.47000000000000003,
+      "label": "Piano",
+      "moderator": "Non-Strings",
+      "p": 0.038971981137357406,
+      "sample_variance": 0.0625,
+      "t": 2.1954609480076552,
+      "weight": 3.839891688088895,
+      "z": 0.5100703366133073
+    },
+    {
+      "LL": -0.0501,
+      "N": 52,
+      "SE": 0.14285714285714285,
+      "UL": 0.4698,
+      "effect_size": 0.22799999999999995,
+      "label": "Piano",
+      "moderator": "Non-Strings",
+      "p": 0.11195520566807779,
+      "sample_variance": 0.02040816326530612,
+      "t": 1.655815774186323,
+      "weight": 6.6147207001969495,
+      "z": 0.23207877934115576
+    },
+    {
+      "LL": -0.5721,
+      "N": 24,
+      "SE": 0.21821789023599236,
+      "UL": 0.2019,
+      "effect_size": -0.22400000000000003,
+      "label": "Piano",
+      "moderator": "Non-Strings",
+      "p": 0.2926917257646251,
+      "sample_variance": 0.047619047619047616,
+      "t": -1.0780472329791149,
+      "weight": 4.508532298599425,
+      "z": -0.22786347144452632
+    },
+    {
+      "LL": -0.1748,
+      "N": 52,
+      "SE": 0.14285714285714285,
+      "UL": 0.3656,
+      "effect_size": 0.10400000000000002,
+      "label": "Piano",
+      "moderator": "Non-Strings",
+      "p": 0.4674806017957137,
+      "sample_variance": 0.02040816326530612,
+      "t": 0.7394006021890963,
+      "weight": 6.6147207001969495,
+      "z": 0.10437740693105507
+    },
+    {
+      "LL": -0.2169,
+      "N": 16,
+      "SE": 0.2773500981126146,
+      "UL": 0.6997,
+      "effect_size": 0.32200000000000006,
+      "label": "Piano",
+      "moderator": "Non-Strings",
+      "p": 0.2164483976993906,
+      "sample_variance": 0.07692307692307693,
+      "t": 1.2725923699707342,
+      "weight": 3.3573047889819074,
+      "z": 0.333876866235618
+    },
+    {
+      "LL": 0.0319,
+      "N": 97,
+      "SE": 0.10314212462587934,
+      "UL": 0.4105,
+      "effect_size": 0.23099999999999998,
+      "label": "All",
+      "moderator": "Non-Strings",
+      "p": 0.030388171521445337,
+      "sample_variance": 0.010638297872340425,
+      "t": 2.314097143077602,
+      "weight": 7.947795944404423,
+      "z": 0.23524557833940477
+    },
+    {
+      "LL": 0.4915,
+      "N": 57,
+      "SE": 0.13608276348795434,
+      "UL": 0.79,
+      "effect_size": 0.67,
+      "label": "Piano",
+      "moderator": "Non-Strings",
+      "p": 9.95677293945342e-07,
+      "sample_variance": 0.018518518518518517,
+      "t": 6.6933100332792606,
+      "weight": 6.836506518085553,
+      "z": 0.8107431254751375
+    },
+    {
+      "LL": 0.2369,
+      "N": 107,
+      "SE": 0.09805806756909202,
+      "UL": 0.5552,
+      "effect_size": 0.41,
+      "label": "Piano",
+      "moderator": "Non-Strings",
+      "p": 0.00013725462851475184,
+      "sample_variance": 0.009615384615384616,
+      "t": 4.606201623968398,
+      "weight": 8.119113549408324,
+      "z": 0.43561122323622437
+    },
+    {
+      "LL": 0.2021,
+      "N": 178,
+      "SE": 0.07559289460184544,
+      "UL": 0.4631,
+      "effect_size": 0.33999999999999997,
+      "label": "Band",
+      "moderator": "Strings",
+      "p": 8.636642113215499e-05,
+      "sample_variance": 0.005714285714285714,
+      "t": 4.796350187838469,
+      "weight": 8.846335256612777,
+      "z": 0.3540925289622429
+    },
+    {
+      "LL": 0.067,
+      "N": 64,
+      "SE": 0.12803687993289598,
+      "UL": 0.5146,
+      "effect_size": 0.31,
+      "label": "Music majors",
+      "moderator": "Strings",
+      "p": 0.017565852085948453,
+      "sample_variance": 0.01639344262295082,
+      "t": 2.5674225147584564,
+      "weight": 7.10438833356367,
+      "z": 0.3205454093019461
+    },
+    {
+      "LL": 0.0988,
+      "N": 19,
+      "SE": 0.25,
+      "UL": 0.7929,
+      "effect_size": 0.54,
+      "label": "Music majors",
+      "moderator": "Strings",
+      "p": 0.014779641815035362,
+      "sample_variance": 0.0625,
+      "t": 2.6453244392788076,
+      "weight": 3.839891688088895,
+      "z": 0.6041556029622671
+    },
+    {
+      "LL": 0.4576,
+      "N": 135,
+      "SE": 0.08703882797784893,
+      "UL": 0.6834,
+      "effect_size": 0.583,
+      "label": "All",
+      "moderator": "Strings",
+      "p": 3.350787984103889e-08,
+      "sample_variance": 0.007575757575757576,
+      "t": 8.275340840684514,
+      "weight": 8.483745632446462,
+      "z": 0.6669954190411053
+    }
+  ],
+  "footnotes": [],
+  "name": "meta_raw_dataTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "label",
+        "title": "Study label",
+        "type": "string"
+      },
+      {
+        "name": "moderator",
+        "title": "Moderator level",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "effect_size",
+        "title": "<i>r<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "LL",
+        "overTitle": "95% CI",
+        "title": "LL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "UL",
+        "overTitle": "95% CI",
+        "title": "UL",
+        "type": "number"
+      },
+      {
+        "name": "N",
+        "title": "<i>N<\/i>",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "weight",
+        "title": "RE weight",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "z",
+        "title": "<i>Z<\/i><sub><i>r<\/i><\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "<i>SE<\/i><sub><i>Z<\/i><\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "sample_variance",
+        "title": "<i>SE<\/i><sup>2<\/sup><sub><i>Z<\/i><\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t",
+        "title": "<i>t<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "<i>p<\/i>, two tailed",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Table of Studies"
+}

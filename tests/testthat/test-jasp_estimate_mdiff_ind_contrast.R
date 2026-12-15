@@ -35,10 +35,10 @@ test_that("jasp_estimate_mdiff_ind_contrast raw data check tables and figures", 
   results$options <- options
 
   # tests - tables and graphs
-  testthat::expect_snapshot(results$results$overviewTable$data)
-  testthat::expect_snapshot(results$results$es_m_differenceTable$data)
-  testthat::expect_snapshot(results$results$smdTable$data)
-  testthat::expect_snapshot(results$results$heTable$data)
+  jaspTools::expect_snapshot_table(results$results$overviewTable, "raw-data-overview")
+  jaspTools::expect_snapshot_table(results$results$es_m_differenceTable, "raw-data-es-m-difference")
+  jaspTools::expect_snapshot_table(results$results$smdTable, "raw-data-smd")
+  jaspTools::expect_snapshot_table(results$results$heTable, "raw-data-he")
 
   # tests for graphs
   vdiffr::expect_doppelganger(
@@ -96,10 +96,10 @@ test_that("jasp_estimate_mdiff_ind_contrast summary data check tables and figure
   results$options <- options
 
   # tests - start testing graphs when they are working from jaspTools
-  testthat::expect_snapshot(results$results$overviewTable$data)
-  testthat::expect_snapshot(results$results$es_m_differenceTable$data)
-  testthat::expect_snapshot(results$results$smdTable$data)
-  testthat::expect_snapshot(results$results$heTable$data)
+  jaspTools::expect_snapshot_table(results$results$overviewTable, "summary-data-overview")
+  jaspTools::expect_snapshot_table(results$results$es_m_differenceTable, "summary-data-es-m-difference")
+  jaspTools::expect_snapshot_table(results$results$smdTable, "summary-data-smd")
+  jaspTools::expect_snapshot_table(results$results$heTable, "summary-data-he")
 
   # # tests for graphs
   # vdiffr::expect_doppelganger(

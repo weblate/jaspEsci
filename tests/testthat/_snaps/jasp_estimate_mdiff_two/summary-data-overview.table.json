@@ -1,0 +1,114 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "df": 38,
+      "grouping_variable_level": "Reference group",
+      "mean": 10,
+      "mean_LL": 8.641995110871695,
+      "mean_SE": 0.6708203932499369,
+      "mean_UL": 11.358004889128305,
+      "moe": 1.3580048891283045,
+      "n": 20,
+      "outcome_variable_name": "Outcome variable",
+      "s_pooled": 3,
+      "sd": 3
+    },
+    {
+      "df": 38,
+      "grouping_variable_level": "Comparison group",
+      "mean": 12,
+      "mean_LL": 10.641995110871695,
+      "mean_SE": 0.6708203932499369,
+      "mean_UL": 13.358004889128305,
+      "moe": 1.3580048891283045,
+      "n": 20,
+      "outcome_variable_name": "Outcome variable",
+      "s_pooled": 3,
+      "sd": 3
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Variances are assumed equal, so <i>s<\/i><sub>p<\/sub> was used to calculate each CI."
+    }
+  ],
+  "name": "overviewTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "outcome_variable_name",
+        "title": "Outcome variable",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "grouping_variable_level",
+        "title": "Grouping variable",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "<i>M<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean_LL",
+        "overTitle": "95% CI",
+        "title": "LL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean_UL",
+        "overTitle": "95% CI",
+        "title": "UL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "moe",
+        "title": "<i>MoE<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean_SE",
+        "title": "<i>SE<\/i><sub>Mean<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "sd",
+        "title": "<i>s<\/i>",
+        "type": "number"
+      },
+      {
+        "name": "n",
+        "title": "<i>n<\/i>",
+        "type": "integer"
+      },
+      {
+        "name": "df",
+        "title": "<i>df<\/i>",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "s_pooled",
+        "title": "<i>s<\/i><sub>p<\/sub>",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Overview"
+}

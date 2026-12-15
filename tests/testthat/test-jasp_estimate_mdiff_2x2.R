@@ -46,7 +46,7 @@ test_that("jasp_estimate_mdiff_2x2 raw data bs design check tables and figures",
     results$options <- options
 
     for (mytable in table_names) {
-      testthat::expect_snapshot(results[["results"]][[mytable]][["data"]])
+      jaspTools::expect_snapshot_table(results[["results"]][[mytable]], paste0("raw-data-bs-design-", tolower(gsub("_", "-", mytable)), "-", round(100 * my_conf_level), "-percent"))
     }
 
   }
@@ -221,7 +221,7 @@ test_that("jasp_estimate_mdiff_2x2 summary data check tables and figures", {
     results$options <- options
 
     for (mytable in table_names) {
-      testthat::expect_snapshot(results[["results"]][[mytable]][["data"]])
+      jaspTools::expect_snapshot_table(results[["results"]][[mytable]], paste0("summary-data-", tolower(gsub("_", "-", mytable)), "-", round(100 * my_conf_level), "-percent"))
     }
 
   }

@@ -1,0 +1,166 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "df": 50,
+      "max": 80,
+      "mean": 38.30117647058824,
+      "mean_LL": 32.77917383238325,
+      "mean_SE": 2.74923581035636,
+      "mean_UL": 43.82317910879323,
+      "median": 40,
+      "min": 6.67,
+      "missing": 0,
+      "moe": 5.522002638204988,
+      "n": 51,
+      "n_component": 0.14002800840280097,
+      "outcome_variable_name": "Pretest",
+      "q1": 26.67,
+      "q3": 50,
+      "s_component": 19.633470772846948,
+      "sd": 19.633470772846948,
+      "t_multiplier": 2.0085591121007607
+    },
+    {
+      "df": 50,
+      "max": 93.33,
+      "mean": 48.758039215686274,
+      "mean_LL": 42.62479257370504,
+      "mean_SE": 3.0535554592498135,
+      "mean_UL": 54.89128585766751,
+      "median": 46.67,
+      "min": 0,
+      "missing": 0,
+      "moe": 6.133246641981238,
+      "n": 51,
+      "n_component": 0.14002800840280097,
+      "outcome_variable_name": "Posttest",
+      "q1": 33.33,
+      "q3": 66.67,
+      "s_component": 21.806747764818837,
+      "sd": 21.806747764818837,
+      "t_multiplier": 2.0085591121007607
+    }
+  ],
+  "footnotes": [],
+  "name": "overviewTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "outcome_variable_name",
+        "title": "Outcome variable",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "<i>M<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean_LL",
+        "overTitle": "95% CI",
+        "title": "LL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean_UL",
+        "overTitle": "95% CI",
+        "title": "UL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "moe",
+        "title": "<i>MoE<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean_SE",
+        "title": "<i>SE<\/i><sub>Mean<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "median",
+        "title": "<i>Mdn<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "sd",
+        "title": "<i>s<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "min",
+        "title": "Minimum",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "max",
+        "title": "Maximum",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "q1",
+        "overTitle": "Percentile",
+        "title": "25th",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "q3",
+        "overTitle": "Percentile",
+        "title": "75th",
+        "type": "number"
+      },
+      {
+        "name": "n",
+        "title": "<i>N<\/i>",
+        "type": "integer"
+      },
+      {
+        "name": "missing",
+        "title": "Missing",
+        "type": "integer"
+      },
+      {
+        "name": "df",
+        "title": "<i>df<\/i>",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t_multiplier",
+        "overTitle": "Calculation component",
+        "title": "<i>t<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "s_component",
+        "overTitle": "Calculation component",
+        "title": "Variability",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "n_component",
+        "overTitle": "Calculation component",
+        "title": "Sample size",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Overview"
+}

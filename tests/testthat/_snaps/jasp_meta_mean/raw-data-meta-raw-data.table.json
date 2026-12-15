@@ -1,0 +1,370 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "LL": 0.12555449225627544,
+      "SE": 0.06401002280008909,
+      "UL": 0.38244550774372454,
+      "effect_size": 0.254,
+      "label": "abington",
+      "moderator": "USA",
+      "sample_variance": 0.004097283018867926,
+      "weight": 3.001202996111804
+    },
+    {
+      "LL": 0.2651857320668369,
+      "SE": 0.05246669273123518,
+      "UL": 0.474814267933163,
+      "effect_size": 0.36999999999999994,
+      "label": "brasilia",
+      "moderator": "Not_USA",
+      "sample_variance": 0.0027527538461538464,
+      "weight": 3.3390945984005183
+    },
+    {
+      "LL": 0.42482956611497485,
+      "SE": 0.05501739536822375,
+      "UL": 0.645170433885025,
+      "effect_size": 0.5349999999999999,
+      "label": "charles",
+      "moderator": "Not_USA",
+      "sample_variance": 0.003026913793103448,
+      "weight": 3.2641591804218466
+    },
+    {
+      "LL": 0.253884228188763,
+      "SE": 0.06145830136781803,
+      "UL": 0.5001157718112369,
+      "effect_size": 0.37699999999999995,
+      "label": "conncoll",
+      "moderator": "USA",
+      "sample_variance": 0.003777122807017544,
+      "weight": 3.0753057074174195
+    },
+    {
+      "LL": 0.001095829397829054,
+      "SE": 0.05963267188006551,
+      "UL": 0.23890417060217095,
+      "effect_size": 0.12,
+      "label": "csun",
+      "moderator": "USA",
+      "sample_variance": 0.0035560555555555562,
+      "weight": 3.128645601775963
+    },
+    {
+      "LL": 0.036501590116896465,
+      "SE": 0.0523678460923096,
+      "UL": 0.24549840988310356,
+      "effect_size": 0.14100000000000001,
+      "label": "help",
+      "moderator": "Not_USA",
+      "sample_variance": 0.002742391304347826,
+      "weight": 3.341994503757279
+    },
+    {
+      "LL": 0.2518298648119277,
+      "SE": 0.054235921779459094,
+      "UL": 0.4681701351880724,
+      "effect_size": 0.36000000000000004,
+      "label": "ithaca",
+      "moderator": "USA",
+      "sample_variance": 0.0029415352112676053,
+      "weight": 3.287132329358771
+    },
+    {
+      "LL": 0.23238128895968763,
+      "SE": 0.04177808946234961,
+      "UL": 0.3976187110403124,
+      "effect_size": 0.315,
+      "label": "jmu",
+      "moderator": "Not_USA",
+      "sample_variance": 0.0017454087591240873,
+      "weight": 3.6466970214834373
+    },
+    {
+      "LL": 0.1883518492027895,
+      "SE": 0.061375,
+      "UL": 0.43364815079721053,
+      "effect_size": 0.311,
+      "label": "ku",
+      "moderator": "Not_USA",
+      "sample_variance": 0.003766890625,
+      "weight": 3.07773439002548
+    },
+    {
+      "LL": 0.2741534180656214,
+      "SE": 0.05337745350213779,
+      "UL": 0.4878465819343785,
+      "effect_size": 0.38099999999999995,
+      "label": "laurier",
+      "moderator": "Not_USA",
+      "sample_variance": 0.0028491525423728816,
+      "weight": 3.3123571404886296
+    },
+    {
+      "LL": 0.25460871354326975,
+      "SE": 0.03414615977343173,
+      "UL": 0.38939128645673027,
+      "effect_size": 0.322,
+      "label": "lse",
+      "moderator": "Not_USA",
+      "sample_variance": 0.0011659602272727273,
+      "weight": 3.850750004461699
+    },
+    {
+      "LL": 0.20100284706480998,
+      "SE": 0.04090909090909091,
+      "UL": 0.36299715293518997,
+      "effect_size": 0.282,
+      "label": "luc",
+      "moderator": "USA",
+      "sample_variance": 0.0016735537190082645,
+      "weight": 3.6708184429889843
+    },
+    {
+      "LL": 0.24482986481192767,
+      "SE": 0.054235921779459094,
+      "UL": 0.46117013518807237,
+      "effect_size": 0.35300000000000004,
+      "label": "mcdaniel",
+      "moderator": "USA",
+      "sample_variance": 0.0029415352112676053,
+      "weight": 3.287132329358771
+    },
+    {
+      "LL": 0.3049239501957328,
+      "SE": 0.06628667344891488,
+      "UL": 0.5710760498042672,
+      "effect_size": 0.438,
+      "label": "msvu",
+      "moderator": "Not_USA",
+      "sample_variance": 0.004393923076923077,
+      "weight": 2.9356618145008713
+    },
+    {
+      "LL": 0.34545186414374157,
+      "SE": 0.020636363636363637,
+      "UL": 0.42654813585625834,
+      "effect_size": 0.38599999999999995,
+      "label": "mturk",
+      "moderator": "USA",
+      "sample_variance": 0.0004258595041322314,
+      "weight": 4.147143222040098
+    },
+    {
+      "LL": 0.0615024951475658,
+      "SE": 0.05422176684690383,
+      "UL": 0.2784975048524342,
+      "effect_size": 0.16999999999999998,
+      "label": "osu",
+      "moderator": "USA",
+      "sample_variance": 0.002939999999999999,
+      "weight": 3.287548374604079
+    },
+    {
+      "LL": 0.27313276859173097,
+      "SE": 0.05575112765939464,
+      "UL": 0.49486723140826894,
+      "effect_size": 0.38399999999999995,
+      "label": "oxy",
+      "moderator": "USA",
+      "sample_variance": 0.003108188235294118,
+      "weight": 3.242586704210003
+    },
+    {
+      "LL": 0.382703714549415,
+      "SE": 0.015434418058865128,
+      "UL": 0.44329628545058497,
+      "effect_size": 0.413,
+      "label": "pi",
+      "moderator": "USA",
+      "sample_variance": 0.00023822126081582198,
+      "weight": 4.229682610410531
+    },
+    {
+      "LL": 0.14537922052714805,
+      "SE": 0.059518791036835474,
+      "UL": 0.382620779472852,
+      "effect_size": 0.264,
+      "label": "psu",
+      "moderator": "USA",
+      "sample_variance": 0.0035424864864864866,
+      "weight": 3.1319799309239054
+    },
+    {
+      "LL": 0.04140293198475378,
+      "SE": 0.05649635242949617,
+      "UL": 0.2665970680152462,
+      "effect_size": 0.15399999999999997,
+      "label": "qccuny",
+      "moderator": "USA",
+      "sample_variance": 0.0031918378378378376,
+      "weight": 3.220679544793715
+    },
+    {
+      "LL": -0.30870420097064044,
+      "SE": 0.108,
+      "UL": 0.3787042009706404,
+      "effect_size": 0.034999999999999976,
+      "label": "qccuny2",
+      "moderator": "USA",
+      "sample_variance": 0.011663999999999999,
+      "weight": 1.9122156967565183
+    },
+    {
+      "LL": 0.1658394105299287,
+      "SE": 0.05057016788920005,
+      "UL": 0.36616058947007135,
+      "effect_size": 0.266,
+      "label": "sdsu",
+      "moderator": "USA",
+      "sample_variance": 0.00255734188034188,
+      "weight": 3.3946411135683716
+    },
+    {
+      "LL": 0.22190474983293984,
+      "SE": 0.046349270781327126,
+      "UL": 0.40809525016706016,
+      "effect_size": 0.315,
+      "label": "swps",
+      "moderator": "Not_USA",
+      "sample_variance": 0.0021482549019607843,
+      "weight": 3.5171254214110985
+    },
+    {
+      "LL": 0.22673764089485962,
+      "SE": 0.04100914532150115,
+      "UL": 0.3892623591051404,
+      "effect_size": 0.308,
+      "label": "swpson",
+      "moderator": "Not_USA",
+      "sample_variance": 0.0016817499999999997,
+      "weight": 3.6680508758280626
+    },
+    {
+      "LL": 0.1363029419669703,
+      "SE": 0.042272727272727274,
+      "UL": 0.30369705803302965,
+      "effect_size": 0.21999999999999997,
+      "label": "tamu",
+      "moderator": "USA",
+      "sample_variance": 0.0017869834710743803,
+      "weight": 3.6328847968918505
+    },
+    {
+      "LL": 0.25714407864267613,
+      "SE": 0.05104360170836614,
+      "UL": 0.46085592135732395,
+      "effect_size": 0.35900000000000004,
+      "label": "tamuc",
+      "moderator": "USA",
+      "sample_variance": 0.0026054492753623186,
+      "weight": 3.3807956436015467
+    },
+    {
+      "LL": 0.005106712663264276,
+      "SE": 0.04096452153437017,
+      "UL": 0.16689328733673564,
+      "effect_size": 0.08599999999999997,
+      "label": "tamuon",
+      "moderator": "USA",
+      "sample_variance": 0.0016780920245398775,
+      "weight": 3.6692855168971286
+    },
+    {
+      "LL": 0.14091074518139915,
+      "SE": 0.07195592520712796,
+      "UL": 0.42908925481860083,
+      "effect_size": 0.285,
+      "label": "tilburg",
+      "moderator": "Not_USA",
+      "sample_variance": 0.005177655172413792,
+      "weight": 2.7755212736782906
+    },
+    {
+      "LL": 0.10532500088925738,
+      "SE": 0.05724387916736304,
+      "UL": 0.33267499911074255,
+      "effect_size": 0.21899999999999997,
+      "label": "ufl",
+      "moderator": "USA",
+      "sample_variance": 0.00327686170212766,
+      "weight": 3.198713755833791
+    },
+    {
+      "LL": 0.16594538944869885,
+      "SE": 0.05132840004483668,
+      "UL": 0.3700546105513012,
+      "effect_size": 0.268,
+      "label": "unipd",
+      "moderator": "Not_USA",
+      "sample_variance": 0.00263460465116279,
+      "weight": 3.372459457999536
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Effect sizes are relative to a reference value of 0.2.<br>    "
+    }
+  ],
+  "name": "meta_raw_dataTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "label",
+        "title": "Study label",
+        "type": "string"
+      },
+      {
+        "name": "moderator",
+        "title": "Moderator level",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "effect_size",
+        "title": "<i>M<\/i> - <i>M<\/i><sub>Reference<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "LL",
+        "overTitle": "95% CI",
+        "title": "LL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "UL",
+        "overTitle": "95% CI",
+        "title": "UL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "weight",
+        "title": "RE weight",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "<i>SE<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "sample_variance",
+        "title": "<i>SE<\/i><sup>2<\/sup>",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Table of Studies"
+}

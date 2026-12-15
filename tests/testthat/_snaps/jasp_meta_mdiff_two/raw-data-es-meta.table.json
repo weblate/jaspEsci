@@ -1,0 +1,127 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "FE_CI_width": 0.054537426728923005,
+      "LL": 0.2342826126348091,
+      "RE_CI_width": 0.07048045046168072,
+      "SE": 0.01798003713783048,
+      "UL": 0.3047630630964898,
+      "effect_label": "IAT Score",
+      "effect_size": 0.26952283786564946,
+      "k": 30,
+      "moderator_variable_level": "Overall",
+      "moderator_variable_name": "USAorNot",
+      "p": 8.520460811204274e-51
+    },
+    {
+      "FE_CI_width": 0.10155670255298443,
+      "LL": 0.23311681009432136,
+      "RE_CI_width": 0.11454633181558235,
+      "SE": 0.02922153996683337,
+      "UL": 0.3476631419099037,
+      "effect_label": "IAT Score",
+      "effect_size": 0.2903899760021125,
+      "k": 12,
+      "moderator_variable_level": "Not_USA",
+      "moderator_variable_name": "USAorNot",
+      "p": 2.8582185018882296e-23
+    },
+    {
+      "FE_CI_width": 0.0646505138557765,
+      "LL": 0.210589792114863,
+      "RE_CI_width": 0.09108981190503551,
+      "SE": 0.023237623911342337,
+      "UL": 0.3016796040198985,
+      "effect_label": "IAT Score",
+      "effect_size": 0.25613469806738076,
+      "k": 18,
+      "moderator_variable_level": "USA",
+      "moderator_variable_name": "USAorNot",
+      "p": 2.979613067534054e-28
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": " Effect sizes calculated assuming equal variance.<br>  Estimate is based on a random effects (RE) model.  "
+    }
+  ],
+  "name": "es_metaTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "effect_label",
+        "title": "Effect",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "moderator_variable_name",
+        "title": "Moderator",
+        "type": "string"
+      },
+      {
+        "name": "moderator_variable_level",
+        "title": "Level",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "effect_size",
+        "title": "<i>M<\/i><sub>diff<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "LL",
+        "overTitle": "95% CI",
+        "title": "LL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "UL",
+        "overTitle": "95% CI",
+        "title": "UL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "<i>SE<\/i>",
+        "type": "number"
+      },
+      {
+        "name": "k",
+        "title": "<i>k<\/i>",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "<i>p<\/i>, two tailed",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "FE_CI_width",
+        "title": "FE CI length",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "RE_CI_width",
+        "title": "RE CI length",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Meta-Analytic Effect Sizes"
+}

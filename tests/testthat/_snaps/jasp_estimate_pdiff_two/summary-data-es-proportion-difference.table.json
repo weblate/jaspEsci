@@ -1,0 +1,84 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "LL": 0.30954466010970333,
+      "SE": 0.048113891112433034,
+      "UL": 0.4981476475826044,
+      "effect_plus": "<i>P<\/i><sub>Sick<\/sub>: Treated",
+      "effect_size": 0.4,
+      "effect_size_adjusted": 0.40384615384615385,
+      "outcome_variable_name": "Outcome variable"
+    },
+    {
+      "LL": 0.13304809653701222,
+      "SE": 0.04004684046266734,
+      "UL": 0.29002882653991086,
+      "effect_plus": "<i>P<\/i><sub>Sick<\/sub>: Control",
+      "effect_size": 0.2,
+      "effect_size_adjusted": 0.21153846153846154,
+      "outcome_variable_name": "Outcome variable"
+    },
+    {
+      "LL": 0.07274640775493454,
+      "SE": 0.06292565811945618,
+      "UL": 0.3194104549901635,
+      "effect_plus": "<i>P<\/i><sub>Sick<\/sub>: Treated ‒ Control",
+      "effect_size": 0.2,
+      "effect_size_adjusted": 0.19607843137254904,
+      "outcome_variable_name": "Outcome variable"
+    }
+  ],
+  "footnotes": [],
+  "name": "es_proportion_difference",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "outcome_variable_name",
+        "title": "Outcome variable",
+        "type": "string"
+      },
+      {
+        "name": "effect_plus",
+        "title": " Effect <\/BR>",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "effect_size",
+        "title": "<i>P<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "LL",
+        "overTitle": "95% CI",
+        "title": "LL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "UL",
+        "overTitle": "95% CI",
+        "title": "UL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "<i>SE<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "effect_size_adjusted",
+        "title": "<i>P<\/i><sub>adjusted<\/sub>",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Proportion Difference"
+}

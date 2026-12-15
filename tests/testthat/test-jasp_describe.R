@@ -27,7 +27,7 @@ test_that("jasp_describe check tables and figures", {
     results$options <- options
 
     # tests - for tables
-    testthat::expect_snapshot(results$results$overviewTable$data)
+    jaspTools::expect_snapshot_table(results$results$overviewTable, paste0("overview-", round(100 * my_conf_level), "-percent"))
   }
 
   # tests for graphs

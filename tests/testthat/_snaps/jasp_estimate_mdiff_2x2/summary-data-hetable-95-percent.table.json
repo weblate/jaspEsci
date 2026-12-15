@@ -1,0 +1,140 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "CI": "95% CI [-3.503277, -1.496723]",
+      "CI_compare": "The 95% CI does not contain <i>H<\/i><sub>0<\/sub>",
+      "conclusion": "At α = 0.05, 0.00 is not a plausible value of μ<sub>diff<\/sub>",
+      "df": 76,
+      "effect_type": "Main effect of Variable A",
+      "effects_complex": "A2 level ‒ A1 level",
+      "null_decision": "Reject <i>H<\/i><sub>0<\/sub>",
+      "null_words": "0.00",
+      "outcome_variable_name": "My outcome variable",
+      "p": 4.141335106636952e-06,
+      "t": -4.962916669854651
+    },
+    {
+      "CI": "95% CI [1.496723, 3.503277]",
+      "CI_compare": "The 95% CI does not contain <i>H<\/i><sub>0<\/sub>",
+      "conclusion": "At α = 0.05, 0.00 is not a plausible value of μ<sub>diff<\/sub>",
+      "df": 76,
+      "effect_type": "Main effect of Variable B",
+      "effects_complex": "B2 level ‒ B1 level",
+      "null_decision": "Reject <i>H<\/i><sub>0<\/sub>",
+      "null_words": "0.00",
+      "outcome_variable_name": "My outcome variable",
+      "p": 4.141335106636952e-06,
+      "t": 4.962916669854651
+    },
+    {
+      "CI": "95% CI [-1.418848, 1.418848]",
+      "CI_compare": "The 95% CI contains <i>H<\/i><sub>0<\/sub>",
+      "conclusion": "At α = 0.05, 0.00 remains a plausible value of μ<sub>diff<\/sub>",
+      "df": 76,
+      "effect_type": "Simple effect of Variable B at Variable A: A2 level",
+      "effects_complex": "A2 level: B2 level ‒ B1 level",
+      "null_decision": "Fail to reject <i>H<\/i><sub>0<\/sub>",
+      "null_words": "0.00",
+      "outcome_variable_name": "My outcome variable",
+      "p": 1,
+      "t": 0
+    },
+    {
+      "CI": "95% CI [3.581152, 6.418848]",
+      "CI_compare": "The 95% CI does not contain <i>H<\/i><sub>0<\/sub>",
+      "conclusion": "At α = 0.05, 0.00 is not a plausible value of μ<sub>diff<\/sub>",
+      "df": 76,
+      "effect_type": "Simple effect of Variable B at Variable A: A1 level",
+      "effects_complex": "A1 level: B2 level ‒ B1 level",
+      "null_decision": "Reject <i>H<\/i><sub>0<\/sub>",
+      "null_words": "0.00",
+      "outcome_variable_name": "My outcome variable",
+      "p": 8.099369293808659e-10,
+      "t": 7.018624063435963
+    },
+    {
+      "CI": "95% CI [-7.006555, -2.993445]",
+      "CI_compare": "The 95% CI does not contain <i>H<\/i><sub>0<\/sub>",
+      "conclusion": "At α = 0.05, 0.00 is not a plausible value of μ<sub>diffdiff<\/sub>",
+      "df": 76,
+      "effect_type": "Interaction of Variable A and Variable B",
+      "effects_complex": "Difference of differences",
+      "null_decision": "Reject <i>H<\/i><sub>0<\/sub>",
+      "null_words": "0.00",
+      "outcome_variable_name": "My outcome variable",
+      "p": 4.141335106636952e-06,
+      "t": -4.962916669854651
+    }
+  ],
+  "footnotes": [],
+  "name": "heTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "outcome_variable_name",
+        "title": "Outcome variable",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "effect_type",
+        "title": "Effect type",
+        "type": "string"
+      },
+      {
+        "combine": false,
+        "name": "effects_complex",
+        "title": "Effect",
+        "type": "string"
+      },
+      {
+        "name": "null_words",
+        "title": "<i>H<\/i><sub>0<\/sub>",
+        "type": "string"
+      },
+      {
+        "name": "CI",
+        "title": "CI",
+        "type": "string"
+      },
+      {
+        "name": "CI_compare",
+        "title": "Compare CI with <i>H<\/i><sub>0<\/sub>",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t",
+        "title": "<i>t<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "df",
+        "title": "<i>df<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "<i>p<\/i>, two tailed",
+        "type": "pvalue"
+      },
+      {
+        "name": "null_decision",
+        "title": "<i>H<\/i><sub>0<\/sub> decision",
+        "type": "string"
+      },
+      {
+        "name": "conclusion",
+        "title": "Conclusion",
+        "type": "string"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Hypothesis Evaluation"
+}

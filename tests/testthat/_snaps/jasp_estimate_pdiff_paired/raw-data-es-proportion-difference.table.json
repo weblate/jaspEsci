@@ -1,0 +1,75 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "LL": 0.0805570388575014,
+      "SE": 0.040784825095524016,
+      "UL": 0.24043061546348624,
+      "effect_plus": "<i>P<\/i><sub>ADHD<\/sub>: After",
+      "effect_size": 0.14285714285714285,
+      "effect_size_adjusted": 0.16049382716049382
+    },
+    {
+      "LL": 0.1968557248426866,
+      "SE": 0.05073591771990927,
+      "UL": 0.39573686774990596,
+      "effect_plus": "<i>P<\/i><sub>ADHD<\/sub>: Before",
+      "effect_size": 0.2857142857142857,
+      "effect_size_adjusted": 0.2962962962962963
+    },
+    {
+      "LL": -0.22325835421805124,
+      "SE": 0.04286703661478446,
+      "UL": -0.0552226584401766,
+      "effect_plus": "<i>P<\/i><sub>ADHD<\/sub>: After ‒ Before",
+      "effect_size": -0.14285714285714285,
+      "effect_size_adjusted": -0.13924050632911392
+    }
+  ],
+  "footnotes": [],
+  "name": "es_proportion_difference",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "effect_plus",
+        "title": " Effect <\/BR>",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "effect_size",
+        "title": "<i>P<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "LL",
+        "overTitle": "95% CI",
+        "title": "LL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "UL",
+        "overTitle": "95% CI",
+        "title": "UL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "<i>SE<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "effect_size_adjusted",
+        "title": "<i>P<\/i><sub>adjusted<\/sub>",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Proportion Difference"
+}

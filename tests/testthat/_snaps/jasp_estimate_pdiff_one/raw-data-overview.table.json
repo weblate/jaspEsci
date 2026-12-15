@@ -1,0 +1,112 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "P": 0.672566371681416,
+      "P_LL": 0.5812487640759931,
+      "P_SE": 0.0435813633640409,
+      "P_UL": 0.7520845692573401,
+      "P_adjusted": 0.6666666666666666,
+      "cases": 76,
+      "n": 113,
+      "outcome_variable_level": "Female",
+      "outcome_variable_name": "Gender"
+    },
+    {
+      "P": 0.3274336283185841,
+      "P_LL": 0.24791543074265981,
+      "P_SE": 0.0435813633640409,
+      "P_UL": 0.4187512359240068,
+      "P_adjusted": 0.3333333333333333,
+      "cases": 37,
+      "n": 113,
+      "outcome_variable_level": "Male",
+      "outcome_variable_name": "Gender"
+    },
+    {
+      "P": 0.4778761061946903,
+      "P_LL": 0.3881158792861167,
+      "P_SE": 0.04618278706157124,
+      "P_UL": 0.5691490779788406,
+      "P_adjusted": 0.47863247863247865,
+      "cases": 54,
+      "n": 113,
+      "outcome_variable_level": "Commuter",
+      "outcome_variable_name": "CommuterStatus"
+    },
+    {
+      "P": 0.5221238938053098,
+      "P_LL": 0.4308509220211594,
+      "P_SE": 0.04618278706157124,
+      "P_UL": 0.6118841207138834,
+      "P_adjusted": 0.5213675213675214,
+      "cases": 59,
+      "n": 113,
+      "outcome_variable_level": "Resident",
+      "outcome_variable_name": "CommuterStatus"
+    }
+  ],
+  "footnotes": [],
+  "name": "overviewTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "outcome_variable_name",
+        "title": "Outcome variable",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "outcome_variable_level",
+        "title": "Level",
+        "type": "string"
+      },
+      {
+        "name": "cases",
+        "title": "Cases",
+        "type": "integer"
+      },
+      {
+        "name": "n",
+        "title": "<i>N<\/i>",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P",
+        "title": "<i>P<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P_LL",
+        "overTitle": "95% CI",
+        "title": "LL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P_UL",
+        "overTitle": "95% CI",
+        "title": "UL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P_SE",
+        "title": "<i>SE<\/i><sub>Proportion<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P_adjusted",
+        "title": "<i>P<\/i><sub>adjusted<\/sub>",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Overview"
+}

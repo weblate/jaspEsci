@@ -1,0 +1,132 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "P": 0.2,
+      "P_LL": 0.13304809653701222,
+      "P_SE": 0.04004684046266734,
+      "P_UL": 0.29002882653991086,
+      "P_adjusted": 0.21153846153846154,
+      "cases": 20,
+      "grouping_variable_level": "Control",
+      "grouping_variable_name": "Grouping variable",
+      "n": 100,
+      "outcome_variable_level": "Sick",
+      "outcome_variable_name": "Outcome variable"
+    },
+    {
+      "P": 0.8,
+      "P_LL": 0.7099711734600891,
+      "P_SE": 0.04004684046266734,
+      "P_UL": 0.8669519034629878,
+      "P_adjusted": 0.7884615384615384,
+      "cases": 80,
+      "grouping_variable_level": "Control",
+      "grouping_variable_name": "Grouping variable",
+      "n": 100,
+      "outcome_variable_level": "Well",
+      "outcome_variable_name": "Outcome variable"
+    },
+    {
+      "P": 0.4,
+      "P_LL": 0.30954466010970333,
+      "P_SE": 0.048113891112433034,
+      "P_UL": 0.4981476475826044,
+      "P_adjusted": 0.40384615384615385,
+      "cases": 40,
+      "grouping_variable_level": "Treated",
+      "grouping_variable_name": "Grouping variable",
+      "n": 100,
+      "outcome_variable_level": "Sick",
+      "outcome_variable_name": "Outcome variable"
+    },
+    {
+      "P": 0.6,
+      "P_LL": 0.5018523524173957,
+      "P_SE": 0.048113891112433034,
+      "P_UL": 0.6904553398902966,
+      "P_adjusted": 0.5961538461538461,
+      "cases": 60,
+      "grouping_variable_level": "Treated",
+      "grouping_variable_name": "Grouping variable",
+      "n": 100,
+      "outcome_variable_level": "Well",
+      "outcome_variable_name": "Outcome variable"
+    }
+  ],
+  "footnotes": [],
+  "name": "overviewTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "grouping_variable_name",
+        "title": "Grouping variable",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "grouping_variable_level",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "outcome_variable_name",
+        "title": "Outcome variable",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "outcome_variable_level",
+        "title": "Level",
+        "type": "string"
+      },
+      {
+        "name": "cases",
+        "title": "Cases",
+        "type": "integer"
+      },
+      {
+        "name": "n",
+        "title": "<i>n<\/i>",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P",
+        "title": "<i>P<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P_LL",
+        "overTitle": "95% CI",
+        "title": "LL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P_UL",
+        "overTitle": "95% CI",
+        "title": "UL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P_SE",
+        "title": "<i>SE<\/i><sub>Proportion<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P_adjusted",
+        "title": "<i>P<\/i><sub>adjusted<\/sub>",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Overview"
+}

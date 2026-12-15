@@ -1,0 +1,89 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "LL": 0.0493,
+      "SE": 0.14658,
+      "UL": 0.6305,
+      "df": 33,
+      "effect": "Male",
+      "effect_size": 0.3811,
+      "n": 35,
+      "x_variable_name": "GPA",
+      "y_variable_name": "SWB"
+    },
+    {
+      "LL": -0.2518,
+      "SE": 0.11697,
+      "UL": 0.205,
+      "df": 72,
+      "effect": "Female",
+      "effect_size": -0.0248,
+      "n": 74,
+      "x_variable_name": "GPA",
+      "y_variable_name": "SWB"
+    }
+  ],
+  "footnotes": [],
+  "name": "es_r",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "x_variable_name",
+        "title": "<i>X<\/i> variable",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "y_variable_name",
+        "title": "<i>Y<\/i> variable",
+        "type": "string"
+      },
+      {
+        "name": "effect",
+        "title": "Gender",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "effect_size",
+        "title": "<i>r<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "LL",
+        "overTitle": "95% CI",
+        "title": "LL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "UL",
+        "overTitle": "95% CI",
+        "title": "UL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "<i>SE<sub>r<\/sub><\/i>",
+        "type": "number"
+      },
+      {
+        "name": "n",
+        "title": "<i>n<\/i><sub>pairs<\/sub>",
+        "type": "integer"
+      },
+      {
+        "name": "df",
+        "title": "<i>df<\/i>",
+        "type": "integer"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Correlation Between Paired Measures"
+}

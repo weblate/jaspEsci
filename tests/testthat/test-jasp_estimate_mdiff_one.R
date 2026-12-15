@@ -24,15 +24,17 @@ test_that("jasp_estimate_mdiff_one raw data check tables and figures", {
   results$options <- options
 
   # tests - tables and graphs
-  testthat::expect_snapshot(results$results$overviewTable$data)
-  testthat::expect_snapshot(results$results$smdTable$data)
-  testthat::expect_snapshot(results$results$heTable$data)
-  testthat::expect_snapshot(results$results$mdiffPlot$data)
+  jaspTools::expect_snapshot_table(results$results$overviewTable, "raw-data-overview")
+  jaspTools::expect_snapshot_table(results$results$smdTable, "raw-data-smd")
+  jaspTools::expect_snapshot_table(results$results$heTable, "raw-data-he")
+  plotResource <- results$results$mdiffPlot$data
+  testthat::expect_match(plotResource, "[.]png$")
+  testthat::expect_true(plotResource %in% names(results$state$figures))
 
   # tests for graphs
   vdiffr::expect_doppelganger(
     "jasp_estimate_mdiff_one_raw_mdiffPlot",
-    results$state$figures[[results$results$mdiffPlot$data]]$obj
+    results$state$figures[[plotResource]]$obj
   )
 
 
@@ -69,9 +71,9 @@ test_that("jasp_estimate_mdiff_one summary data check tables and figures", {
   results$options <- options
 
   # tests - tables and graphs
-  testthat::expect_snapshot(results$results$overviewTable$data)
-  testthat::expect_snapshot(results$results$smdTable$data)
-  testthat::expect_snapshot(results$results$heTable$data)
+  jaspTools::expect_snapshot_table(results$results$overviewTable, "summary-data-overview")
+  jaspTools::expect_snapshot_table(results$results$smdTable, "summary-data-smd")
+  jaspTools::expect_snapshot_table(results$results$heTable, "summary-data-he")
 
   # tests for graphs
   vdiffr::expect_doppelganger(

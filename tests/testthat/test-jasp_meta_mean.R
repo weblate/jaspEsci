@@ -30,10 +30,10 @@ test_that("jasp_meta_mean raw data check tables and figures", {
   results$options <- options
 
   # tests - tables and graphs
-  testthat::expect_snapshot(results$results$meta_raw_dataTable$data)
-  testthat::expect_snapshot(results$results$es_metaTable$data)
+  jaspTools::expect_snapshot_table(results$results$meta_raw_dataTable, "raw-data-meta-raw-data")
+  jaspTools::expect_snapshot_table(results$results$es_metaTable, "raw-data-es-meta")
   testthat::expect_snapshot(results$results$es_heterogeneityTable$data)
-  testthat::expect_snapshot(results$results$es_meta_differenceTable)
+  jaspTools::expect_snapshot_table(results$results$es_meta_differenceTable, "raw-data-es-meta-difference")
 
   vdiffr::expect_doppelganger(
     "jasp_estimate_meta_mean_forest_plot",

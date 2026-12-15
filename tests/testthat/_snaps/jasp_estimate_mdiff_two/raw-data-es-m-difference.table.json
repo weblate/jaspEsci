@@ -1,0 +1,169 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "LL": 25.856079451900605,
+      "SE": 4.384469108350556,
+      "UL": 43.4779205480994,
+      "df": 49,
+      "effect": "Self-Explain",
+      "effect_size": 34.667,
+      "moe": 8.810920548099396,
+      "n_component": 0.223606797749979,
+      "outcome_variable_name": "Pretest",
+      "s_component": 19.607941943039467,
+      "t_multiplier": 2.0095752371292397
+    },
+    {
+      "LL": 33.568704761955274,
+      "SE": 3.521690334803071,
+      "UL": 47.72290814127054,
+      "df": 49,
+      "effect": "More Practice",
+      "effect_size": 40.645806451612906,
+      "moe": 7.077101689657631,
+      "n_component": 0.1796053020267749,
+      "outcome_variable_name": "Pretest",
+      "s_component": 19.607941943039467,
+      "t_multiplier": 2.0095752371292397
+    },
+    {
+      "LL": -17.280031572398485,
+      "SE": 5.623688485000364,
+      "UL": 5.322418669172677,
+      "df": 49,
+      "effect": "Self-Explain ‒ More Practice",
+      "effect_size": -5.978806451612904,
+      "moe": 11.301225120785581,
+      "n_component": 0.28680666748897077,
+      "outcome_variable_name": "Pretest",
+      "s_component": 19.607941943039467,
+      "t_multiplier": 2.0095752371292397
+    },
+    {
+      "LL": 43.2250403737449,
+      "SE": 4.86394310880259,
+      "UL": 62.77395962625509,
+      "df": 49,
+      "effect": "Self-Explain",
+      "effect_size": 52.9995,
+      "moe": 9.774459626255094,
+      "n_component": 0.223606797749979,
+      "outcome_variable_name": "Posttest",
+      "s_component": 21.75221485994849,
+      "t_multiplier": 2.0095752371292397
+    },
+    {
+      "LL": 38.17057800184062,
+      "SE": 3.9068131196723503,
+      "UL": 53.872647804611,
+      "df": 49,
+      "effect": "More Practice",
+      "effect_size": 46.02161290322581,
+      "moe": 7.851034901385191,
+      "n_component": 0.1796053020267749,
+      "outcome_variable_name": "Posttest",
+      "s_component": 21.75221485994849,
+      "t_multiplier": 2.0095752371292397
+    },
+    {
+      "LL": -5.559210255007811,
+      "SE": 6.238680254485896,
+      "UL": 19.51498444855619,
+      "df": 49,
+      "effect": "Self-Explain ‒ More Practice",
+      "effect_size": 6.9778870967741895,
+      "moe": 12.537097351782002,
+      "n_component": 0.28680666748897077,
+      "outcome_variable_name": "Posttest",
+      "s_component": 21.75221485994849,
+      "t_multiplier": 2.0095752371292397
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Variances are assumed equal, so <i>s<\/i><sub>p<\/sub> was used to calculate each CI."
+    }
+  ],
+  "name": "es_m_differenceTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "outcome_variable_name",
+        "title": "Outcome variable",
+        "type": "string"
+      },
+      {
+        "name": "effect",
+        "title": "Condition Effect <\/BR>",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "effect_size",
+        "title": "<i>M<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "LL",
+        "overTitle": "95% CI",
+        "title": "LL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "UL",
+        "overTitle": "95% CI",
+        "title": "UL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "moe",
+        "title": "<i>MoE<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "<i>SE<\/i>",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "<i>df<\/i>",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t_multiplier",
+        "overTitle": "Calculation component",
+        "title": "<i>t<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "s_component",
+        "overTitle": "Calculation component",
+        "title": "Variability",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "n_component",
+        "overTitle": "Calculation component",
+        "title": "Sample size",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Mean Difference"
+}

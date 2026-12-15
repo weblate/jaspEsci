@@ -1,0 +1,84 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "LL": 0.516034507534666,
+      "SE": 0.06065730203397998,
+      "UL": 0.7538067623066038,
+      "effect_plus": "<i>P<\/i><sub>Female<\/sub>: Resident",
+      "effect_size": 0.6440677966101694,
+      "effect_size_adjusted": 0.6349206349206349,
+      "outcome_variable_name": "Gender"
+    },
+    {
+      "LL": 0.5705933984921528,
+      "SE": 0.06074691926014174,
+      "UL": 0.8087169463354335,
+      "effect_plus": "<i>P<\/i><sub>Female<\/sub>: Commuter",
+      "effect_size": 0.7037037037037037,
+      "effect_size_adjusted": 0.6896551724137931,
+      "outcome_variable_name": "Gender"
+    },
+    {
+      "LL": -0.22744717596143466,
+      "SE": 0.08692142721588043,
+      "UL": 0.11327855769445588,
+      "effect_plus": "<i>P<\/i><sub>Female<\/sub>: Resident ‒ Commuter",
+      "effect_size": -0.05963590709353428,
+      "effect_size_adjusted": -0.057084309133489386,
+      "outcome_variable_name": "Gender"
+    }
+  ],
+  "footnotes": [],
+  "name": "es_proportion_difference",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "outcome_variable_name",
+        "title": "Outcome variable",
+        "type": "string"
+      },
+      {
+        "name": "effect_plus",
+        "title": "CommuterStatus Effect <\/BR>",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "effect_size",
+        "title": "<i>P<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "LL",
+        "overTitle": "95% CI",
+        "title": "LL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "UL",
+        "overTitle": "95% CI",
+        "title": "UL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "<i>SE<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "effect_size_adjusted",
+        "title": "<i>P<\/i><sub>adjusted<\/sub>",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Proportion Difference"
+}

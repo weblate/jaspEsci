@@ -1,0 +1,101 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "LL": 0.21904368527347867,
+      "SE": 0.025801851575798875,
+      "UL": 0.3201850849195063,
+      "effect_label": "IAT Score",
+      "effect_size": 0.2696143850964925,
+      "moderator_level": "USA",
+      "moderator_variable_name": "USAorNot",
+      "p": 0
+    },
+    {
+      "LL": 0.2693326358428597,
+      "SE": 0.03153389242707834,
+      "UL": 0.39294322274172744,
+      "effect_label": "IAT Score",
+      "effect_size": 0.3311379292922936,
+      "moderator_level": "Not_USA",
+      "moderator_variable_name": "USAorNot",
+      "p": 0
+    },
+    {
+      "LL": -0.14138148042608445,
+      "SE": 0.040744593706921454,
+      "UL": 0.018334392034482283,
+      "effect_label": "IAT Score",
+      "effect_size": -0.06152354419580108,
+      "moderator_level": "USA ‒ Not_USA",
+      "moderator_variable_name": "USAorNot",
+      "p": 0.13104838609582803
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Effect sizes are relative to a reference value of 0.2.<br>   Estimate is based on a random effects (RE) model.  "
+    }
+  ],
+  "name": "es_meta_differenceTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "effect_label",
+        "title": "Effect",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "moderator_variable_name",
+        "title": "Moderator",
+        "type": "string"
+      },
+      {
+        "name": "moderator_level",
+        "title": "Level",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "effect_size",
+        "title": "<i>M<\/i> - <i>M<\/i><sub>Reference<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "LL",
+        "overTitle": "95% CI",
+        "title": "LL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "UL",
+        "overTitle": "95% CI",
+        "title": "UL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "<i>SE<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "<i>p<\/i>, two tailed",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Moderator Analysis"
+}

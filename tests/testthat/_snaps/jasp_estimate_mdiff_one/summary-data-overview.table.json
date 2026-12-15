@@ -1,0 +1,103 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "df": 19,
+      "mean": 10.1,
+      "mean_LL": 8.69595678074024,
+      "mean_SE": 0.6708203932499369,
+      "mean_UL": 11.50404321925976,
+      "moe": 1.4040432192597603,
+      "n": 20,
+      "n_component": 0.22360679774997896,
+      "outcome_variable_name": "Outcome variable",
+      "s_component": 3,
+      "sd": 3,
+      "t_multiplier": 2.093024054408309
+    }
+  ],
+  "footnotes": [],
+  "name": "overviewTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "outcome_variable_name",
+        "title": "Outcome variable",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "<i>M<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean_LL",
+        "overTitle": "95% CI",
+        "title": "LL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean_UL",
+        "overTitle": "95% CI",
+        "title": "UL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "moe",
+        "title": "<i>MoE<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean_SE",
+        "title": "<i>SE<\/i><sub>Mean<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "sd",
+        "title": "<i>s<\/i>",
+        "type": "number"
+      },
+      {
+        "name": "n",
+        "title": "<i>N<\/i>",
+        "type": "integer"
+      },
+      {
+        "name": "df",
+        "title": "<i>df<\/i>",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t_multiplier",
+        "overTitle": "Calculation component",
+        "title": "<i>t<\/i>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "s_component",
+        "overTitle": "Calculation component",
+        "title": "Variability",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "n_component",
+        "overTitle": "Calculation component",
+        "title": "Sample size",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Overview"
+}
