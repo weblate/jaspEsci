@@ -4,170 +4,166 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Qt-Contexts: true\n"
-"Language: ar\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
-"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
-"&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 
 #: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:7
-msgctxt "Description|"
-msgid "ESCI (Beta)"
-msgstr ""
-
-#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:8
+#| msgid "ESCI (Beta)"
 msgctxt "Description|"
 msgid "ESCI in JASP"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:18
+#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:7
+msgctxt "Description|"
+msgid "ESCI in JASP"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:15
 msgctxt "Description|"
 msgid "ESCI: Describe"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:19
+#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:16
 msgctxt "Description|"
 msgid "Describe"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:26
+#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:23
 msgctxt "Description|"
 msgid "Means and Medians"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:31
+#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:28
 msgctxt "Description|"
 msgid "ESCI Means and Medians: Single Group"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:32
-#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:78
-#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:100
+#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:29
+#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:72
+#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:92
 msgctxt "Description|"
 msgid "Single Group"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:39
+#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:35
 msgctxt "Description|"
 msgid "ESCI Means and Medians: Two Groups"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:40
-#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:86
-#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:108
+#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:36
+#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:79
+#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:99
 msgctxt "Description|"
 msgid "Two Groups"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:47
+#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:42
 msgctxt "Description|"
 msgid "ESCI Means and Medians: Paired"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:48
-#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:116
+#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:43
+#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:106
 msgctxt "Description|"
 msgid "Paired"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:55
+#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:49
 msgctxt "Description|"
 msgid "ESCI Means and Medians: Independent Groups Contrast"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:56
+#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:50
 msgctxt "Description|"
 msgid "Independent Groups Contrast"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:63
+#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:58
 msgctxt "Description|"
 msgid "ESCI Means and Medians: 2x2 Factorial"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:64
+#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:59
 msgctxt "Description|"
 msgid "2x2 Factorial"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:72
-#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:146
+#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:66
+#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:135
 msgctxt "Description|"
 msgid "Correlations"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:77
+#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:71
 msgctxt "Description|"
 msgid "ESCI Correlations: Single Group"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:85
+#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:78
 msgctxt "Description|"
 msgid "ESCI Correlations: Two Groups"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:94
-#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:154
+#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:86
+#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:143
 msgctxt "Description|"
 msgid "Proportions"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:99
+#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:91
 msgctxt "Description|"
 msgid "ESCI Proportions: Single Group"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:107
+#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:98
 msgctxt "Description|"
 msgid "ESCI Proportions: Two Groups"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:115
+#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:105
 msgctxt "Description|"
 msgid "ESCI Proportions: Paired"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:124
+#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:113
 msgctxt "Description|"
 msgid "Meta-Analysis"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:129
+#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:118
 msgctxt "Description|"
 msgid "ESCI Meta-Analysis: Means"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:130
+#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:119
 msgctxt "Description|"
 msgid "Means"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:137
+#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:126
 msgctxt "Description|"
 msgid "ESCI Meta-Analysis: Difference in Means"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:138
+#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:127
 msgctxt "Description|"
 msgid "Difference in Means"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:145
+#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:134
 msgctxt "Description|"
 msgid "ESCI Meta-Analysis: Correlations"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:153
+#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:142
 msgctxt "Description|"
 msgid "ESCI Meta-Analysis: Proportions"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:161
+#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:150
 msgctxt "Description|"
 msgid "ESCI Meta-Anlaysis: Difference in Proportions"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:162
+#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:151
 msgctxt "Description|"
 msgid "Difference in Proportions"
 msgstr ""
@@ -177,99 +173,94 @@ msgctxt "AestheticsAll|"
 msgid "Aesthetics"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:61
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:498
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:49
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:442
 msgctxt "AestheticsAll|"
 msgid "Shape"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:94
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:531
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:82
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:472
 msgctxt "AestheticsAll|"
 msgid "Size"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:126
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:566
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:114
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:504
 msgctxt "AestheticsAll|"
 msgid "Outline"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:159
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:405
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:599
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:147
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:363
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:534
 msgctxt "AestheticsAll|"
 msgid "Fill"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:192
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:350
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:442
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:632
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:180
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:323
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:400
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:564
 msgctxt "AestheticsAll|"
 msgid "Transparency"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:223
-msgctxt "AestheticsAll|"
-msgid "<b>CI</b>"
-msgstr ""
+#~ msgctxt "AestheticsAll|"
+#~ msgid "<b>CI</b>"
+#~ msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:243
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:216
 msgctxt "AestheticsAll|"
 msgid "Style"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:272
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:245
 msgctxt "AestheticsAll|"
 msgid "Thickness"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:313
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:286
 msgctxt "AestheticsAll|"
 msgid "Color"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:385
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:359
 msgctxt "AestheticsAll|"
 msgid "<b>Error distribution</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsSummary.qml:14
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsSummary.qml:13
 msgctxt "AestheticsSummary|"
 msgid "<b>Summary</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsSummary.qml:16
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsSummary.qml:15
 msgctxt "AestheticsSummary|"
 msgid "Shape"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsSummary.qml:25
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsSummary.qml:24
 msgctxt "AestheticsSummary|"
 msgid "Size"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsSummary.qml:33
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsSummary.qml:56
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsSummary.qml:67
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsSummary.qml:69
-msgctxt "AestheticsSummary|"
-msgid " "
-msgstr ""
+#~ msgctxt "AestheticsSummary|"
+#~ msgid " "
+#~ msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsSummary.qml:35
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsSummary.qml:34
 msgctxt "AestheticsSummary|"
 msgid "Outline"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsSummary.qml:45
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsSummary.qml:50
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsSummary.qml:44
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsSummary.qml:49
 msgctxt "AestheticsSummary|"
 msgid "Fill"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsSummary.qml:58
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsSummary.qml:57
 msgctxt "AestheticsSummary|"
 msgid "Transparency"
 msgstr ""
@@ -319,109 +310,109 @@ msgctxt "FigureOptions|"
 msgid "Figure options"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:38
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:40
 msgctxt "FigureOptions|"
 msgid "<b>Dimensions</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:40
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:225
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:42
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:227
 msgctxt "FigureOptions|"
 msgid "Width"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:51
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:53
 msgctxt "FigureOptions|"
 msgid "Height"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:64
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:66
 msgctxt "FigureOptions|"
 msgid "<b><i>Y</i> axis</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:66
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:140
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:68
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:142
 msgctxt "FigureOptions|"
 msgid "Label"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:79
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:153
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:81
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:155
 msgctxt "FigureOptions|"
 msgid "Tick font size"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:89
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:164
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:91
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:166
 msgctxt "FigureOptions|"
 msgid "Label font size"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:103
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:105
 msgctxt "FigureOptions|"
 msgid "Min"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:112
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:114
 msgctxt "FigureOptions|"
 msgid "Max"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:125
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:208
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:127
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:210
 msgctxt "FigureOptions|"
 msgid "Num. tick marks"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:138
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:140
 msgctxt "FigureOptions|"
 msgid "<b><i>X</i> axis</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:181
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:183
 msgctxt "FigureOptions|"
 msgid "Simple labels"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:191
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:193
 msgctxt "FigureOptions|"
 msgid "<b>Difference axis</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:193
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:199
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:195
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:201
 msgctxt "FigureOptions|"
 msgid "Units"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:224
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:226
 msgctxt "FigureOptions|"
 msgid "<b>Distributions</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:238
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:240
 msgctxt "FigureOptions|"
 msgid "Style"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:256
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:258
 msgctxt "FigureOptions|"
 msgid "<b>Data</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:257
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:262
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:259
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:264
 msgctxt "FigureOptions|"
 msgid "Layout"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:272
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:274
 msgctxt "FigureOptions|"
 msgid "Spread"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:288
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:290
 msgctxt "FigureOptions|"
 msgid "Offset from CI"
 msgstr ""
@@ -473,10 +464,9 @@ msgctxt "MetaAesthetics|"
 msgid "Transparency"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/MetaAesthetics.qml:201
-msgctxt "MetaAesthetics|"
-msgid "<b>CI</b>"
-msgstr ""
+#~ msgctxt "MetaAesthetics|"
+#~ msgid "<b>CI</b>"
+#~ msgstr ""
 
 #: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/MetaAesthetics.qml:221
 msgctxt "MetaAesthetics|"
@@ -593,104 +583,102 @@ msgctxt "MetaFigureOptions|"
 msgid "Multiplier"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:10
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:12
 msgctxt "ScatterplotOptions|"
 msgid "Scatterplot options"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:31
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:33
 msgctxt "ScatterplotOptions|"
 msgid "<b>Dimensions</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:36
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:38
 msgctxt "ScatterplotOptions|"
 msgid "Width"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:50
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:52
 msgctxt "ScatterplotOptions|"
 msgid "Height"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:75
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:77
 msgctxt "ScatterplotOptions|"
 msgid "<b>Histogram</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:79
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:81
 msgctxt "ScatterplotOptions|"
 msgid "No. bins"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:92
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:96
-msgctxt "ScatterplotOptions|"
-msgid " "
-msgstr ""
+#~ msgctxt "ScatterplotOptions|"
+#~ msgid " "
+#~ msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:111
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:113
 msgctxt "ScatterplotOptions|"
 msgid "<b><i>Y</i> axis</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:115
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:227
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:117
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:229
 msgctxt "ScatterplotOptions|"
 msgid "Label"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:132
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:243
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:134
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:245
 msgctxt "ScatterplotOptions|"
 msgid "Tick Font Size"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:145
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:256
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:147
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:258
 msgctxt "ScatterplotOptions|"
 msgid "Label Font Size"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:162
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:274
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:164
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:276
 msgctxt "ScatterplotOptions|"
 msgid "Min"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:174
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:286
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:176
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:288
 msgctxt "ScatterplotOptions|"
 msgid "Max"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:191
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:302
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:193
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:304
 msgctxt "ScatterplotOptions|"
 msgid "Num. tick marks"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:222
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:224
 msgctxt "ScatterplotOptions|"
 msgid "<b><i>X</i> axis</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:330
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:332
 msgctxt "ScatterplotOptions|"
 msgid "<b>Other options</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:336
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:338
 msgctxt "ScatterplotOptions|"
 msgid "Cross through means of <i>X</i> and <i>Y</i>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:344
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:346
 msgctxt "ScatterplotOptions|"
 msgid "<i>Z</i> scores rather than raw scores"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:356
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:358
 msgctxt "ScatterplotOptions|"
 msgid "<i>r</i> value on scatterplot"
 msgstr ""
@@ -700,12 +688,12 @@ msgctxt "UnitsLayout|"
 msgid "Units"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_describe.qml:34
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_describe.qml:35
 msgctxt "jasp_describe|"
 msgid "Outcome variable"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_describe.qml:39
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_describe.qml:40
 msgctxt "jasp_describe|"
 msgid "<b>Results options</b>"
 msgstr ""
@@ -775,1312 +763,1283 @@ msgctxt "jasp_describe|"
 msgid "Figure options"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_describe.qml:131
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_describe.qml:132
 msgctxt "jasp_describe|"
 msgid "Aesthetics"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_describe.qml:139
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_describe.qml:140
 msgctxt "jasp_describe|"
 msgid "Bars and dots"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_describe.qml:145
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_describe.qml:146
 msgctxt "jasp_describe|"
 msgid "Outline"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_describe.qml:151
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_describe.qml:152
 msgctxt "jasp_describe|"
 msgid "Not-highlighted"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_describe.qml:157
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_describe.qml:169
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_describe.qml:158
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_describe.qml:170
 msgctxt "jasp_describe|"
 msgid "Fill"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_describe.qml:163
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_describe.qml:164
 msgctxt "jasp_describe|"
 msgid "Highlighted"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:49
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:48
 msgctxt "jasp_estimate_mdiff_2x2|"
 msgid "Fully between subjects"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:56
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:55
 msgctxt "jasp_estimate_mdiff_2x2|"
 msgid "Mixed (RCT)"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:74
-msgctxt "jasp_estimate_mdiff_2x2|"
-msgid "Analyze full data"
-msgstr ""
+#~ msgctxt "jasp_estimate_mdiff_2x2|"
+#~ msgid "Analyze full data"
+#~ msgstr ""
+
+#~ msgctxt "jasp_estimate_mdiff_2x2|"
+#~ msgid "Analyze summary data"
+#~ msgstr ""
 
 #: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:81
-msgctxt "jasp_estimate_mdiff_2x2|"
-msgid "Analyze summary data"
-msgstr ""
-
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:100
 msgctxt "jasp_estimate_mdiff_2x2|"
 msgid "Outcome variable"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:101
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:82
 msgctxt "jasp_estimate_mdiff_2x2|"
 msgid "Grouping variable A"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:102
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:83
 msgctxt "jasp_estimate_mdiff_2x2|"
 msgid "Grouping variable B"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:128
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:109
 msgctxt "jasp_estimate_mdiff_2x2|"
 msgid "Variable A"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:136
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:117
 msgctxt "jasp_estimate_mdiff_2x2|"
 msgid "Variable B"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:143
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:124
 msgctxt "jasp_estimate_mdiff_2x2|"
 msgid "A1 level"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:149
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:130
 msgctxt "jasp_estimate_mdiff_2x2|"
 msgid "A2 level"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:156
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:137
 msgctxt "jasp_estimate_mdiff_2x2|"
 msgid "B1 level"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:164
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:175
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:247
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:258
-msgctxt "jasp_estimate_mdiff_2x2|"
-msgid "<i>M</i>"
-msgstr ""
+#~ msgctxt "jasp_estimate_mdiff_2x2|"
+#~ msgid "<i>M</i>"
+#~ msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:189
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:200
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:274
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:285
-msgctxt "jasp_estimate_mdiff_2x2|"
-msgid "<i>s</i>"
-msgstr ""
+#~ msgctxt "jasp_estimate_mdiff_2x2|"
+#~ msgid "<i>s</i>"
+#~ msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:214
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:227
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:301
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:314
-msgctxt "jasp_estimate_mdiff_2x2|"
-msgid "<i>n</i>"
-msgstr ""
+#~ msgctxt "jasp_estimate_mdiff_2x2|"
+#~ msgid "<i>n</i>"
+#~ msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:240
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:223
 msgctxt "jasp_estimate_mdiff_2x2|"
 msgid "B2 level"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:330
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:374
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:315
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:359
 msgctxt "jasp_estimate_mdiff_2x2|"
 msgid "Outcome variable name"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:331
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:375
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:316
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:360
 msgctxt "jasp_estimate_mdiff_2x2|"
 msgid "My outcome variable"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:356
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:341
 msgctxt "jasp_estimate_mdiff_2x2|"
 msgid "First repeated measure"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:357
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:342
 msgctxt "jasp_estimate_mdiff_2x2|"
 msgid "Second repeated measure"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:358
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:343
 msgctxt "jasp_estimate_mdiff_2x2|"
 msgid "Grouping variable"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:365
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:350
 msgctxt "jasp_estimate_mdiff_2x2|"
 msgid "Repeated measure name"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:366
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:351
 msgctxt "jasp_estimate_mdiff_2x2|"
 msgid "Time"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:385
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:370
 msgctxt "jasp_estimate_mdiff_2x2|"
 msgid "<b>Between-subjects analysis options</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:392
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:376
 msgctxt "jasp_estimate_mdiff_2x2|"
 msgid "Effect size of interest"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:405
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:389
 msgctxt "jasp_estimate_mdiff_2x2|"
 msgid "Assume equal variances"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:414
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:398
 msgctxt "jasp_estimate_mdiff_2x2|"
 msgid "<b>Analysis options</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:431
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:413
 msgctxt "jasp_estimate_mdiff_2x2|"
 msgid "<b>Results options</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:435
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:417
 msgctxt "jasp_estimate_mdiff_2x2|"
 msgid "Extra details"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:441
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:423
 msgctxt "jasp_estimate_mdiff_2x2|"
 msgid "Figure to emphasize interaction"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:447
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:429
 msgctxt "jasp_estimate_mdiff_2x2|"
 msgid "CI for each simple effect"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_ind_contrast.qml:50
-msgctxt "jasp_estimate_mdiff_ind_contrast|"
-msgid "Analyze full data"
-msgstr ""
+#~ msgctxt "jasp_estimate_mdiff_ind_contrast|"
+#~ msgid "Analyze full data"
+#~ msgstr ""
+
+#~ msgctxt "jasp_estimate_mdiff_ind_contrast|"
+#~ msgid "Analyze summary data"
+#~ msgstr ""
 
 #: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_ind_contrast.qml:57
-msgctxt "jasp_estimate_mdiff_ind_contrast|"
-msgid "Analyze summary data"
-msgstr ""
-
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_ind_contrast.qml:77
 msgctxt "jasp_estimate_mdiff_ind_contrast|"
 msgid "Outcome variable(s)"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_ind_contrast.qml:83
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_ind_contrast.qml:63
 msgctxt "jasp_estimate_mdiff_ind_contrast|"
 msgid "Grouping variable"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_ind_contrast.qml:106
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_ind_contrast.qml:76
 msgctxt "jasp_estimate_mdiff_ind_contrast|"
 msgid "Grouping variable levels"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_ind_contrast.qml:116
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_ind_contrast.qml:86
 msgctxt "jasp_estimate_mdiff_ind_contrast|"
 msgid "Group means"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_ind_contrast.qml:126
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_ind_contrast.qml:96
 msgctxt "jasp_estimate_mdiff_ind_contrast|"
 msgid "Group standard deviations"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_ind_contrast.qml:136
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_ind_contrast.qml:106
 msgctxt "jasp_estimate_mdiff_ind_contrast|"
 msgid "Group sample sizes"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_ind_contrast.qml:151
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_ind_contrast.qml:122
 msgctxt "jasp_estimate_mdiff_ind_contrast|"
 msgid "Outcome variable name"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_ind_contrast.qml:159
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_ind_contrast.qml:130
 msgctxt "jasp_estimate_mdiff_ind_contrast|"
 msgid "Grouping variable name"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_ind_contrast.qml:176
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_ind_contrast.qml:146
 msgctxt "jasp_estimate_mdiff_ind_contrast|"
 msgid "<b>Define contrast</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_ind_contrast.qml:183
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_ind_contrast.qml:152
 msgctxt "jasp_estimate_mdiff_ind_contrast|"
 msgid "Reference subset"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_ind_contrast.qml:191
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_ind_contrast.qml:160
 msgctxt "jasp_estimate_mdiff_ind_contrast|"
 msgid "Comparison subset"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_ind_contrast.qml:200
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_ind_contrast.qml:169
 msgctxt "jasp_estimate_mdiff_ind_contrast|"
 msgid "<b>Analysis options</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_ind_contrast.qml:215
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_ind_contrast.qml:183
 msgctxt "jasp_estimate_mdiff_ind_contrast|"
 msgid "Effect size of interest"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_ind_contrast.qml:228
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_ind_contrast.qml:196
 msgctxt "jasp_estimate_mdiff_ind_contrast|"
 msgid "Assume equal variances"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_ind_contrast.qml:237
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_ind_contrast.qml:205
 msgctxt "jasp_estimate_mdiff_ind_contrast|"
 msgid "<b>Results options</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_ind_contrast.qml:241
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_ind_contrast.qml:209
 msgctxt "jasp_estimate_mdiff_ind_contrast|"
 msgid "Extra details"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:48
-msgctxt "jasp_estimate_mdiff_one|"
-msgid "Analyze full data"
-msgstr ""
+#~ msgctxt "jasp_estimate_mdiff_one|"
+#~ msgid "Analyze full data"
+#~ msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:58
-msgctxt "jasp_estimate_mdiff_one|"
-msgid "Analyze summary data"
-msgstr ""
+#~ msgctxt "jasp_estimate_mdiff_one|"
+#~ msgid "Analyze summary data"
+#~ msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:77
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:53
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:115
 msgctxt "jasp_estimate_mdiff_one|"
 msgid "Outcome variable"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:96
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:64
 msgctxt "jasp_estimate_mdiff_one|"
 msgid "Mean (<i>M</i>)"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:110
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:79
 msgctxt "jasp_estimate_mdiff_one|"
 msgid "Standard deviation (<i>s</i>)"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:125
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:94
 msgctxt "jasp_estimate_mdiff_one|"
 msgid "Sample size (<i>N</i>)"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:140
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:109
 msgctxt "jasp_estimate_mdiff_one|"
 msgid "Outcome variable name"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:164
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:130
 msgctxt "jasp_estimate_mdiff_one|"
 msgid "<b>Analysis options</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:177
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:143
 msgctxt "jasp_estimate_mdiff_one|"
 msgid "Effect size of interest"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:191
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:157
 msgctxt "jasp_estimate_mdiff_one|"
 msgid "<b>Results options</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:195
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:162
 msgctxt "jasp_estimate_mdiff_one|"
 msgid "Extra details"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:200
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:167
 msgctxt "jasp_estimate_mdiff_one|"
 msgid "Calculation components"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:213
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:182
 msgctxt "jasp_estimate_mdiff_one|"
 msgid "Aesthetics"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:227
-msgctxt "jasp_estimate_mdiff_one|"
-msgid "<b>CI</b>"
-msgstr ""
+#~ msgctxt "jasp_estimate_mdiff_one|"
+#~ msgid "<b>CI</b>"
+#~ msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:229
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:198
 msgctxt "jasp_estimate_mdiff_one|"
 msgid "Style"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:238
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:207
 msgctxt "jasp_estimate_mdiff_one|"
 msgid "Thickness"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:252
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:221
 msgctxt "jasp_estimate_mdiff_one|"
 msgid "Color"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:263
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:286
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:345
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:232
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:255
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:314
 msgctxt "jasp_estimate_mdiff_one|"
 msgid "Transparency"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:273
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:242
 msgctxt "jasp_estimate_mdiff_one|"
 msgid "<b>Error distribution</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:275
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:331
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:244
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:300
 msgctxt "jasp_estimate_mdiff_one|"
 msgid "Fill"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:296
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:265
 msgctxt "jasp_estimate_mdiff_one|"
 msgid "<b>The raw data</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:298
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:267
 msgctxt "jasp_estimate_mdiff_one|"
 msgid "Shape"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:308
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:277
 msgctxt "jasp_estimate_mdiff_one|"
 msgid "Size"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:318
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:343
-msgctxt "jasp_estimate_mdiff_one|"
-msgid " "
-msgstr ""
+#~ msgctxt "jasp_estimate_mdiff_one|"
+#~ msgid " "
+#~ msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:320
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:289
 msgctxt "jasp_estimate_mdiff_one|"
 msgid "Outline"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:61
-msgctxt "jasp_estimate_mdiff_paired|"
-msgid "Analyze full data"
-msgstr ""
+#~ msgctxt "jasp_estimate_mdiff_paired|"
+#~ msgid "Analyze full data"
+#~ msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:68
-msgctxt "jasp_estimate_mdiff_paired|"
-msgid "Analyze summary data"
-msgstr ""
+#~ msgctxt "jasp_estimate_mdiff_paired|"
+#~ msgid "Analyze summary data"
+#~ msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:86
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:67
 msgctxt "jasp_estimate_mdiff_paired|"
 msgid "Reference variable"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:87
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:68
 msgctxt "jasp_estimate_mdiff_paired|"
 msgid "Comparison variable"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:116
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:90
 msgctxt "jasp_estimate_mdiff_paired|"
 msgid "Name"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:132
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:106
 msgctxt "jasp_estimate_mdiff_paired|"
 msgid "Mean (<i>M</i>)"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:157
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:133
 msgctxt "jasp_estimate_mdiff_paired|"
 msgid "Standard deviation (<i>s</i>)"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:185
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:161
 msgctxt "jasp_estimate_mdiff_paired|"
 msgid "Sample size (<i>N</i>)"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:216
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:192
 msgctxt "jasp_estimate_mdiff_paired|"
 msgid "Enter <i>r</i>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:227
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:203
 msgctxt "jasp_estimate_mdiff_paired|"
 msgid "Enter standard deviation of difference scores (<i>s</i><sub>diff</sub>)"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:236
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:212
 msgctxt "jasp_estimate_mdiff_paired|"
 msgid "Correlation (<i>r</i>)"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:260
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:236
 msgctxt "jasp_estimate_mdiff_paired|"
 msgid "Standard deviation of difference scores (<i>s</i><sub>diff</sub>)"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:288
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:262
 msgctxt "jasp_estimate_mdiff_paired|"
 msgid "<b>Analysis options</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:303
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:276
 msgctxt "jasp_estimate_mdiff_paired|"
 msgid "Effect size of interest"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:317
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:290
 msgctxt "jasp_estimate_mdiff_paired|"
 msgid "<b>Results options</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:321
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:294
 msgctxt "jasp_estimate_mdiff_paired|"
 msgid "Extra details"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:326
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:299
 msgctxt "jasp_estimate_mdiff_paired|"
 msgid "Calculation components"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:332
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:305
 msgctxt "jasp_estimate_mdiff_paired|"
 msgid "Ratio between groups (appropriate only for true ratio scales"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:348
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:323
 msgctxt "jasp_estimate_mdiff_paired|"
 msgid "Aesthetics"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:392
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:738
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:367
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:713
 msgctxt "jasp_estimate_mdiff_paired|"
 msgid "Shape"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:418
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:767
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:393
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:742
 msgctxt "jasp_estimate_mdiff_paired|"
 msgid "Size"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:443
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:798
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:418
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:773
 msgctxt "jasp_estimate_mdiff_paired|"
 msgid "Outline"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:468
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:663
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:827
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:443
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:638
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:802
 msgctxt "jasp_estimate_mdiff_paired|"
 msgid "Fill"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:493
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:619
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:692
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:856
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:468
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:594
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:667
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:831
 msgctxt "jasp_estimate_mdiff_paired|"
 msgid "Transparency"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:518
-msgctxt "jasp_estimate_mdiff_paired|"
-msgid "<b>CI</b>"
-msgstr ""
+#~ msgctxt "jasp_estimate_mdiff_paired|"
+#~ msgid "<b>CI</b>"
+#~ msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:534
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:509
 msgctxt "jasp_estimate_mdiff_paired|"
 msgid "Style"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:558
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:533
 msgctxt "jasp_estimate_mdiff_paired|"
 msgid "Thickness"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:590
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:565
 msgctxt "jasp_estimate_mdiff_paired|"
 msgid "Color"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:647
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:622
 msgctxt "jasp_estimate_mdiff_paired|"
 msgid "<b>Error distribution</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:49
-msgctxt "jasp_estimate_mdiff_two|"
-msgid "Analyze full data"
-msgstr ""
+#~ msgctxt "jasp_estimate_mdiff_two|"
+#~ msgid "Analyze full data"
+#~ msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:56
-msgctxt "jasp_estimate_mdiff_two|"
-msgid "Analyze summary data"
-msgstr ""
+#~ msgctxt "jasp_estimate_mdiff_two|"
+#~ msgid "Analyze summary data"
+#~ msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:74
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:53
 msgctxt "jasp_estimate_mdiff_two|"
 msgid "Outcome variable(s)"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:75
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:54
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:196
 msgctxt "jasp_estimate_mdiff_two|"
 msgid "Grouping variable"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:84
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:60
 msgctxt "jasp_estimate_mdiff_two|"
 msgid "Switch comparison order"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:128
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:97
 msgctxt "jasp_estimate_mdiff_two|"
 msgid "Mean (<i>M</i>)"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:155
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:126
 msgctxt "jasp_estimate_mdiff_two|"
 msgid "Standard deviation (<i>s</i>)"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:183
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:154
 msgctxt "jasp_estimate_mdiff_two|"
 msgid "Sample size (<i>n</i>)"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:217
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:187
 msgctxt "jasp_estimate_mdiff_two|"
 msgid "Outcome variable name"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:225
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:195
 msgctxt "jasp_estimate_mdiff_two|"
 msgid "Grouping variable name"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:242
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:210
 msgctxt "jasp_estimate_mdiff_two|"
 msgid "<b>Analysis options</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:257
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:224
 msgctxt "jasp_estimate_mdiff_two|"
 msgid "Effect size of interest"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:270
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:237
 msgctxt "jasp_estimate_mdiff_two|"
 msgid "Assume equal variances"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:279
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:246
 msgctxt "jasp_estimate_mdiff_two|"
 msgid "<b>Results options</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:283
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:250
 msgctxt "jasp_estimate_mdiff_two|"
 msgid "Extra details"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:288
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:255
 msgctxt "jasp_estimate_mdiff_two|"
 msgid "Calculation components"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:294
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:261
 msgctxt "jasp_estimate_mdiff_two|"
 msgid "Ratio between groups (appropriate only for true ratio scales)"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:303
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:273
 msgctxt "jasp_estimate_mdiff_two|"
 msgid "Aesthetics"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:347
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:677
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:317
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:647
 msgctxt "jasp_estimate_mdiff_two|"
 msgid "Shape"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:373
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:702
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:343
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:672
 msgctxt "jasp_estimate_mdiff_two|"
 msgid "Size"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:398
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:728
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:368
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:698
 msgctxt "jasp_estimate_mdiff_two|"
 msgid "Outline"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:423
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:608
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:753
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:393
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:578
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:723
 msgctxt "jasp_estimate_mdiff_two|"
 msgid "Fill"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:448
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:567
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:634
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:778
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:418
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:537
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:604
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:748
 msgctxt "jasp_estimate_mdiff_two|"
 msgid "Transparency"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:473
-msgctxt "jasp_estimate_mdiff_two|"
-msgid "<b>CI</b>"
-msgstr ""
+#~ msgctxt "jasp_estimate_mdiff_two|"
+#~ msgid "<b>CI</b>"
+#~ msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:489
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:459
 msgctxt "jasp_estimate_mdiff_two|"
 msgid "Style"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:512
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:482
 msgctxt "jasp_estimate_mdiff_two|"
 msgid "Thickness"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:541
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:511
 msgctxt "jasp_estimate_mdiff_two|"
 msgid "Color"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:592
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:562
 msgctxt "jasp_estimate_mdiff_two|"
 msgid "<b>Error distribution</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_one.qml:47
-msgctxt "jasp_estimate_pdiff_one|"
-msgid "Analyze full data"
-msgstr ""
+#~ msgctxt "jasp_estimate_pdiff_one|"
+#~ msgid "Analyze full data"
+#~ msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_one.qml:54
-msgctxt "jasp_estimate_pdiff_one|"
-msgid "Analyze summary data"
-msgstr ""
+#~ msgctxt "jasp_estimate_pdiff_one|"
+#~ msgid "Analyze summary data"
+#~ msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_one.qml:70
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_one.qml:48
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_one.qml:66
 msgctxt "jasp_estimate_pdiff_one|"
 msgid "Outcome variable"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_one.qml:157
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_one.qml:126
 msgctxt "jasp_estimate_pdiff_one|"
 msgid "<b>Analysis options</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_one.qml:171
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_one.qml:139
 msgctxt "jasp_estimate_pdiff_one|"
 msgid "Missing cases are counted"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_one.qml:179
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_one.qml:147
 msgctxt "jasp_estimate_pdiff_one|"
 msgid "<b>Results options</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_one.qml:183
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_one.qml:151
 msgctxt "jasp_estimate_pdiff_one|"
 msgid "Extra details"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_one.qml:188
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_one.qml:156
 msgctxt "jasp_estimate_pdiff_one|"
 msgid "Lines at proportion intervals"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_one.qml:204
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_one.qml:174
 msgctxt "jasp_estimate_pdiff_one|"
 msgid "Aesthetics"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_one.qml:214
-msgctxt "jasp_estimate_pdiff_one|"
-msgid "<b>CI</b>"
-msgstr ""
+#~ msgctxt "jasp_estimate_pdiff_one|"
+#~ msgid "<b>CI</b>"
+#~ msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_one.qml:220
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_one.qml:188
 msgctxt "jasp_estimate_pdiff_one|"
 msgid "Style"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_paired.qml:43
-msgctxt "jasp_estimate_pdiff_paired|"
-msgid "Analyze full data"
-msgstr ""
+#~ msgctxt "jasp_estimate_pdiff_paired|"
+#~ msgid "Analyze full data"
+#~ msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_paired.qml:50
-msgctxt "jasp_estimate_pdiff_paired|"
-msgid "Analyze summary data"
-msgstr ""
+#~ msgctxt "jasp_estimate_pdiff_paired|"
+#~ msgid "Analyze summary data"
+#~ msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_paired.qml:66
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_paired.qml:47
 msgctxt "jasp_estimate_pdiff_paired|"
 msgid "Reference measure"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_paired.qml:67
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_paired.qml:48
 msgctxt "jasp_estimate_pdiff_paired|"
 msgid "Comparison measure"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_paired.qml:204
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_paired.qml:176
 msgctxt "jasp_estimate_pdiff_paired|"
 msgid "<b>Analysis options</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_paired.qml:219
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_paired.qml:190
 msgctxt "jasp_estimate_pdiff_paired|"
 msgid "<b>Results options</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_paired.qml:223
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_paired.qml:194
 msgctxt "jasp_estimate_pdiff_paired|"
 msgid "Extra details"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_paired.qml:242
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_paired.qml:215
 msgctxt "jasp_estimate_pdiff_paired|"
 msgid "Aesthetics"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_paired.qml:254
-msgctxt "jasp_estimate_pdiff_paired|"
-msgid "<b>CI</b>"
-msgstr ""
+#~ msgctxt "jasp_estimate_pdiff_paired|"
+#~ msgid "<b>CI</b>"
+#~ msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_paired.qml:259
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_paired.qml:232
 msgctxt "jasp_estimate_pdiff_paired|"
 msgid "Style"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_two.qml:43
-msgctxt "jasp_estimate_pdiff_two|"
-msgid "Analyze full data"
-msgstr ""
+#~ msgctxt "jasp_estimate_pdiff_two|"
+#~ msgid "Analyze full data"
+#~ msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_two.qml:50
-msgctxt "jasp_estimate_pdiff_two|"
-msgid "Analyze summary data"
-msgstr ""
+#~ msgctxt "jasp_estimate_pdiff_two|"
+#~ msgid "Analyze summary data"
+#~ msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_two.qml:66
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_two.qml:49
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_two.qml:80
 msgctxt "jasp_estimate_pdiff_two|"
 msgid "Outcome variable"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_two.qml:67
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_two.qml:50
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_two.qml:72
 msgctxt "jasp_estimate_pdiff_two|"
 msgid "Grouping variable"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_two.qml:200
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_two.qml:177
 msgctxt "jasp_estimate_pdiff_two|"
 msgid "<b>Analysis options</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_two.qml:214
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_two.qml:190
 msgctxt "jasp_estimate_pdiff_two|"
 msgid "Missing cases are counted"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_two.qml:221
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_two.qml:197
 msgctxt "jasp_estimate_pdiff_two|"
 msgid "<b>Results options</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_two.qml:225
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_two.qml:201
 msgctxt "jasp_estimate_pdiff_two|"
 msgid "Extra details"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_two.qml:230
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_two.qml:206
 msgctxt "jasp_estimate_pdiff_two|"
 msgid "Odds ratio"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_two.qml:235
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_two.qml:211
 msgctxt "jasp_estimate_pdiff_two|"
 msgid "Correlation (ϕ)"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_two.qml:246
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_two.qml:222
 msgctxt "jasp_estimate_pdiff_two|"
 msgid "&#120536;<sup>2</sup> analysis"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_two.qml:257
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_two.qml:233
 msgctxt "jasp_estimate_pdiff_two|"
 msgid "Observed frequencies"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_two.qml:264
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_two.qml:240
 msgctxt "jasp_estimate_pdiff_two|"
 msgid "Expected frequencies"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_two.qml:271
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_two.qml:247
 msgctxt "jasp_estimate_pdiff_two|"
 msgid "Both"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_two.qml:295
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_two.qml:273
 msgctxt "jasp_estimate_pdiff_two|"
 msgid "Aesthetics"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_two.qml:307
-msgctxt "jasp_estimate_pdiff_two|"
-msgid "<b>CI</b>"
-msgstr ""
+#~ msgctxt "jasp_estimate_pdiff_two|"
+#~ msgid "<b>CI</b>"
+#~ msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_two.qml:312
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_two.qml:290
 msgctxt "jasp_estimate_pdiff_two|"
 msgid "Style"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:42
+#~ msgctxt "jasp_estimate_r|"
+#~ msgid "Analyze full data"
+#~ msgstr ""
+
+#~ msgctxt "jasp_estimate_r|"
+#~ msgid "Analyze summary data"
+#~ msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:48
 msgctxt "jasp_estimate_r|"
-msgid "Analyze full data"
+msgid "<i>X</i> Variable"
 msgstr ""
 
 #: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:49
 msgctxt "jasp_estimate_r|"
-msgid "Analyze summary data"
-msgstr ""
-
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:65
-msgctxt "jasp_estimate_r|"
-msgid "<i>X</i> Variable"
-msgstr ""
-
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:66
-msgctxt "jasp_estimate_r|"
 msgid "<i>Y</i> Variable"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:88
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:67
 msgctxt "jasp_estimate_r|"
 msgid "Correlation (<i>r</i>)"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:104
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:123
+#~ msgctxt "jasp_estimate_r|"
+#~ msgid " "
+#~ msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:88
 msgctxt "jasp_estimate_r|"
-msgid " "
+msgid "Sample size (<i>N</i>)"
 msgstr ""
 
 #: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:108
 msgctxt "jasp_estimate_r|"
-msgid "Sample size (<i>N</i>)"
-msgstr ""
-
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:128
-msgctxt "jasp_estimate_r|"
 msgid "<i>X</i>-variable name"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:143
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:123
 msgctxt "jasp_estimate_r|"
 msgid "<i>Y</i>-variable name"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:171
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:150
 msgctxt "jasp_estimate_r|"
 msgid "<b>Analysis options</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:186
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:164
 msgctxt "jasp_estimate_r|"
 msgid "<b>Results options</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:190
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:168
 msgctxt "jasp_estimate_r|"
 msgid "Extra details"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:196
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:174
 msgctxt "jasp_estimate_r|"
 msgid "<b>Regression</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:205
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:182
 msgctxt "jasp_estimate_r|"
 msgid "Regression analysis"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:216
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:193
 msgctxt "jasp_estimate_r|"
 msgid "Line"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:224
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:201
 msgctxt "jasp_estimate_r|"
 msgid "CI on Line"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:232
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:209
 msgctxt "jasp_estimate_r|"
 msgid "Residuals"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:242
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:219
 msgctxt "jasp_estimate_r|"
 msgid "Prediction interval"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:250
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:227
 msgctxt "jasp_estimate_r|"
 msgid "Enter <i>X</i> value to generate prediction (<i>&#374;</i>)"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:265
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:244
 msgctxt "jasp_estimate_r|"
 msgid "Scatterplot aesthetics"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:275
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:254
 msgctxt "jasp_estimate_r|"
 msgid "<b>Raw data</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:282
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:261
 msgctxt "jasp_estimate_r|"
 msgid "Shape"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:291
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:270
 msgctxt "jasp_estimate_r|"
 msgid "Size"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:301
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:280
 msgctxt "jasp_estimate_r|"
 msgid "Outline"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:310
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:289
 msgctxt "jasp_estimate_r|"
 msgid "Fill"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:318
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:696
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:297
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:416
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:588
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:672
 msgctxt "jasp_estimate_r|"
 msgid "Transparency"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:338
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:316
 msgctxt "jasp_estimate_r|"
 msgid "<u>Regression</u>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:342
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:320
 msgctxt "jasp_estimate_r|"
 msgid "<u>Prediction</u>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:347
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:325
 msgctxt "jasp_estimate_r|"
 msgid "<u>Residual</u>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:473
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:451
 msgctxt "jasp_estimate_r|"
 msgid "<b>Prediction from <i>X</i></b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:480
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:458
 msgctxt "jasp_estimate_r|"
 msgid "Label size"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:490
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:468
 msgctxt "jasp_estimate_r|"
 msgid "Label color"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:509
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:487
 msgctxt "jasp_estimate_r|"
 msgid "<u>Guidelines</u>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:513
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:491
 msgctxt "jasp_estimate_r|"
 msgid "<u>PI</u>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:518
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:496
 msgctxt "jasp_estimate_r|"
 msgid "<u>CI</u>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:644
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:618
 msgctxt "jasp_estimate_r|"
 msgid "Estimation figure options"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:658
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:634
 msgctxt "jasp_estimate_r|"
 msgid "Estimation figure aesthetics"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:665
-msgctxt "jasp_estimate_r|"
-msgid "<b>CI</b>"
-msgstr ""
+#~ msgctxt "jasp_estimate_r|"
+#~ msgid "<b>CI</b>"
+#~ msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:671
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:329
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:500
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:647
 msgctxt "jasp_estimate_r|"
 msgid "Style"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:679
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:355
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:527
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:655
 msgctxt "jasp_estimate_r|"
 msgid "Thickness"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:688
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:386
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:558
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:664
 msgctxt "jasp_estimate_r|"
 msgid "Color"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:43
-msgctxt "jasp_estimate_rdiff_two|"
-msgid "Analyze full data"
-msgstr ""
+#~ msgctxt "jasp_estimate_rdiff_two|"
+#~ msgid "Analyze full data"
+#~ msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:50
-msgctxt "jasp_estimate_rdiff_two|"
-msgid "Analyze summary data"
-msgstr ""
+#~ msgctxt "jasp_estimate_rdiff_two|"
+#~ msgid "Analyze summary data"
+#~ msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:66
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:49
 msgctxt "jasp_estimate_rdiff_two|"
 msgid "<i>X</i> Variable"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:67
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:50
 msgctxt "jasp_estimate_rdiff_two|"
 msgid "<i>Y</i> Variable"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:68
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:51
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:205
 msgctxt "jasp_estimate_rdiff_two|"
 msgid "Grouping variable"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:93
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:70
 msgctxt "jasp_estimate_rdiff_two|"
 msgid "<b>Reference group</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:97
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:74
 msgctxt "jasp_estimate_rdiff_two|"
 msgid "<b>Comparison group</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:101
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:78
 msgctxt "jasp_estimate_rdiff_two|"
 msgid "Name"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:126
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:103
 msgctxt "jasp_estimate_rdiff_two|"
 msgid "Correlation (<i>r</i>)"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:159
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:138
 msgctxt "jasp_estimate_rdiff_two|"
 msgid "Sample size (<i>N</i>)"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:190
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:169
 msgctxt "jasp_estimate_rdiff_two|"
 msgid "<i>X</i>-variable name"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:204
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:183
 msgctxt "jasp_estimate_rdiff_two|"
 msgid "<i>Y</i>-variable name"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:218
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:197
 msgctxt "jasp_estimate_rdiff_two|"
 msgid "Grouping variable name"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:248
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:226
 msgctxt "jasp_estimate_rdiff_two|"
 msgid "<b>Analysis options</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:263
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:240
 msgctxt "jasp_estimate_rdiff_two|"
 msgid "<b>Results options</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:267
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:244
 msgctxt "jasp_estimate_rdiff_two|"
 msgid "Extra details"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:273
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:250
 msgctxt "jasp_estimate_rdiff_two|"
 msgid "<b>Regression</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:284
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:259
 msgctxt "jasp_estimate_rdiff_two|"
 msgid "Line"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:292
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:267
 msgctxt "jasp_estimate_rdiff_two|"
 msgid "CI on Line"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:310
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:287
 msgctxt "jasp_estimate_rdiff_two|"
 msgid "Scatterplot aesthetics"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:325
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:300
 msgctxt "jasp_estimate_rdiff_two|"
 msgid "<u>Reference</u>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:330
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:305
 msgctxt "jasp_estimate_rdiff_two|"
 msgid "<u>Comparison</u>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:335
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:310
 msgctxt "jasp_estimate_rdiff_two|"
 msgid "<u>Unused</u>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:339
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:314
 msgctxt "jasp_estimate_rdiff_two|"
 msgid "<b>Raw data</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:356
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:331
 msgctxt "jasp_estimate_rdiff_two|"
 msgid "Shape"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:386
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:361
 msgctxt "jasp_estimate_rdiff_two|"
 msgid "Size"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:417
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:392
 msgctxt "jasp_estimate_rdiff_two|"
 msgid "Outline"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:446
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:421
 msgctxt "jasp_estimate_rdiff_two|"
 msgid "Fill"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:475
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:599
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:450
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:574
 msgctxt "jasp_estimate_rdiff_two|"
 msgid "Transparency"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:507
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:482
 msgctxt "jasp_estimate_rdiff_two|"
 msgid "<b>Regression lines</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:524
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:661
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:499
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:634
 msgctxt "jasp_estimate_rdiff_two|"
 msgid "Style"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:547
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:522
 msgctxt "jasp_estimate_rdiff_two|"
 msgid "Thickness"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:574
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:549
 msgctxt "jasp_estimate_rdiff_two|"
 msgid "Color"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:629
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:600
 msgctxt "jasp_estimate_rdiff_two|"
 msgid "Estimation figure options"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:644
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:617
 msgctxt "jasp_estimate_rdiff_two|"
 msgid "Estimation figure aesthetics"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:656
-msgctxt "jasp_estimate_rdiff_two|"
-msgid "<b>CI</b>"
-msgstr ""
+#~ msgctxt "jasp_estimate_rdiff_two|"
+#~ msgid "<b>CI</b>"
+#~ msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mdiff_two.qml:46
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mdiff_two.qml:45
 msgctxt "jasp_meta_mdiff_two|"
 msgid "Analyze original units"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mdiff_two.qml:56
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mdiff_two.qml:55
 msgctxt "jasp_meta_mdiff_two|"
 msgid "Analyze Cohen's <i>d</i>"
 msgstr ""
 
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mdiff_two.qml:31
 #: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mdiff_two.qml:73
 msgctxt "jasp_meta_mdiff_two|"
 msgid "Reference means (<i>M</i><sub>reference</sub>)"
@@ -2126,312 +2085,906 @@ msgctxt "jasp_meta_mdiff_two|"
 msgid "Moderator (optional"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mdiff_two.qml:137
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mdiff_two.qml:141
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mdiff_two.qml:145
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mdiff_two.qml:149
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mdiff_two.qml:153
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mdiff_two.qml:157
-msgctxt "jasp_meta_mdiff_two|"
-msgid " "
-msgstr ""
+#~ msgctxt "jasp_meta_mdiff_two|"
+#~ msgid " "
+#~ msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mdiff_two.qml:164
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mdiff_two.qml:137
 msgctxt "jasp_meta_mdiff_two|"
 msgid "<b>Analysis options</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mdiff_two.qml:175
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mdiff_two.qml:148
 msgctxt "jasp_meta_mdiff_two|"
 msgid "Effect label"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mdiff_two.qml:181
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mdiff_two.qml:154
 msgctxt "jasp_meta_mdiff_two|"
 msgid "Effect size"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mdiff_two.qml:196
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mdiff_two.qml:169
 msgctxt "jasp_meta_mdiff_two|"
 msgid "Assume equal variances"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mdiff_two.qml:201
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mdiff_two.qml:174
 msgctxt "jasp_meta_mdiff_two|"
 msgid "Model"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mdiff_two.qml:214
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mdiff_two.qml:187
 msgctxt "jasp_meta_mdiff_two|"
 msgid "<b>Results options</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mdiff_two.qml:221
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mdiff_two.qml:194
 msgctxt "jasp_meta_mdiff_two|"
 msgid "Extra details"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mdiff_two.qml:226
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mdiff_two.qml:199
 msgctxt "jasp_meta_mdiff_two|"
 msgid "Prediction intervals"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mean.qml:48
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mean.qml:47
 msgctxt "jasp_meta_mean|"
 msgid "Analyze original units"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mean.qml:58
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mean.qml:57
 msgctxt "jasp_meta_mean|"
 msgid "Analyze Cohen's <i>d</i>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mean.qml:76
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mean.qml:31
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mean.qml:75
 msgctxt "jasp_meta_mean|"
 msgid "Means"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mean.qml:83
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mean.qml:82
 msgctxt "jasp_meta_mean|"
 msgid "Standard deviations"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mean.qml:92
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mean.qml:91
 msgctxt "jasp_meta_mean|"
 msgid "Sample sizes"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mean.qml:99
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mean.qml:98
 msgctxt "jasp_meta_mean|"
 msgid "Study labels (optional"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mean.qml:106
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mean.qml:105
 msgctxt "jasp_meta_mean|"
 msgid "Moderator (optional"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mean.qml:114
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mean.qml:113
 msgctxt "jasp_meta_mean|"
 msgid "<b>Analysis options</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mean.qml:125
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mean.qml:124
 msgctxt "jasp_meta_mean|"
 msgid "Effect label"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mean.qml:131
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mean.qml:130
 msgctxt "jasp_meta_mean|"
 msgid "Compare to reference value"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mean.qml:138
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mean.qml:137
 msgctxt "jasp_meta_mean|"
 msgid "Effect size of interest"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mean.qml:151
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mean.qml:150
 msgctxt "jasp_meta_mean|"
 msgid "Model"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mean.qml:165
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mean.qml:164
 msgctxt "jasp_meta_mean|"
 msgid "<b>Results options</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mean.qml:172
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mean.qml:171
 msgctxt "jasp_meta_mean|"
 msgid "Extra details"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mean.qml:177
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mean.qml:176
 msgctxt "jasp_meta_mean|"
 msgid "Prediction intervals"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_pdiff_two.qml:39
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_pdiff_two.qml:38
 msgctxt "jasp_meta_pdiff_two|"
 msgid "Case counts in reference group"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_pdiff_two.qml:45
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_pdiff_two.qml:44
 msgctxt "jasp_meta_pdiff_two|"
 msgid "Sample sizes in reference group"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_pdiff_two.qml:52
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_pdiff_two.qml:51
 msgctxt "jasp_meta_pdiff_two|"
 msgid "Case counts in comparison group"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_pdiff_two.qml:58
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_pdiff_two.qml:57
 msgctxt "jasp_meta_pdiff_two|"
 msgid "Sample sizes in comparison group"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_pdiff_two.qml:64
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_pdiff_two.qml:63
 msgctxt "jasp_meta_pdiff_two|"
 msgid "Study labels (optional)"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_pdiff_two.qml:71
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_pdiff_two.qml:70
 msgctxt "jasp_meta_pdiff_two|"
 msgid "Moderator (optional)"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_pdiff_two.qml:79
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_pdiff_two.qml:78
 msgctxt "jasp_meta_pdiff_two|"
 msgid "<b>Analysis options</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_pdiff_two.qml:90
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_pdiff_two.qml:89
 msgctxt "jasp_meta_pdiff_two|"
 msgid "Effect label"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_pdiff_two.qml:96
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_pdiff_two.qml:95
 msgctxt "jasp_meta_pdiff_two|"
 msgid "Effect size"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_pdiff_two.qml:112
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_pdiff_two.qml:111
 msgctxt "jasp_meta_pdiff_two|"
 msgid "Model"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_pdiff_two.qml:124
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_pdiff_two.qml:123
 msgctxt "jasp_meta_pdiff_two|"
 msgid "<b>Results options</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_pdiff_two.qml:131
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_pdiff_two.qml:130
 msgctxt "jasp_meta_pdiff_two|"
 msgid "Extra details"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_pdiff_two.qml:136
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_pdiff_two.qml:135
 msgctxt "jasp_meta_pdiff_two|"
 msgid "Prediction intervals"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_proportion.qml:39
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_proportion.qml:37
 msgctxt "jasp_meta_proportion|"
 msgid "Case counts"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_proportion.qml:45
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_proportion.qml:43
 msgctxt "jasp_meta_proportion|"
 msgid "Sample sizes"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_proportion.qml:51
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_proportion.qml:49
 msgctxt "jasp_meta_proportion|"
 msgid "Study labels (optional)"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_proportion.qml:58
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_proportion.qml:56
 msgctxt "jasp_meta_proportion|"
 msgid "Moderator (optional)"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_proportion.qml:66
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_proportion.qml:64
 msgctxt "jasp_meta_proportion|"
 msgid "<b>Analysis options</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_proportion.qml:77
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_proportion.qml:75
 msgctxt "jasp_meta_proportion|"
 msgid "Effect label"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_proportion.qml:84
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_proportion.qml:82
 msgctxt "jasp_meta_proportion|"
 msgid "Model"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_proportion.qml:96
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_proportion.qml:94
 msgctxt "jasp_meta_proportion|"
 msgid "<b>Results options</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_proportion.qml:103
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_proportion.qml:101
 msgctxt "jasp_meta_proportion|"
 msgid "Extra details"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_proportion.qml:108
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_proportion.qml:106
 msgctxt "jasp_meta_proportion|"
 msgid "Prediction intervals"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_r.qml:39
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_r.qml:37
 msgctxt "jasp_meta_r|"
 msgid "<i>r</i> values"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_r.qml:45
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_r.qml:43
 msgctxt "jasp_meta_r|"
 msgid "Sample sizes"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_r.qml:51
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_r.qml:49
 msgctxt "jasp_meta_r|"
 msgid "Study labels (optional"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_r.qml:58
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_r.qml:56
 msgctxt "jasp_meta_r|"
 msgid "Moderator (optional"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_r.qml:66
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_r.qml:64
 msgctxt "jasp_meta_r|"
 msgid "<b>Analysis options</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_r.qml:77
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_r.qml:75
 msgctxt "jasp_meta_r|"
 msgid "Effect label"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_r.qml:84
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_r.qml:82
 msgctxt "jasp_meta_r|"
 msgid "Model"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_r.qml:96
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_r.qml:94
 msgctxt "jasp_meta_r|"
 msgid "<b>Results options</b>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_r.qml:103
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_r.qml:101
 msgctxt "jasp_meta_r|"
 msgid "Extra details"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_r.qml:108
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_r.qml:106
 msgctxt "jasp_meta_r|"
 msgid "Prediction intervals"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:350
-msgctxt "ScatterplotOptions|"
-msgid ""
+#: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:6
+msgctxt "Description|"
+msgid "ESCI"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ScatterplotOptions.qml:362
-msgctxt "ScatterplotOptions|"
-msgid ""
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:26
+msgctxt "AestheticsAll|"
+msgid "<u>Reference</u>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_describe.qml:98
-msgctxt "jasp_describe|"
-msgid ""
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:31
+msgctxt "AestheticsAll|"
+msgid "<u>Comparison</u>"
 msgstr ""
 
-#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:89
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:36
+msgctxt "AestheticsAll|"
+msgid "<u>Difference</u>"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:40
+msgctxt "AestheticsAll|"
+msgid "<u>Unused</u>"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:45
+msgctxt "AestheticsAll|"
+msgid "<b>Summary</b>"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:437
+msgctxt "AestheticsAll|"
+msgid "<b>Raw data</b>"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsSummaryByGroup.qml:20
+msgctxt "AestheticsSummaryByGroup|"
+msgid "<u>Reference</u>"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsSummaryByGroup.qml:25
+msgctxt "AestheticsSummaryByGroup|"
+msgid "<u>Comparison</u>"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsSummaryByGroup.qml:30
+msgctxt "AestheticsSummaryByGroup|"
+msgid "<u>Difference</u>"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsSummaryByGroup.qml:34
+msgctxt "AestheticsSummaryByGroup|"
+msgid "<b>Summary</b>"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/DataLayout.qml:12
+msgctxt "DataLayout|"
+msgid "Random"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/DataLayout.qml:13
+msgctxt "DataLayout|"
+msgid "Swarm"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/DataLayout.qml:14
+msgctxt "DataLayout|"
+msgid "None"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ErrorLayout.qml:12
+msgctxt "ErrorLayout|"
+msgid "Plausibility curve"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ErrorLayout.qml:13
+msgctxt "ErrorLayout|"
+msgid "Cat's eye"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ErrorLayout.qml:14
+msgctxt "ErrorLayout|"
+msgid "None"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:205
+msgctxt "FigureOptions|"
+msgid "Original units"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:206
+msgctxt "FigureOptions|"
+msgid "Standard deviations"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:250
+msgctxt "FigureOptions|"
+msgid "Plausibility curve"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:251
+msgctxt "FigureOptions|"
+msgid "Cat's eye"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:252
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:270
+msgctxt "FigureOptions|"
+msgid "None"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:268
+msgctxt "FigureOptions|"
+msgid "Random"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/FigureOptions.qml:269
+msgctxt "FigureOptions|"
+msgid "Swarm"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/HeOptions.qml:81
+msgctxt "HeOptions|"
+msgid "Original units"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/HeOptions.qml:82
+msgctxt "HeOptions|"
+msgid "Standard deviations"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/LineTypeSelect.qml:11
+msgctxt "LineTypeSelect|"
+msgid "Solid"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/LineTypeSelect.qml:12
+msgctxt "LineTypeSelect|"
+msgid "Dotted"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/LineTypeSelect.qml:13
+msgctxt "LineTypeSelect|"
+msgid "Dotdash"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/LineTypeSelect.qml:14
+msgctxt "LineTypeSelect|"
+msgid "Dashed"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/LineTypeSelect.qml:15
+msgctxt "LineTypeSelect|"
+msgid "Blank"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/MetaAesthetics.qml:21
+msgctxt "MetaAesthetics|"
+msgid "<u>Reference</u>"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/MetaAesthetics.qml:26
+msgctxt "MetaAesthetics|"
+msgid "<u>Comparison</u>"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/MetaAesthetics.qml:31
+msgctxt "MetaAesthetics|"
+msgid "<u>Difference</u>"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/MetaAesthetics.qml:35
+msgctxt "MetaAesthetics|"
+msgid "<u>Unused</u>"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/MetaAesthetics.qml:39
+msgctxt "MetaAesthetics|"
+msgid "<b>Point estimate markers</b>"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/MetaAesthetics.qml:362
+msgctxt "MetaAesthetics|"
+msgid "<b>Diamonds"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/MetaAesthetics.qml:387
+msgctxt "MetaAesthetics|"
+msgid "<u>Outline</u>"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/MetaAesthetics.qml:391
+msgctxt "MetaAesthetics|"
+msgid "<u>Fill</u>"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/MetaAesthetics.qml:395
+msgctxt "MetaAesthetics|"
+msgid "<u>Transparency</u>"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/MetaAesthetics.qml:403
+msgctxt "MetaAesthetics|"
+msgid "Overall"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/MetaAesthetics.qml:431
+msgctxt "MetaAesthetics|"
+msgid "Reference"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/MetaAesthetics.qml:462
+msgctxt "MetaAesthetics|"
+msgid "Comparison"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/MetaAesthetics.qml:491
+msgctxt "MetaAesthetics|"
+msgid "Unused"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/RawOrSummary.qml:17
+msgctxt "RawOrSummary|"
+msgid "Analyze full data"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/RawOrSummary.qml:26
+msgctxt "RawOrSummary|"
+msgid "Analyze summary data"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ShapeSelect.qml:11
+msgctxt "ShapeSelect|"
+msgid "Circle"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ShapeSelect.qml:12
+msgctxt "ShapeSelect|"
+msgid "Square"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ShapeSelect.qml:13
+msgctxt "ShapeSelect|"
+msgid "Diamond"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/ShapeSelect.qml:14
+msgctxt "ShapeSelect|"
+msgid "Triangle"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/UnitsLayout.qml:12
+msgctxt "UnitsLayout|"
+msgid "Original units"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/UnitsLayout.qml:13
+msgctxt "UnitsLayout|"
+msgid "Standard deviations"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:94
+msgctxt "jasp_estimate_mdiff_2x2|"
+msgid "Between subjects, summary data"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:335
+msgctxt "jasp_estimate_mdiff_2x2|"
+msgid "RCT, full data"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:380
+msgctxt "jasp_estimate_mdiff_2x2|"
+msgid "Mean difference"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_2x2.qml:381
+msgctxt "jasp_estimate_mdiff_2x2|"
+msgid "Median difference"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:146
+msgctxt "jasp_estimate_mdiff_one|"
+msgid "Mean"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_one.qml:147
+msgctxt "jasp_estimate_mdiff_one|"
+msgid "Median"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:81
+msgctxt "jasp_estimate_mdiff_paired|"
+msgid "Reference group"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:85
+msgctxt "jasp_estimate_mdiff_paired|"
+msgid "Comparison group"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:96
+msgctxt "jasp_estimate_mdiff_paired|"
+msgid "Reference measure"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:102
+msgctxt "jasp_estimate_mdiff_paired|"
+msgid "Comparison measure"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:280
+msgctxt "jasp_estimate_mdiff_paired|"
+msgid "Mean difference"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:281
+msgctxt "jasp_estimate_mdiff_paired|"
+msgid "Median difference"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:335
+msgctxt "jasp_estimate_mdiff_paired|"
+msgid "<u>Reference</u>"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:340
+msgctxt "jasp_estimate_mdiff_paired|"
+msgid "<u>Comparison</u>"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:345
+msgctxt "jasp_estimate_mdiff_paired|"
+msgid "<u>Difference</u>"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:350
+msgctxt "jasp_estimate_mdiff_paired|"
+msgid "<b>Summary</b>"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_paired.qml:696
+msgctxt "jasp_estimate_mdiff_paired|"
+msgid "<b>Raw data</b>"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:73
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:87
+msgctxt "jasp_estimate_mdiff_two|"
+msgid "Reference group"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:77
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:93
+msgctxt "jasp_estimate_mdiff_two|"
+msgid "Comparison group"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:188
+msgctxt "jasp_estimate_mdiff_two|"
+msgid "Outcome variable"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:228
+msgctxt "jasp_estimate_mdiff_two|"
+msgid "Mean difference"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:229
+msgctxt "jasp_estimate_mdiff_two|"
+msgid "Median difference"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:285
+msgctxt "jasp_estimate_mdiff_two|"
+msgid "<u>Reference</u>"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:290
+msgctxt "jasp_estimate_mdiff_two|"
+msgid "<u>Comparison</u>"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:295
+msgctxt "jasp_estimate_mdiff_two|"
+msgid "<u>Difference</u>"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:300
+msgctxt "jasp_estimate_mdiff_two|"
+msgid "<b>Summary</b>"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_mdiff_two.qml:630
+msgctxt "jasp_estimate_mdiff_two|"
+msgid "<b>Raw data</b>"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_one.qml:99
+msgctxt "jasp_estimate_pdiff_one|"
+msgid "Not "
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_paired.qml:66
+msgctxt "jasp_estimate_pdiff_paired|"
+msgid "Post-test"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_paired.qml:75
+msgctxt "jasp_estimate_pdiff_paired|"
+msgid "Pre-test"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_paired.qml:84
+msgctxt "jasp_estimate_pdiff_paired|"
+msgid "Sick"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_paired.qml:93
+msgctxt "jasp_estimate_pdiff_paired|"
+msgid "Well"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_two.qml:86
+msgctxt "jasp_estimate_pdiff_two|"
+msgid "Control"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_two.qml:92
+msgctxt "jasp_estimate_pdiff_two|"
+msgid "Treated"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_two.qml:101
+msgctxt "jasp_estimate_pdiff_two|"
+msgid "Sick"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_pdiff_two.qml:135
+msgctxt "jasp_estimate_pdiff_two|"
+msgid "Well"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:117
+msgctxt "jasp_estimate_r|"
+msgid "X variable"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:132
+msgctxt "jasp_estimate_r|"
+msgid "Y variable"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_r.qml:228
+msgctxt "jasp_estimate_r|"
+msgid "Enter an X value"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:86
 msgctxt "jasp_estimate_rdiff_two|"
+msgid "Reference level"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:97
+msgctxt "jasp_estimate_rdiff_two|"
+msgid "Comparison level"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:176
+msgctxt "jasp_estimate_rdiff_two|"
+msgid "X variable"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:190
+msgctxt "jasp_estimate_rdiff_two|"
+msgid "Y variable"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mdiff_two.qml:33
+msgctxt "jasp_meta_mdiff_two|"
+msgid "Standardized mean differences, bias corrected"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mdiff_two.qml:149
+msgctxt "jasp_meta_mdiff_two|"
+msgid "My effect"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mdiff_two.qml:159
+msgctxt "jasp_meta_mdiff_two|"
+msgid "Original units"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mdiff_two.qml:160
+msgctxt "jasp_meta_mdiff_two|"
+msgid "Standardized mean difference"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mdiff_two.qml:178
+msgctxt "jasp_meta_mdiff_two|"
+msgid "Random effects (RE)"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mdiff_two.qml:179
+msgctxt "jasp_meta_mdiff_two|"
+msgid "Fixed effect (FE)"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mdiff_two.qml:180
+msgctxt "jasp_meta_mdiff_two|"
+msgid "Compare fixed and random effects"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mean.qml:33
+msgctxt "jasp_meta_mean|"
+msgid "Cohen's <i>d</i>, unbiased"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mean.qml:125
+msgctxt "jasp_meta_mean|"
+msgid "My effect"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mean.qml:142
+msgctxt "jasp_meta_mean|"
+msgid "Original units"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mean.qml:143
+msgctxt "jasp_meta_mean|"
+msgid "Standardized mean difference"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mean.qml:154
+msgctxt "jasp_meta_mean|"
+msgid "Random effects (RE)"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mean.qml:155
+msgctxt "jasp_meta_mean|"
+msgid "Fixed effect (FE)"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mean.qml:156
+msgctxt "jasp_meta_mean|"
+msgid "Compare fixed and random effects"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_pdiff_two.qml:90
+msgctxt "jasp_meta_pdiff_two|"
+msgid "My effect"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_pdiff_two.qml:99
+msgctxt "jasp_meta_pdiff_two|"
+msgid "Risk difference (<i>P</i><sub>diff</sub>)"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_pdiff_two.qml:100
+msgctxt "jasp_meta_pdiff_two|"
+msgid "Log risk ratio (ln(<i>RR</i>))"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_pdiff_two.qml:101
+msgctxt "jasp_meta_pdiff_two|"
+msgid "Log odds ratio (ln(<i>OR</i>))"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_pdiff_two.qml:102
+msgctxt "jasp_meta_pdiff_two|"
 msgid ""
+"Arcsine-square-root-transformed risk difference (1/2 * Cohen's <i>h</i>)"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_pdiff_two.qml:103
+msgctxt "jasp_meta_pdiff_two|"
+msgid "Log odds ratio, Peto's method (ln(<i>OR</i>)<sub>Peto</sub>)"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_pdiff_two.qml:115
+msgctxt "jasp_meta_pdiff_two|"
+msgid "Random effects (RE)"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_pdiff_two.qml:116
+msgctxt "jasp_meta_pdiff_two|"
+msgid "Fixed effect (FE)"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_proportion.qml:76
+msgctxt "jasp_meta_proportion|"
+msgid "My effect"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_proportion.qml:86
+msgctxt "jasp_meta_proportion|"
+msgid "Random effects (RE)"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_proportion.qml:87
+msgctxt "jasp_meta_proportion|"
+msgid "Fixed effect (FE)"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_r.qml:76
+msgctxt "jasp_meta_r|"
+msgid "My effect"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_r.qml:86
+msgctxt "jasp_meta_r|"
+msgid "Random effects (RE)"
+msgstr ""
+
+#: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_r.qml:87
+msgctxt "jasp_meta_r|"
+msgid "Fixed effect (FE)"
 msgstr ""
