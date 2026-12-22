@@ -2,17 +2,19 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspEsci 0.20.0\n"
 "POT-Creation-Date: 2026-12-22 11:33\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-23 11:51+0000\n"
+"Last-Translator: Rauno Salupere <rauno.salupere@gmail.com>\n"
+"Language-Team: Estonian <https://hosted.weblate.org/projects/jasp/jaspesci-r/"
+"et/>\n"
 "Language: et\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid "Effect"
-msgstr ""
+msgstr "Efekt"
 
 msgid "Measures"
 msgstr ""
@@ -30,13 +32,13 @@ msgid "<i>Y</i> variable"
 msgstr ""
 
 msgid "Regression"
-msgstr ""
+msgstr "Regressioon"
 
 msgid "Component"
-msgstr ""
+msgstr "Komponent"
 
 msgid "Value"
-msgstr ""
+msgstr "Väärtus"
 
 msgid "Difference in Correlation"
 msgstr ""
@@ -54,16 +56,16 @@ msgid "Outcome variable"
 msgstr ""
 
 msgid "Minimum"
-msgstr ""
+msgstr "Miinimum"
 
 msgid "Maximum"
-msgstr ""
+msgstr "Maksimum"
 
 msgid "Missing"
 msgstr ""
 
 msgid "Histogram"
-msgstr ""
+msgstr "Histogramm"
 
 msgid "Dotplot"
 msgstr ""
@@ -114,10 +116,10 @@ msgid "Proportion Difference"
 msgstr ""
 
 msgid "Odds Ratio"
-msgstr ""
+msgstr "Šansside suhe"
 
 msgid "Correlation"
-msgstr ""
+msgstr "Korrelatsioon"
 
 msgid "Scatterplot"
 msgstr ""
@@ -132,7 +134,7 @@ msgid "Variability"
 msgstr ""
 
 msgid "Sample size"
-msgstr ""
+msgstr "Valimi maht"
 
 msgid "Standardized Mean Difference"
 msgstr ""
@@ -141,7 +143,7 @@ msgid "Effect type"
 msgstr ""
 
 msgid "Reference value"
-msgstr ""
+msgstr "Võrdlusväärtus"
 
 msgid "<i>M</i> - Reference"
 msgstr ""
@@ -168,7 +170,7 @@ msgid "Conclusion"
 msgstr ""
 
 msgid "Mean Difference"
-msgstr ""
+msgstr "Keskmiste erinevus"
 
 msgid "Median Difference"
 msgstr ""
@@ -233,7 +235,7 @@ msgid "Moderator level"
 msgstr ""
 
 msgid "Effect size"
-msgstr ""
+msgstr "Efekti suurus"
 
 msgid "FE weight"
 msgstr ""
@@ -242,7 +244,7 @@ msgid "RE weight"
 msgstr ""
 
 msgid "Cases"
-msgstr ""
+msgstr "Allikas"
 
 msgid "Cases<sub>reference</sub>"
 msgstr ""
@@ -257,7 +259,7 @@ msgid "Moderator"
 msgstr ""
 
 msgid "Level"
-msgstr ""
+msgstr "Tase"
 
 msgid "Effect Size Heterogeneity"
 msgstr ""
@@ -266,19 +268,19 @@ msgid "Measure"
 msgstr ""
 
 msgid "Estimate"
-msgstr ""
+msgstr "Hinnang"
 
 msgid "Moderator Analysis"
 msgstr ""
 
 msgid "Grouping variable"
-msgstr ""
+msgstr "Rühmitav tunnus"
 
 msgid "Chi-Square Analysis"
 msgstr ""
 
 msgid "Total"
-msgstr ""
+msgstr "Kokku"
 
 msgid ""
 "<p style=\"background-color:#ffc2c2;\">For summary data analysis, sample "
