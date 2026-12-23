@@ -2,96 +2,103 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspEsci 0.20.0\n"
 "POT-Creation-Date: 2026-12-22 11:33\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-23 11:51+0000\n"
+"Last-Translator: quocthinh1709 "
+"<quocthinh1709@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Vietnamese <https://hosted.weblate.org/projects/jasp/jaspesci-"
+"r/vi/>\n"
 "Language: vi\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid "Effect"
-msgstr ""
+msgstr "Hiệu ứng"
 
 msgid "Measures"
-msgstr ""
+msgstr "Thước đo"
 
 msgid "Linear Correlation"
-msgstr ""
+msgstr "Tương quan tuyến tính"
 
 msgid "Correlation Between Paired Measures"
-msgstr ""
+msgstr "Tương quan giữa các phép đo bắt cặp"
 
 msgid "<i>X</i> variable"
-msgstr ""
+msgstr "Biến <i>X</i>"
 
 msgid "<i>Y</i> variable"
-msgstr ""
+msgstr "Biến <i>Y</i>"
 
 msgid "Regression"
-msgstr ""
+msgstr "Hồi quy"
 
 msgid "Component"
-msgstr ""
+msgstr "Thành phần"
 
 msgid "Value"
-msgstr ""
+msgstr "Giá trị"
 
 msgid "Difference in Correlation"
-msgstr ""
+msgstr "Chênh lệch hệ số tương quan"
 
 msgid "<i>X</i>-variable"
-msgstr ""
+msgstr "Biến <i>X</i>"
 
 msgid "<i>Y</i>-variable"
-msgstr ""
+msgstr "Biến <i>Y</i>"
 
 msgid "Overview"
-msgstr ""
+msgstr "Tổng quan"
 
 msgid "Outcome variable"
-msgstr ""
+msgstr "Biến kết quả"
 
 msgid "Minimum"
-msgstr ""
+msgstr "Giá trị nhỏ nhất"
 
 msgid "Maximum"
-msgstr ""
+msgstr "Giá trị lớn nhất"
 
 msgid "Missing"
-msgstr ""
+msgstr "Giá trị khuyết"
 
 msgid "Histogram"
-msgstr ""
+msgstr "Biểu đồ tần số"
 
 msgid "Dotplot"
-msgstr ""
+msgstr "Biểu đồ chấm"
 
 msgid ""
 "Variances are assumed equal, so <i>s</i><sub>p</sub> was used to calculate "
 "each CI."
 msgstr ""
+"Giả định phương sai bằng nhau, do đó <i>s</i><sub>p</sub> được dùng để tính "
+"từng KTC."
 
 msgid ""
 "Variances are not assumed equal, and so the CI was calculated separately for "
 "each mean."
 msgstr ""
+"Không giả định phương sai bằng nhau, do đó KTC được tính riêng cho từng giá "
+"trị trung bình."
 
 msgid "Variable A"
-msgstr ""
+msgstr "Biến A"
 
 msgid "Variable B"
-msgstr ""
+msgstr "Biến B"
 
 msgid "Main Effect of"
-msgstr ""
+msgstr "Hiệu ứng chính của"
 
 msgid "Interaction of"
-msgstr ""
+msgstr "Tương tác của"
 
 msgid "Figure Emphasizing Interaction"
-msgstr ""
+msgstr "Biểu đồ nhấn mạnh hiệu ứng tương tác"
 
 msgid ""
 "The ratio between group effect size is appropriate only for true ratio "
@@ -99,9 +106,12 @@ msgid ""
 "includes at least one negative value, so the requested ratio effect size is "
 "not reported."
 msgstr ""
+"Kích thước hiệu ứng dạng tỷ số giữa các nhóm chỉ phù hợp với thang đo tỷ lệ "
+"thực (không thể có giá trị < 0). Một hoặc nhiều thước đo của bạn chứa ít "
+"nhất một giá trị âm nên kích thước hiệu ứng tỷ số không được báo cáo."
 
 msgid "Warning!"
-msgstr ""
+msgstr "Cảnh báo!"
 
 msgid ""
 "The ratio between group effect size is appropriate only for true ratio "
@@ -109,181 +119,198 @@ msgid ""
 "variables includes at least one negative value, so the requested ratio "
 "effect size is not reported."
 msgstr ""
+"Kích thước hiệu ứng dạng tỷ số giữa các nhóm chỉ phù hợp với thang đo tỷ lệ "
+"thực (không thể có giá trị < 0). Một hoặc nhiều biến kết quả của bạn chứa ít "
+"nhất một giá trị âm nên kích thước hiệu ứng tỷ số không được báo cáo."
 
 msgid "Proportion Difference"
-msgstr ""
+msgstr "Chênh lệch tỷ lệ"
 
 msgid "Odds Ratio"
-msgstr ""
+msgstr "Tỷ số chênh (Odds ratio)"
 
 msgid "Correlation"
-msgstr ""
+msgstr "Tương quan"
 
 msgid "Scatterplot"
-msgstr ""
+msgstr "Biểu đồ phân tán"
 
 msgid "Estimation Figure"
-msgstr ""
+msgstr "Biểu đồ ước lượng"
 
 msgid "Calculation component"
-msgstr ""
+msgstr "Thành phần tính toán"
 
 msgid "Variability"
-msgstr ""
+msgstr "Độ biến thiên"
 
 msgid "Sample size"
-msgstr ""
+msgstr "Cỡ mẫu"
 
 msgid "Standardized Mean Difference"
-msgstr ""
+msgstr "Chênh lệch trung bình chuẩn hóa"
 
 msgid "Effect type"
-msgstr ""
+msgstr "Loại hiệu ứng"
 
 msgid "Reference value"
-msgstr ""
+msgstr "Giá trị tham chiếu"
 
 msgid "<i>M</i> - Reference"
-msgstr ""
+msgstr "<i>M</i> - Tham chiếu"
 
 msgid "Numerator"
-msgstr ""
+msgstr "Tử số"
 
 msgid "Standardizer"
-msgstr ""
+msgstr "Đại lượng chuẩn hóa"
 
 msgid "Hypothesis Evaluation"
-msgstr ""
+msgstr "Đánh giá giả thuyết"
 
 msgid "Compare CI with <i>H</i><sub>0</sub>"
-msgstr ""
+msgstr "So sánh KTC với <i>H</i><sub>0</sub>"
 
 msgid "<i>p</i>, two tailed"
-msgstr ""
+msgstr "<i>p</i>, hai phía"
 
 msgid "<i>H</i><sub>0</sub> decision"
-msgstr ""
+msgstr "Quyết định đối với <i>H</i><sub>0</sub>"
 
 msgid "Conclusion"
-msgstr ""
+msgstr "Kết luận"
 
 msgid "Mean Difference"
-msgstr ""
+msgstr "Chênh lệch trung bình"
 
 msgid "Median Difference"
-msgstr ""
+msgstr "Chênh lệch trung vị"
 
 msgid ""
 "Variances are not assumed equal, and so the Welch method was used to "
 "calculate each CI on a difference."
 msgstr ""
+"Không giả định phương sai bằng nhau, do đó phương pháp Welch được dùng để "
+"tính từng KTC cho hiệu số."
 
 msgid ""
 "Variances are not assumed equal, so the Welch method was used to calculate "
 "each CI on a difference."
 msgstr ""
+"Không giả định phương sai bằng nhau, do đó phương pháp Welch được dùng để "
+"tính từng KTC cho hiệu số."
 
 msgid "Ratio of Means"
-msgstr ""
+msgstr "Tỷ số trung bình"
 
 msgid "Ratio of Medians"
-msgstr ""
+msgstr "Tỷ số trung vị"
 
 msgid "This effect-size measure is appropriate only for true ratio scales."
-msgstr ""
+msgstr "Thước đo kích thước hiệu ứng này chỉ phù hợp với thang đo tỷ lệ thực."
 
 msgid "Effect sizes calculated assuming equal variance.<br>"
-msgstr ""
+msgstr "Kích thước hiệu ứng được tính với giả định phương sai bằng nhau.<br>"
 
 msgid "Effect sizes calculated without assuming equal variance.<br>"
 msgstr ""
+"Kích thước hiệu ứng được tính mà không giả định phương sai bằng nhau.<br>"
 
 msgid "Estimate is based on a random effects (RE) model."
-msgstr ""
+msgstr "Ước lượng dựa trên mô hình hiệu ứng ngẫu nhiên (RE)."
 
 msgid "Estimate is based on a fixed effect (FE) model."
-msgstr ""
+msgstr "Ước lượng dựa trên mô hình hiệu ứng cố định (FE)."
 
 msgid ""
 "With equal variace not assumed, studies with unequal sample sizes will not "
 "have perfect recovery of sampling variance; use equal variance assumption or "
 "original units input if this matters to you."
 msgstr ""
+"Khi không giả định phương sai bằng nhau, các nghiên cứu có cỡ mẫu không đều "
+"sẽ không khôi phục hoàn hảo phương sai chọn mẫu; hãy dùng giả định phương "
+"sai bằng nhau hoặc dữ liệu theo đơn vị gốc nếu điều này quan trọng."
 
 msgid ""
 "This analysis expected the inputted Cohen's <i>d</i> values to already be "
 "corrected for bias ("
 msgstr ""
+"Phân tích này giả định các giá trị Cohen's <i>d</i> nhập vào đã được hiệu "
+"chỉnh độ chệch ("
 
 msgid "Effect sizes are relative to a reference value of"
-msgstr ""
+msgstr "Kích thước hiệu ứng được tính tương đối so với giá trị tham chiếu là"
 
 msgid ""
 "<i>P</i><sub>diff</sub> is calculated as <i>P</i><sub>comparison</sub> - "
 "<i>P</i><sub>reference</sub>"
 msgstr ""
+"<i>P</i><sub>diff</sub> được tính bằng <i>P</i><sub>so sánh</sub> - <i>P</i>"
+"<sub>tham chiếu</sub>"
 
 msgid "Table of Studies"
-msgstr ""
+msgstr "Bảng các nghiên cứu"
 
 msgid "Study label"
-msgstr ""
+msgstr "Nhãn nghiên cứu"
 
 msgid "Moderator level"
-msgstr ""
+msgstr "Mức biến điều tiết"
 
 msgid "Effect size"
-msgstr ""
+msgstr "Kích thước hiệu ứng"
 
 msgid "FE weight"
-msgstr ""
+msgstr "Trọng số FE"
 
 msgid "RE weight"
-msgstr ""
+msgstr "Trọng số RE"
 
 msgid "Cases"
-msgstr ""
+msgstr "Số trường hợp"
 
 msgid "Cases<sub>reference</sub>"
-msgstr ""
+msgstr "Số trường hợp<sub>tham chiếu</sub>"
 
 msgid "Cases<sub>comparison</sub>"
-msgstr ""
+msgstr "Số trường hợp<sub>so sánh</sub>"
 
 msgid "Meta-Analytic Effect Sizes"
-msgstr ""
+msgstr "Kích thước hiệu ứng phân tích tổng hợp"
 
 msgid "Moderator"
-msgstr ""
+msgstr "Biến điều tiết"
 
 msgid "Level"
-msgstr ""
+msgstr "Mức"
 
 msgid "Effect Size Heterogeneity"
-msgstr ""
+msgstr "Tính không đồng nhất của kích thước hiệu ứng"
 
 msgid "Measure"
-msgstr ""
+msgstr "Thước đo"
 
 msgid "Estimate"
-msgstr ""
+msgstr "Ước lượng"
 
 msgid "Moderator Analysis"
-msgstr ""
+msgstr "Phân tích biến điều tiết"
 
 msgid "Grouping variable"
-msgstr ""
+msgstr "Biến phân nhóm"
 
 msgid "Chi-Square Analysis"
-msgstr ""
+msgstr "Phân tích Chi bình phương"
 
 msgid "Total"
-msgstr ""
+msgstr "Tổng cộng"
 
 msgid ""
 "<p style=\"background-color:#ffc2c2;\">For summary data analysis, sample "
 "data has been provided.  Enter your own values.</p>"
 msgstr ""
+"<p style=\"background-color:#ffc2c2;\">Để phân tích dữ liệu tóm tắt, dữ liệu "
+"mẫu đã được cung cấp sẵn. Hãy nhập giá trị của bạn.</p>"
 
 msgid "Summary data: Replace sample data with your own values."
-msgstr ""
+msgstr "Dữ liệu tóm tắt: Hãy thay dữ liệu mẫu bằng giá trị của bạn."
