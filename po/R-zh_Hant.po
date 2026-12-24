@@ -2,96 +2,98 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspEsci 0.20.0\n"
 "POT-Creation-Date: 2026-12-22 11:33\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-25 04:51+0000\n"
+"Last-Translator: 陳正昌 <chencc99@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Chinese (Traditional Han script) <https://hosted.weblate.org/"
+"projects/jasp/jaspesci-r/zh_Hant/>\n"
 "Language: zh_Hant\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid "Effect"
-msgstr ""
+msgstr "效果"
 
 msgid "Measures"
-msgstr ""
+msgstr "測量"
 
 msgid "Linear Correlation"
-msgstr ""
+msgstr "線性相關"
 
 msgid "Correlation Between Paired Measures"
-msgstr ""
+msgstr "配對測量之間的相關"
 
 msgid "<i>X</i> variable"
-msgstr ""
+msgstr "<i>X</i> 變項"
 
 msgid "<i>Y</i> variable"
-msgstr ""
+msgstr "<i>Y</i> 變項"
 
 msgid "Regression"
-msgstr ""
+msgstr "迴歸"
 
 msgid "Component"
-msgstr ""
+msgstr "成分"
 
 msgid "Value"
-msgstr ""
+msgstr "數值"
 
 msgid "Difference in Correlation"
-msgstr ""
+msgstr "相關差異"
 
 msgid "<i>X</i>-variable"
-msgstr ""
+msgstr "<i>X</i> 變項"
 
 msgid "<i>Y</i>-variable"
-msgstr ""
+msgstr "<i>Y</i> 變項"
 
 msgid "Overview"
-msgstr ""
+msgstr "概覽"
 
 msgid "Outcome variable"
-msgstr ""
+msgstr "結果變項"
 
 msgid "Minimum"
-msgstr ""
+msgstr "最小值"
 
 msgid "Maximum"
-msgstr ""
+msgstr "最大值"
 
 msgid "Missing"
-msgstr ""
+msgstr "遺漏值"
 
 msgid "Histogram"
-msgstr ""
+msgstr "直方圖"
 
 msgid "Dotplot"
-msgstr ""
+msgstr "點圖"
 
 msgid ""
 "Variances are assumed equal, so <i>s</i><sub>p</sub> was used to calculate "
 "each CI."
-msgstr ""
+msgstr "假設變異數相等，因此使用 <i>s</i><sub>p</sub> 計算每個信賴區間。"
 
 msgid ""
 "Variances are not assumed equal, and so the CI was calculated separately for "
 "each mean."
-msgstr ""
+msgstr "不假設變異數相等，因此分別為每個平均數計算信賴區間。"
 
 msgid "Variable A"
-msgstr ""
+msgstr "變數 A"
 
 msgid "Variable B"
-msgstr ""
+msgstr "變數 B"
 
 msgid "Main Effect of"
-msgstr ""
+msgstr "主要效果"
 
 msgid "Interaction of"
-msgstr ""
+msgstr "交互作用"
 
 msgid "Figure Emphasizing Interaction"
-msgstr ""
+msgstr "強調交互作用的圖形"
 
 msgid ""
 "The ratio between group effect size is appropriate only for true ratio "
@@ -99,9 +101,11 @@ msgid ""
 "includes at least one negative value, so the requested ratio effect size is "
 "not reported."
 msgstr ""
+"組別效果量的比值僅適用於真比例尺度，亦即不可能出現 < 0 的數值。您的一項或多項"
+"測量包含至少一個負值，因此未報告所要求的比值效果量。"
 
 msgid "Warning!"
-msgstr ""
+msgstr "警告！"
 
 msgid ""
 "The ratio between group effect size is appropriate only for true ratio "
@@ -109,181 +113,189 @@ msgid ""
 "variables includes at least one negative value, so the requested ratio "
 "effect size is not reported."
 msgstr ""
+"組別效果量的比值僅適用於真比例尺度，亦即不可能出現 < 0 的數值。您的一或多個結"
+"果變項包含至少一個負值，因此未報告所要求的比值效果量。"
 
 msgid "Proportion Difference"
-msgstr ""
+msgstr "比例差異"
 
 msgid "Odds Ratio"
-msgstr ""
+msgstr "勝算比"
 
 msgid "Correlation"
-msgstr ""
+msgstr "相關"
 
 msgid "Scatterplot"
-msgstr ""
+msgstr "散佈圖"
 
 msgid "Estimation Figure"
-msgstr ""
+msgstr "估計圖"
 
 msgid "Calculation component"
-msgstr ""
+msgstr "計算成分"
 
 msgid "Variability"
-msgstr ""
+msgstr "變異性"
 
 msgid "Sample size"
-msgstr ""
+msgstr "樣本數"
 
 msgid "Standardized Mean Difference"
-msgstr ""
+msgstr "標準化平均數差異"
 
 msgid "Effect type"
-msgstr ""
+msgstr "效果類型"
 
 msgid "Reference value"
-msgstr ""
+msgstr "參考值"
 
 msgid "<i>M</i> - Reference"
-msgstr ""
+msgstr "<i>M</i> − 參考值"
 
 msgid "Numerator"
-msgstr ""
+msgstr "分子"
 
 msgid "Standardizer"
-msgstr ""
+msgstr "標準化量"
 
 msgid "Hypothesis Evaluation"
-msgstr ""
+msgstr "假設評估"
 
 msgid "Compare CI with <i>H</i><sub>0</sub>"
-msgstr ""
+msgstr "將信賴區間與 <i>H</i><sub>0</sub> 進行比較"
 
 msgid "<i>p</i>, two tailed"
-msgstr ""
+msgstr "<i>p</i>，雙尾"
 
 msgid "<i>H</i><sub>0</sub> decision"
-msgstr ""
+msgstr "<i>H</i><sub>0</sub> 決策"
 
 msgid "Conclusion"
-msgstr ""
+msgstr "結論"
 
 msgid "Mean Difference"
-msgstr ""
+msgstr "平均數差異"
 
 msgid "Median Difference"
-msgstr ""
+msgstr "中位數差異"
 
 msgid ""
 "Variances are not assumed equal, and so the Welch method was used to "
 "calculate each CI on a difference."
-msgstr ""
+msgstr "不假設變異數相等，因此使用 Welch 方法計算每個差異的信賴區間。"
 
 msgid ""
 "Variances are not assumed equal, so the Welch method was used to calculate "
 "each CI on a difference."
-msgstr ""
+msgstr "不假設變異數相等，因此使用 Welch 方法計算每個差異的信賴區間。"
 
 msgid "Ratio of Means"
-msgstr ""
+msgstr "平均數比值"
 
 msgid "Ratio of Medians"
-msgstr ""
+msgstr "中位數比值"
 
 msgid "This effect-size measure is appropriate only for true ratio scales."
-msgstr ""
+msgstr "此效果量量數僅適用於真比例尺度。"
 
 msgid "Effect sizes calculated assuming equal variance.<br>"
-msgstr ""
+msgstr "效果量係假設變異數相等所計算。<br>"
 
 msgid "Effect sizes calculated without assuming equal variance.<br>"
-msgstr ""
+msgstr "效果量係未假設變異數相等所計算。<br>"
 
 msgid "Estimate is based on a random effects (RE) model."
-msgstr ""
+msgstr "估計值係基於隨機效果（RE）模型。"
 
 msgid "Estimate is based on a fixed effect (FE) model."
-msgstr ""
+msgstr "估計值係基於固定效果（FE）模型。"
 
 msgid ""
 "With equal variace not assumed, studies with unequal sample sizes will not "
 "have perfect recovery of sampling variance; use equal variance assumption or "
 "original units input if this matters to you."
 msgstr ""
+"未假設變異數相等時，樣本數不相等的研究將無法完美還原抽樣變異數；若這對您很重"
+"要，請使用等變異數假設或原始單位輸入。"
 
 msgid ""
 "This analysis expected the inputted Cohen's <i>d</i> values to already be "
 "corrected for bias ("
-msgstr ""
+msgstr "此分析預期輸入的 Cohen's <i>d</i> 值已完成偏差校正（"
 
 msgid "Effect sizes are relative to a reference value of"
-msgstr ""
+msgstr "效果量係相對於參考值"
 
 msgid ""
 "<i>P</i><sub>diff</sub> is calculated as <i>P</i><sub>comparison</sub> - "
 "<i>P</i><sub>reference</sub>"
 msgstr ""
+"<i>P</i><sub>diff</sub> 計算為 <i>P</i><sub>比較</sub> − <i>P</i><sub>參照</"
+"sub>"
 
 msgid "Table of Studies"
-msgstr ""
+msgstr "研究表格"
 
 msgid "Study label"
-msgstr ""
+msgstr "研究標籤"
 
 msgid "Moderator level"
-msgstr ""
+msgstr "調節變項水準"
 
 msgid "Effect size"
-msgstr ""
+msgstr "效果量"
 
 msgid "FE weight"
-msgstr ""
+msgstr "固定效果權重"
 
 msgid "RE weight"
-msgstr ""
+msgstr "隨機效果權重"
 
 msgid "Cases"
-msgstr ""
+msgstr "個案"
 
 msgid "Cases<sub>reference</sub>"
-msgstr ""
+msgstr "個案數<sub>參照組</sub>"
 
 msgid "Cases<sub>comparison</sub>"
-msgstr ""
+msgstr "個案數<sub>比較組</sub>"
 
 msgid "Meta-Analytic Effect Sizes"
-msgstr ""
+msgstr "整合分析效果量"
 
 msgid "Moderator"
-msgstr ""
+msgstr "調節變項"
 
 msgid "Level"
-msgstr ""
+msgstr "水準"
 
 msgid "Effect Size Heterogeneity"
-msgstr ""
+msgstr "效果量異質性"
 
 msgid "Measure"
-msgstr ""
+msgstr "測量"
 
 msgid "Estimate"
-msgstr ""
+msgstr "估計值"
 
 msgid "Moderator Analysis"
-msgstr ""
+msgstr "調節變項分析"
 
 msgid "Grouping variable"
-msgstr ""
+msgstr "分組變項"
 
 msgid "Chi-Square Analysis"
-msgstr ""
+msgstr "卡方分析"
 
 msgid "Total"
-msgstr ""
+msgstr "總計"
 
 msgid ""
 "<p style=\"background-color:#ffc2c2;\">For summary data analysis, sample "
 "data has been provided.  Enter your own values.</p>"
 msgstr ""
+"<p style=\"background-color:#ffc2c2;\">針對摘要資料分析，已提供範例資料。請輸"
+"入您自己的數值。</p>"
 
 msgid "Summary data: Replace sample data with your own values."
-msgstr ""
+msgstr "摘要資料：以您自己的數值取代範例資料。"
