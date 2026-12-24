@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-04-08 14:11+0000\n"
-"Last-Translator: 陳正昌 <chencc99@gmail.com>\n"
+"PO-Revision-Date: 2026-12-25 05:51+0000\n"
+"Last-Translator: 陳正昌 <chencc99@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Chinese (Traditional Han script) <https://hosted.weblate.org/"
 "projects/jasp/jaspesci/zh_Hant/>\n"
 "Language: zh_Hant\n"
@@ -9,7 +9,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.17-dev\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 "X-Qt-Contexts: true\n"
 
 #: /home/runner/work/jaspEsci/jaspEsci/inst/Description.qml:7
@@ -215,7 +215,7 @@ msgstr "透明度"
 #: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:223
 msgctxt "AestheticsAll|"
 msgid "<b>CI</b>"
-msgstr ""
+msgstr "<b>信賴區間</b>"
 
 #: /home/runner/work/jaspEsci/jaspEsci/inst/qml/esci/AestheticsAll.qml:243
 msgctxt "AestheticsAll|"
