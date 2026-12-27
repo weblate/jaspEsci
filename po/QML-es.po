@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-25 05:51+0000\n"
+"PO-Revision-Date: 2026-12-27 19:24+0000\n"
 "Last-Translator: Jose Ramon Rueda <joserra@users.noreply.hosted.weblate.org>"
 "\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/jasp/jaspesci/"
@@ -2155,7 +2155,7 @@ msgstr "Etiqueta del efecto"
 #: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mdiff_two.qml:181
 msgctxt "jasp_meta_mdiff_two|"
 msgid "Effect size"
-msgstr "Magnitud del efecto"
+msgstr "Tamaño del efecto"
 
 #: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_mdiff_two.qml:196
 msgctxt "jasp_meta_mdiff_two|"
@@ -2300,7 +2300,7 @@ msgstr "Etiqueta del efecto"
 #: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_pdiff_two.qml:96
 msgctxt "jasp_meta_pdiff_two|"
 msgid "Effect size"
-msgstr "Magnitud del efecto"
+msgstr "Tamaño del efecto"
 
 #: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_meta_pdiff_two.qml:112
 msgctxt "jasp_meta_pdiff_two|"
