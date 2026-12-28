@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-27 19:24+0000\n"
+"PO-Revision-Date: 2026-12-28 18:45+0000\n"
 "Last-Translator: Jose Ramon Rueda <joserra@users.noreply.hosted.weblate.org>"
 "\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/jasp/jaspesci/"
@@ -2435,7 +2435,7 @@ msgstr " "
 #: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_describe.qml:98
 msgctxt "jasp_describe|"
 msgid ""
-msgstr " "
+msgstr ""
 
 #: /home/runner/work/jaspEsci/jaspEsci/inst/qml/jasp_estimate_rdiff_two.qml:89
 msgctxt "jasp_estimate_rdiff_two|"
