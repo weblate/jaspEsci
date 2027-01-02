@@ -2,9 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspEsci 0.20.0\n"
 "POT-Creation-Date: 2026-12-22 11:33\n"
-"PO-Revision-Date: 2026-12-25 04:51+0000\n"
-"Last-Translator: Jose Ramon Rueda <joserra@users.noreply.hosted.weblate.org>"
-"\n"
+"PO-Revision-Date: 2027-01-02 06:09+0000\n"
+"Last-Translator: ecadrian <ecadrian@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/jasp/jaspesci-r/"
 "es/>\n"
 "Language: es\n"
@@ -18,83 +17,87 @@ msgid "Effect"
 msgstr "Efecto"
 
 msgid "Measures"
-msgstr ""
+msgstr "Medidas"
 
 msgid "Linear Correlation"
-msgstr ""
+msgstr "Correlación Lineal"
 
 msgid "Correlation Between Paired Measures"
-msgstr ""
+msgstr "Correlación Entre Medidas Emparejadas"
 
 msgid "<i>X</i> variable"
-msgstr ""
+msgstr "Variable <i>X</i>"
 
 msgid "<i>Y</i> variable"
-msgstr ""
+msgstr "Variable <i>Y</i>"
 
 msgid "Regression"
-msgstr ""
+msgstr "Regresión"
 
 msgid "Component"
 msgstr "Componente"
 
 msgid "Value"
-msgstr ""
+msgstr "Valor"
 
 msgid "Difference in Correlation"
-msgstr ""
+msgstr "Diferencia en Correlación"
 
 msgid "<i>X</i>-variable"
-msgstr ""
+msgstr "Variable <i>Y</i>"
 
 msgid "<i>Y</i>-variable"
-msgstr ""
+msgstr "Variable <i>Y</i>"
 
 msgid "Overview"
-msgstr ""
+msgstr "Descripción general"
 
 msgid "Outcome variable"
-msgstr ""
+msgstr "Variable de resultado"
 
 msgid "Minimum"
-msgstr ""
+msgstr "Mínimo"
 
 msgid "Maximum"
-msgstr ""
+msgstr "Máximo"
 
 msgid "Missing"
-msgstr ""
+msgstr "Ausente"
 
 msgid "Histogram"
-msgstr ""
+msgstr "Histograma"
 
 msgid "Dotplot"
-msgstr ""
+msgstr "Gráfico de puntos"
 
 msgid ""
 "Variances are assumed equal, so <i>s</i><sub>p</sub> was used to calculate "
 "each CI."
 msgstr ""
+"Se asume que las varianzas son iguales, por lo que se utilizó <i>s</i><sub>"
+"p</sub> para calcular cada intervalo de confianza."
 
 msgid ""
 "Variances are not assumed equal, and so the CI was calculated separately for "
 "each mean."
 msgstr ""
+"No se asume que las varianzas sean iguales, por lo que el intervalo de "
+"confianza se calculó por separado para cada media."
 
 msgid "Variable A"
-msgstr ""
+msgstr "Variable A"
 
 msgid "Variable B"
-msgstr ""
+msgstr "Variable B"
 
 msgid "Main Effect of"
-msgstr ""
+msgstr "Efecto Principal de"
 
 msgid "Interaction of"
-msgstr ""
+msgstr "Interacción de"
 
 msgid "Figure Emphasizing Interaction"
-msgstr ""
+msgstr "Gráfico Destacando la Interacción"
 
 msgid ""
 "The ratio between group effect size is appropriate only for true ratio "
@@ -102,9 +105,13 @@ msgid ""
 "includes at least one negative value, so the requested ratio effect size is "
 "not reported."
 msgstr ""
+"La razón entre los tamaños del efecto de los grupos solo es adecuada para "
+"escalas de razón propiamente dichas, en las que los valores inferiores a 0 "
+"son imposibles. Dado que una o más de sus medidas incluyen al menos un valor "
+"negativo, no se presenta la razón de los tamaños del efecto solicitada."
 
 msgid "Warning!"
-msgstr ""
+msgstr "¡Advertencia!"
 
 msgid ""
 "The ratio between group effect size is appropriate only for true ratio "
@@ -112,181 +119,203 @@ msgid ""
 "variables includes at least one negative value, so the requested ratio "
 "effect size is not reported."
 msgstr ""
+"La razón entre los tamaños del efecto por grupo solo es adecuada para "
+"escalas de razón propiamente dichas, en las cuales los valores menores que 0 "
+"son imposibles. Dado que una o más de sus variables de resultado incluyen al "
+"menos un valor negativo, no se presenta la razón de los tamaños del efecto "
+"solicitada."
 
 msgid "Proportion Difference"
-msgstr ""
+msgstr "Diferencia de Proporciones"
 
 msgid "Odds Ratio"
-msgstr ""
+msgstr "Razón de Odds"
 
 msgid "Correlation"
-msgstr ""
+msgstr "Correlación"
 
 msgid "Scatterplot"
-msgstr ""
+msgstr "Gráfico de dispersión"
 
 msgid "Estimation Figure"
-msgstr ""
+msgstr "Cifra Estimada"
 
 msgid "Calculation component"
-msgstr ""
+msgstr "Componente de cálculo"
 
 msgid "Variability"
-msgstr ""
+msgstr "Variabilidad"
 
 msgid "Sample size"
 msgstr "Tamaño de la muestra"
 
 msgid "Standardized Mean Difference"
-msgstr ""
+msgstr "Diferencia Estandarizada de Medias"
 
 msgid "Effect type"
-msgstr ""
+msgstr "Tipo de efecto"
 
 msgid "Reference value"
-msgstr ""
+msgstr "Valor de referencia"
 
 msgid "<i>M</i> - Reference"
-msgstr ""
+msgstr "<i>M</i> - Referencia"
 
 msgid "Numerator"
-msgstr ""
+msgstr "Numerador"
 
 msgid "Standardizer"
-msgstr ""
+msgstr "Estandarizador"
 
 msgid "Hypothesis Evaluation"
-msgstr ""
+msgstr "Evaluación de Hipótesis"
 
 msgid "Compare CI with <i>H</i><sub>0</sub>"
-msgstr ""
+msgstr "Compara el IC con <i>H</i><sub>0</sub>"
 
 msgid "<i>p</i>, two tailed"
-msgstr ""
+msgstr "<i>p</i>, dos colas"
 
 msgid "<i>H</i><sub>0</sub> decision"
-msgstr ""
+msgstr "<i>H</i><sub>0</sub> decisión"
 
 msgid "Conclusion"
-msgstr ""
+msgstr "Conclusión"
 
 msgid "Mean Difference"
-msgstr ""
+msgstr "Diferencia de Medias"
 
 msgid "Median Difference"
-msgstr ""
+msgstr "Diferencia de Medianas"
 
 msgid ""
 "Variances are not assumed equal, and so the Welch method was used to "
 "calculate each CI on a difference."
 msgstr ""
+"No se asume que las varianzas sean iguales, por lo que se utilizó el método "
+"de Welch para calcular cada intervalo de confianza (IC) de una diferencia."
 
 msgid ""
 "Variances are not assumed equal, so the Welch method was used to calculate "
 "each CI on a difference."
 msgstr ""
+"No se asume que las varianzas sean iguales, por lo que se utilizó el método "
+"de Welch para calcular cada intervalo de confianza (IC) de una diferencia."
 
 msgid "Ratio of Means"
-msgstr ""
+msgstr "Razón de Medias"
 
 msgid "Ratio of Medians"
-msgstr ""
+msgstr "Razón de Medianas"
 
 msgid "This effect-size measure is appropriate only for true ratio scales."
 msgstr ""
+"Esta medida del tamaño del efecto solo es apropiada para escalas de razón "
+"propiamente dichas."
 
 msgid "Effect sizes calculated assuming equal variance.<br>"
-msgstr ""
+msgstr "Tamaños del efecto calculados asumiendo varianzas iguales.<br>"
 
 msgid "Effect sizes calculated without assuming equal variance.<br>"
-msgstr ""
+msgstr "Tamaños del efecto calculados sin asumir varianzas iguales.<br>"
 
 msgid "Estimate is based on a random effects (RE) model."
-msgstr ""
+msgstr "La estimación se basa en un modelo de efectos aleatorios (EA)."
 
 msgid "Estimate is based on a fixed effect (FE) model."
-msgstr ""
+msgstr "La estimación se basa en un modelo de efectos fijos (EF)."
 
 msgid ""
 "With equal variace not assumed, studies with unequal sample sizes will not "
 "have perfect recovery of sampling variance; use equal variance assumption or "
 "original units input if this matters to you."
 msgstr ""
+"Si no se asume una varianza igual, los estudios con tamaños de muestra "
+"desiguales no lograrán una recuperación perfecta de la varianza muestral; si "
+"esto es importante para usted, utilice el supuesto de varianza igual o "
+"emplee los datos en sus unidades originales."
 
 msgid ""
 "This analysis expected the inputted Cohen's <i>d</i> values to already be "
 "corrected for bias ("
 msgstr ""
+"Este análisis esperaba que los valores de <i>d</i> de Cohen introducidos ya "
+"estuvieran corregidos por sesgo ("
 
 msgid "Effect sizes are relative to a reference value of"
-msgstr ""
+msgstr "Los tamaños del efecto son relativos a un valor de referencia de"
 
 msgid ""
 "<i>P</i><sub>diff</sub> is calculated as <i>P</i><sub>comparison</sub> - "
 "<i>P</i><sub>reference</sub>"
 msgstr ""
+"<i>P</i><sub>diff</sub> se calcula como <i>P</i><sub>comparison</sub> - <i>"
+"P</i><sub>reference</sub>"
 
 msgid "Table of Studies"
-msgstr ""
+msgstr "Tabla de Estudios"
 
 msgid "Study label"
-msgstr ""
+msgstr "Etiqueta del estudio"
 
 msgid "Moderator level"
-msgstr ""
+msgstr "Nivel de moderador"
 
 msgid "Effect size"
-msgstr ""
+msgstr "Tamaño del efecto"
 
 msgid "FE weight"
-msgstr ""
+msgstr "Peso EF"
 
 msgid "RE weight"
-msgstr ""
+msgstr "Peso EA"
 
 msgid "Cases"
-msgstr ""
+msgstr "Casos"
 
 msgid "Cases<sub>reference</sub>"
-msgstr ""
+msgstr "Casos<sub>referencia</sub>"
 
 msgid "Cases<sub>comparison</sub>"
-msgstr ""
+msgstr "Casos<sub>comparación</sub>"
 
 msgid "Meta-Analytic Effect Sizes"
-msgstr ""
+msgstr "Tamaños del Efecto Meta-Analíticos"
 
 msgid "Moderator"
-msgstr ""
+msgstr "Moderador"
 
 msgid "Level"
-msgstr ""
+msgstr "Nivel"
 
 msgid "Effect Size Heterogeneity"
-msgstr ""
+msgstr "Heterogeneidad del Tamaño del Efecto"
 
 msgid "Measure"
-msgstr ""
+msgstr "Medida"
 
 msgid "Estimate"
-msgstr ""
+msgstr "Estimación"
 
 msgid "Moderator Analysis"
-msgstr ""
+msgstr "Análisis del Moderador"
 
 msgid "Grouping variable"
-msgstr ""
+msgstr "Variable de agrupación"
 
 msgid "Chi-Square Analysis"
-msgstr ""
+msgstr "Análisis de Chi-cuadrado"
 
 msgid "Total"
-msgstr ""
+msgstr "Total"
 
 msgid ""
 "<p style=\"background-color:#ffc2c2;\">For summary data analysis, sample "
 "data has been provided.  Enter your own values.</p>"
 msgstr ""
+"<p style=\"background-color:#ffc2c2;\">Para el análisis de datos resumidos, "
+"se han proporcionado datos de muestra. Introduzca sus propios valores.</p>"
 
 msgid "Summary data: Replace sample data with your own values."
 msgstr ""
+"Datos de resumen: Sustituye los datos de ejemplo por tus propios valores."

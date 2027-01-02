@@ -2,96 +2,100 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspEsci 0.20.0\n"
 "POT-Creation-Date: 2026-12-22 11:33\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-27 19:24+0000\n"
+"Last-Translator: Koji Kosugi <kosugitti@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Japanese <https://hosted.weblate.org/projects/jasp/jaspesci-r/"
+"ja/>\n"
 "Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid "Effect"
-msgstr ""
+msgstr "効果"
 
 msgid "Measures"
-msgstr ""
+msgstr "測度"
 
 msgid "Linear Correlation"
-msgstr ""
+msgstr "線形相関"
 
 msgid "Correlation Between Paired Measures"
-msgstr ""
+msgstr "対応のある測度間の相関"
 
 msgid "<i>X</i> variable"
-msgstr ""
+msgstr "<i>X</i> 変数"
 
 msgid "<i>Y</i> variable"
-msgstr ""
+msgstr "<i>Y</i> 変数"
 
 msgid "Regression"
-msgstr ""
+msgstr "回帰"
 
 msgid "Component"
-msgstr ""
+msgstr "コンポーネント"
 
 msgid "Value"
-msgstr ""
+msgstr "値"
 
 msgid "Difference in Correlation"
-msgstr ""
+msgstr "相関の差"
 
 msgid "<i>X</i>-variable"
-msgstr ""
+msgstr "<i>X</i>変数"
 
 msgid "<i>Y</i>-variable"
-msgstr ""
+msgstr "<i>Y</i>変数"
 
 msgid "Overview"
-msgstr ""
+msgstr "概要"
 
 msgid "Outcome variable"
-msgstr ""
+msgstr "アウトカム変数"
 
 msgid "Minimum"
-msgstr ""
+msgstr "最小値"
 
 msgid "Maximum"
-msgstr ""
+msgstr "最大値"
 
 msgid "Missing"
-msgstr ""
+msgstr "欠損値"
 
 msgid "Histogram"
-msgstr ""
+msgstr "ヒストグラム"
 
 msgid "Dotplot"
-msgstr ""
+msgstr "ドットプロット"
 
 msgid ""
 "Variances are assumed equal, so <i>s</i><sub>p</sub> was used to calculate "
 "each CI."
 msgstr ""
+"等分散を仮定しているため、各信頼区間の計算に <i>s</i><sub>p</sub> を使いまし"
+"た。"
 
 msgid ""
 "Variances are not assumed equal, and so the CI was calculated separately for "
 "each mean."
-msgstr ""
+msgstr "等分散を仮定していないため、信頼区間は平均ごとに別々に計算しました。"
 
 msgid "Variable A"
-msgstr ""
+msgstr "変数A"
 
 msgid "Variable B"
-msgstr ""
+msgstr "変数B"
 
 msgid "Main Effect of"
-msgstr ""
+msgstr "主効果:"
 
 msgid "Interaction of"
-msgstr ""
+msgstr "交互作用:"
 
 msgid "Figure Emphasizing Interaction"
-msgstr ""
+msgstr "交互作用を強調する図"
 
 msgid ""
 "The ratio between group effect size is appropriate only for true ratio "
@@ -99,9 +103,12 @@ msgid ""
 "includes at least one negative value, so the requested ratio effect size is "
 "not reported."
 msgstr ""
+"群間の比の効果量が適切なのは、0未満の値がありえない真の比率尺度の場合だけです"
+"。 1つ以上の測度に負の値が含まれているため、要求された比の効果量は報告しませ"
+"ん。"
 
 msgid "Warning!"
-msgstr ""
+msgstr "警告!"
 
 msgid ""
 "The ratio between group effect size is appropriate only for true ratio "
@@ -109,181 +116,197 @@ msgid ""
 "variables includes at least one negative value, so the requested ratio "
 "effect size is not reported."
 msgstr ""
+"群間の比の効果量が適切なのは、0未満の値がありえない真の比率尺度の場合だけです"
+"。 1つ以上のアウトカム変数に負の値が含まれているため、要求された比の効果量は"
+"報告しません。"
 
 msgid "Proportion Difference"
-msgstr ""
+msgstr "比率の差"
 
 msgid "Odds Ratio"
-msgstr ""
+msgstr "オッズ比"
 
 msgid "Correlation"
-msgstr ""
+msgstr "相関"
 
 msgid "Scatterplot"
-msgstr ""
+msgstr "散布図"
 
 msgid "Estimation Figure"
-msgstr ""
+msgstr "推定の図"
 
 msgid "Calculation component"
-msgstr ""
+msgstr "計算の要素"
 
 msgid "Variability"
-msgstr ""
+msgstr "ばらつき"
 
 msgid "Sample size"
-msgstr ""
+msgstr "サンプルサイズ"
 
 msgid "Standardized Mean Difference"
-msgstr ""
+msgstr "標準化平均差"
 
 msgid "Effect type"
-msgstr ""
+msgstr "効果の種類"
 
 msgid "Reference value"
-msgstr ""
+msgstr "参照値"
 
 msgid "<i>M</i> - Reference"
-msgstr ""
+msgstr "<i>M</i> - 参照値"
 
 msgid "Numerator"
-msgstr ""
+msgstr "分子"
 
 msgid "Standardizer"
-msgstr ""
+msgstr "標準化に使う値"
 
 msgid "Hypothesis Evaluation"
-msgstr ""
+msgstr "仮説の評価"
 
 msgid "Compare CI with <i>H</i><sub>0</sub>"
-msgstr ""
+msgstr "信頼区間を <i>H</i><sub>0</sub>と比較"
 
 msgid "<i>p</i>, two tailed"
-msgstr ""
+msgstr "<i>p</i>、両側"
 
 msgid "<i>H</i><sub>0</sub> decision"
-msgstr ""
+msgstr "<i>H</i><sub>0</sub> の判定"
 
 msgid "Conclusion"
-msgstr ""
+msgstr "結論"
 
 msgid "Mean Difference"
-msgstr ""
+msgstr "平均値差"
 
 msgid "Median Difference"
-msgstr ""
+msgstr "中央値の差"
 
 msgid ""
 "Variances are not assumed equal, and so the Welch method was used to "
 "calculate each CI on a difference."
 msgstr ""
+"等分散を仮定していないため、差の各信頼区間の計算にウェルチの方法を使いました"
+"。"
 
 msgid ""
 "Variances are not assumed equal, so the Welch method was used to calculate "
 "each CI on a difference."
 msgstr ""
+"等分散を仮定していないため、差の各信頼区間の計算にウェルチの方法を使いました"
+"。"
 
 msgid "Ratio of Means"
-msgstr ""
+msgstr "平均の比"
 
 msgid "Ratio of Medians"
-msgstr ""
+msgstr "中央値の比"
 
 msgid "This effect-size measure is appropriate only for true ratio scales."
-msgstr ""
+msgstr "この効果量の測度が適切なのは、真の比率尺度の場合だけです。"
 
 msgid "Effect sizes calculated assuming equal variance.<br>"
-msgstr ""
+msgstr "効果量は等分散を仮定して計算しました。<br>"
 
 msgid "Effect sizes calculated without assuming equal variance.<br>"
-msgstr ""
+msgstr "効果量は等分散を仮定せずに計算しました。<br>"
 
 msgid "Estimate is based on a random effects (RE) model."
-msgstr ""
+msgstr "推定値は変量効果(RE)モデルに基づきます。"
 
 msgid "Estimate is based on a fixed effect (FE) model."
-msgstr ""
+msgstr "推定値は固定効果(FE)モデルに基づきます。"
 
 msgid ""
 "With equal variace not assumed, studies with unequal sample sizes will not "
 "have perfect recovery of sampling variance; use equal variance assumption or "
 "original units input if this matters to you."
 msgstr ""
+"等分散を仮定しない場合、サンプルサイズが等しくない研究では標本分散を完全には"
+"復元できません。これが問題になるときは、等分散の仮定を使うか、元の単位で入力"
+"してください。"
 
 msgid ""
 "This analysis expected the inputted Cohen's <i>d</i> values to already be "
 "corrected for bias ("
 msgstr ""
+"この分析では、入力されたコーエンの <i>d</i> の値がバイアス補正済みであること"
+"を前提としています("
 
 msgid "Effect sizes are relative to a reference value of"
-msgstr ""
+msgstr "効果量は次の参照値に対するものです:"
 
 msgid ""
 "<i>P</i><sub>diff</sub> is calculated as <i>P</i><sub>comparison</sub> - "
 "<i>P</i><sub>reference</sub>"
 msgstr ""
+"<i>P</i><sub>diff</sub> は <i>P</i><sub>comparison</sub> - <i>P</i><sub>"
+"reference</sub>で計算します"
 
 msgid "Table of Studies"
-msgstr ""
+msgstr "研究の表"
 
 msgid "Study label"
-msgstr ""
+msgstr "研究のラベル"
 
 msgid "Moderator level"
-msgstr ""
+msgstr "モデレータの水準"
 
 msgid "Effect size"
-msgstr ""
+msgstr "効果量"
 
 msgid "FE weight"
-msgstr ""
+msgstr "FEの重み"
 
 msgid "RE weight"
-msgstr ""
+msgstr "REの重み"
 
 msgid "Cases"
-msgstr ""
+msgstr "ケース"
 
 msgid "Cases<sub>reference</sub>"
-msgstr ""
+msgstr "ケース<sub>基準</sub>"
 
 msgid "Cases<sub>comparison</sub>"
-msgstr ""
+msgstr "ケース<sub>比較</sub>"
 
 msgid "Meta-Analytic Effect Sizes"
-msgstr ""
+msgstr "メタ分析の効果量"
 
 msgid "Moderator"
-msgstr ""
+msgstr "調整変数"
 
 msgid "Level"
-msgstr ""
+msgstr "水準"
 
 msgid "Effect Size Heterogeneity"
-msgstr ""
+msgstr "効果量の異質性"
 
 msgid "Measure"
-msgstr ""
+msgstr "効果量指標"
 
 msgid "Estimate"
-msgstr ""
+msgstr "推定値"
 
 msgid "Moderator Analysis"
-msgstr ""
+msgstr "モデレータ分析"
 
 msgid "Grouping variable"
-msgstr ""
+msgstr "グループ化変数"
 
 msgid "Chi-Square Analysis"
-msgstr ""
+msgstr "カイ二乗分析"
 
 msgid "Total"
-msgstr ""
+msgstr "合計"
 
 msgid ""
 "<p style=\"background-color:#ffc2c2;\">For summary data analysis, sample "
 "data has been provided.  Enter your own values.</p>"
 msgstr ""
+"<p style=\"background-color:#ffc2c2;\">要約統計量の分析のために、"
+"サンプルデータがあらかじめ入っています。 ご自分の値を入力してください。</p>"
 
 msgid "Summary data: Replace sample data with your own values."
-msgstr ""
+msgstr "要約統計量: サンプルデータをご自分の値に置き換えてください。"
